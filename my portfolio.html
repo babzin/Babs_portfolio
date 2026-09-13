@@ -4,17 +4,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  
+
   <!-- Enterprise Security & Privacy Directives -->
   <meta http-equiv="X-Content-Type-Options" content="nosniff" />
   <meta http-equiv="X-Frame-Options" content="DENY" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), screen-wake-lock=()" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests;" />
+  <meta http-equiv="Permissions-Policy"
+    content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), screen-wake-lock=()" />
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests;" />
 
-  <title>Babs: Product-driven full-stack developer &amp; technical founder</title>
+  <title>Ahmed Baba Ahmed (Babs) | Product-Driven Full-Stack Systems Engineer &amp; Technical Founder</title>
   <meta name="description"
-    content="Babs builds complete systems from concept to code: emergency response, agritech, algorithmic trading, and web products." />
+    content="Ahmed Baba Ahmed (Babs) builds complete systems from concept to code: emergency response, agritech, algorithmic trading, and web products in Lagos, Nigeria." />
 
   <!-- Preconnect & Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -537,7 +539,7 @@
       background: var(--accent);
       color: #FFFFFF;
       transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(62, 91, 74, 0.25);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
     }
 
     .btn-secondary {
@@ -560,7 +562,7 @@
     .btn-terracotta:hover {
       opacity: 0.92;
       transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(158, 100, 62, 0.3);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
     }
 
     /* ── Numbers / Metrics ── */
@@ -631,6 +633,18 @@
       border-color: var(--accent);
     }
 
+
+    .track-box .track-tag {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.70rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
     .track-box .num {
       font-family: 'Space Mono', monospace;
       font-size: 0.75rem;
@@ -657,6 +671,10 @@
       flex-wrap: wrap;
       gap: 10px;
       margin-bottom: 32px;
+    }
+
+    .filter-btn * {
+      pointer-events: none;
     }
 
     .filter-btn {
@@ -1061,7 +1079,7 @@
       border-color: var(--code-accent);
       color: #FFFFFF;
       transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(134, 183, 147, 0.25);
+      box-shadow: var(--shadow-sm);
     }
 
     /* Station Detail Box */
@@ -1131,7 +1149,7 @@
       color: var(--accent);
     }
 
-    
+
     /* ── Education & Credentials Section ── */
     .edu-primary-grid {
       display: grid;
@@ -1139,6 +1157,7 @@
       gap: 24px;
       margin-bottom: 24px;
     }
+
     .edu-card {
       background: var(--card-bg);
       border: 1px solid var(--line);
@@ -1151,16 +1170,19 @@
       transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
       position: relative;
     }
+
     .edu-card:hover {
       transform: translateY(-2px);
       box-shadow: var(--shadow);
       border-color: var(--accent);
     }
+
     .edu-card-featured {
       border: 2px solid var(--accent);
       background: linear-gradient(180deg, var(--card-bg) 0%, var(--bg-alt) 100%);
       position: relative;
     }
+
     .edu-card-top {
       display: flex;
       justify-content: space-between;
@@ -1168,6 +1190,7 @@
       gap: 12px;
       margin-bottom: 16px;
     }
+
     .edu-badge {
       font-family: 'Space Mono', monospace;
       font-size: 0.7rem;
@@ -1180,21 +1203,25 @@
       align-items: center;
       gap: 6px;
     }
+
     .edu-badge.academic {
       background: var(--accent-soft);
       color: var(--accent);
       border: 1px solid var(--accent);
     }
+
     .edu-badge.codar {
       background: #EBF3FF;
       color: #1A56DB;
       border: 1px solid #C3D9FF;
     }
+
     html[data-theme="dark"] .edu-badge.codar {
       background: rgba(26, 86, 219, 0.2);
       color: #93C5FD;
       border-color: rgba(147, 197, 253, 0.3);
     }
+
     .verified-pill {
       font-family: 'Space Mono', monospace;
       font-size: 0.68rem;
@@ -1208,14 +1235,16 @@
       gap: 5px;
       font-weight: 600;
     }
+
     .verified-pulse {
       width: 6px;
       height: 6px;
       border-radius: 50%;
       background: var(--accent);
       display: inline-block;
-      animation: pulse 2s infinite;
+
     }
+
     .edu-title {
       font-family: 'Fraunces', serif;
       font-size: 1.45rem;
@@ -1223,18 +1252,21 @@
       line-height: 1.3;
       margin-bottom: 6px;
     }
+
     .edu-institution {
       font-size: 0.92rem;
       color: var(--muted);
       font-weight: 500;
       margin-bottom: 14px;
     }
+
     .edu-desc {
       font-size: 0.88rem;
       color: var(--ink);
       line-height: 1.6;
       margin-bottom: 18px;
     }
+
     .edu-meta-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -1247,6 +1279,7 @@
       font-family: 'Space Mono', monospace;
       font-size: 0.72rem;
     }
+
     .edu-meta-item .label {
       color: var(--muted);
       display: block;
@@ -1254,10 +1287,12 @@
       text-transform: uppercase;
       margin-bottom: 2px;
     }
+
     .edu-meta-item .val {
       color: var(--ink);
       font-weight: 700;
     }
+
     .edu-project-link {
       font-size: 0.8rem;
       color: var(--muted);
@@ -1265,6 +1300,7 @@
       padding-top: 12px;
       margin-top: auto;
     }
+
     .edu-project-link strong {
       color: var(--ink);
       font-family: 'Space Mono', monospace;
@@ -1278,11 +1314,13 @@
       color: var(--ink);
       margin: 28px 0 16px;
     }
+
     .cert-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 16px;
     }
+
     .cert-card {
       background: var(--card-bg);
       border: 1px solid var(--line);
@@ -1294,10 +1332,12 @@
       justify-content: space-between;
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
+
     .cert-card:hover {
       transform: translateY(-2px);
       border-color: var(--accent);
     }
+
     .cert-card-badge {
       font-family: 'Space Mono', monospace;
       font-size: 0.64rem;
@@ -1307,6 +1347,7 @@
       font-weight: 700;
       margin-bottom: 8px;
     }
+
     .cert-card-title {
       font-family: 'Fraunces', serif;
       font-size: 1.05rem;
@@ -1314,17 +1355,20 @@
       line-height: 1.35;
       margin-bottom: 8px;
     }
+
     .cert-card-issuer {
       font-size: 0.8rem;
       color: var(--muted);
       margin-bottom: 12px;
     }
+
     .cert-card-skills {
       font-size: 0.76rem;
       color: var(--ink);
       line-height: 1.5;
       margin-bottom: 14px;
     }
+
     .cert-card-app {
       font-family: 'Space Mono', monospace;
       font-size: 0.68rem;
@@ -1338,10 +1382,12 @@
       .edu-primary-grid {
         grid-template-columns: 1fr;
       }
+
       .cert-grid {
         grid-template-columns: repeat(2, 1fr);
       }
     }
+
     @media (max-width: 640px) {
       .cert-grid {
         grid-template-columns: 1fr;
@@ -1352,18 +1398,22 @@
     .step-pill * {
       pointer-events: none;
     }
+
     .step-tab-btn * {
       pointer-events: none;
     }
+
     .motion-station * {
       pointer-events: none;
     }
+
     .code-view-container {
       background: var(--code-bg);
       border: 1px solid var(--code-line);
       border-radius: var(--radius-sm);
       overflow: hidden;
     }
+
     .code-view-header {
       display: flex;
       justify-content: space-between;
@@ -1374,11 +1424,13 @@
       font-family: 'Space Mono', monospace;
       font-size: 0.7rem;
     }
+
     .code-view-lang {
       font-weight: 700;
       color: #93C5FD;
       letter-spacing: 0.05em;
     }
+
     .code-copy-btn {
       background: transparent;
       border: 1px solid rgba(255, 255, 255, 0.2);
@@ -1390,6 +1442,7 @@
       transition: all 0.2s ease;
       font-family: 'Space Mono', monospace;
     }
+
     .code-copy-btn:hover {
       background: rgba(255, 255, 255, 0.15);
       color: #FFFFFF;
@@ -1483,160 +1536,179 @@
       font-size: 0.7rem;
     }
 
-    /* ── Animated Robot Track ── */
-    .motion-strip {
-      position: relative;
-      height: 140px;
-      margin-top: 48px;
-      overflow: hidden;
-      background-color: var(--code-bg);
-      border: 1px solid var(--code-line);
-      border-radius: var(--radius);
-      background-image: repeating-linear-gradient(0deg, transparent 0 8px, rgba(220, 216, 200, 0.04) 9px 10px);
+    /* ── Systems Engineering Toolchain Workbench ── */
+    .systems-workbench {
+      margin-top: 42px;
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .motion-strip::after {
-      position: absolute;
-      right: 0;
-      bottom: 22px;
-      left: 0;
-      height: 2px;
-      background: var(--code-accent);
-      box-shadow: 0 4px 12px rgba(134, 183, 147, 0.35);
-      content: '';
+    .systems-workbench:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow);
+    }
+
+    .workbench-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 18px;
+    }
+
+    .workbench-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .workbench-tag {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .workbench-sub {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .workbench-telemetry {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+    }
+
+    .telemetry-pill {
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      padding: 4px 10px;
+      border-radius: 4px;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+    }
+
+    .telemetry-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
     }
 
     .motion-stations {
-      position: absolute;
-      right: 8%;
-      bottom: 30px;
-      left: 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
     }
 
     .motion-station {
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 14px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.2s ease;
       position: relative;
-      padding: 6px 12px;
-      border: 1px solid #4D534A;
-      border-radius: 4px;
-      color: #9C9986;
+    }
+
+    .motion-station:hover {
+      border-color: var(--accent);
+      background: var(--card-bg);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .motion-station.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      box-shadow: 0 4px 16px rgba(36, 71, 56, 0.12);
+    }
+
+    .station-node-id {
       font-family: 'Space Mono', monospace;
-      font-size: 0.7rem;
-      background: #191D1A;
+      font-size: 0.62rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
     }
 
-    .walking-robot {
-      position: absolute;
-      bottom: 24px;
-      left: -60px;
-      z-index: 2;
-      width: 36px;
-      height: 64px;
-      animation: robot-cross 14s linear infinite;
+    .motion-station.active .station-node-id {
+      color: var(--accent);
+      font-weight: 700;
     }
 
-    .robot-head {
-      position: absolute;
-      top: 0;
-      left: 7px;
-      width: 22px;
-      height: 18px;
-      border: 2px solid #AAA58D;
-      border-radius: 5px;
-      background: #363A35;
+    .station-name {
+      font-family: 'Fraunces', serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.25;
     }
 
-    .robot-head::after {
-      position: absolute;
-      top: 5px;
-      left: 6px;
-      width: 4px;
-      height: 4px;
-      border-radius: 1px;
-      background: var(--clay);
-      box-shadow: 6px 0 0 var(--clay);
-      content: '';
+    .station-role {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      color: var(--muted);
     }
 
-    .robot-body {
-      position: absolute;
-      top: 22px;
-      left: 9px;
-      width: 18px;
-      height: 22px;
-      border: 2px solid #AAA58D;
-      border-radius: 4px;
-      background: var(--accent);
+    .motion-station.active .station-role {
+      color: var(--ink);
+      font-weight: 600;
     }
 
-    .robot-arm,
-    .robot-leg {
-      position: absolute;
-      width: 4px;
-      border-radius: 3px;
-      background: #AAA58D;
-      transform-origin: top center;
+    .station-detail-box {
+      margin-top: 18px;
+      padding: 22px 26px;
+      background: var(--card-bg);
+      border: 1px solid var(--accent);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      display: block;
+      animation: fadeIn 0.2s ease;
     }
 
-    .robot-arm {
-      top: 24px;
-      height: 18px;
-    }
-
-    .robot-arm.left {
-      left: 5px;
-      animation: arm-swing 0.6s ease-in-out infinite alternate;
-    }
-
-    .robot-arm.right {
-      right: 5px;
-      animation: arm-swing 0.6s ease-in-out infinite alternate-reverse;
-    }
-
-    .robot-leg {
-      top: 44px;
-      height: 18px;
-    }
-
-    .robot-leg.left {
-      left: 11px;
-      animation: leg-swing 0.6s ease-in-out infinite alternate;
-    }
-
-    .robot-leg.right {
-      right: 11px;
-      animation: leg-swing 0.6s ease-in-out infinite alternate-reverse;
-    }
-
-    @keyframes robot-cross {
+    @keyframes fadeIn {
       from {
-        transform: translateX(0);
+        opacity: 0;
+        transform: translateY(4px);
       }
 
       to {
-        transform: translateX(calc(100vw + 120px));
+        opacity: 1;
+        transform: translateY(0);
       }
     }
 
-    @keyframes arm-swing {
-      from {
-        transform: rotate(26deg);
-      }
-
-      to {
-        transform: rotate(-26deg);
+    @media (max-width: 900px) {
+      .motion-stations {
+        grid-template-columns: repeat(2, 1fr);
       }
     }
 
-    @keyframes leg-swing {
-      from {
-        transform: rotate(-22deg);
-      }
-
-      to {
-        transform: rotate(22deg);
+    @media (max-width: 560px) {
+      .motion-stations {
+        grid-template-columns: 1fr;
       }
     }
 
@@ -1718,9 +1790,10 @@
 
     .hobby-card .index {
       font-family: 'Space Mono', monospace;
-      font-size: 0.75rem;
-      color: var(--clay);
-      font-weight: 700;
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 500;
+      letter-spacing: 0.08em;
     }
 
     .hobby-card h3 {
@@ -1997,6 +2070,7 @@
         <li><a href="#education">Education</a></li>
         <li><a href="#hobbies">Hobbies</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><a href="cv.html" style="color: var(--accent); font-weight: 700;">CV</a></li>
       </ul>
 
       <!-- Controls Cluster -->
@@ -2041,6 +2115,8 @@
         <li><a href="#education" class="mobile-link">Education</a></li>
         <li><a href="#hobbies" class="mobile-link">Hobbies</a></li>
         <li><a href="#contact" class="mobile-link">Contact</a></li>
+        <li><a href="cv.html" class="mobile-link" style="color: var(--accent); font-weight: 700;">View &amp; Download
+            CV</a></li>
       </ul>
       <div class="mobile-theme-row">
         <span class="mobile-theme-text">Theme</span>
@@ -2085,7 +2161,7 @@
           </div>
           <div class="hero-actions">
             <a href="#work" class="btn btn-primary">Explore Case Studies</a>
-            <a href="#ai" class="btn btn-secondary">AI Build Loop</a>
+            <a href="cv.html" class="btn btn-secondary">View &amp; Download CV</a>
             <button class="btn btn-terracotta" id="heroCopyEmail">Copy Direct Email</button>
           </div>
         </div>
@@ -2093,7 +2169,7 @@
         <!-- Metrics Grid -->
         <div class="metrics-container">
           <div class="metric-card">
-            <strong>07</strong>
+            <strong>7</strong>
             <span>Shipped Builds</span>
           </div>
           <div class="metric-card">
@@ -2105,8 +2181,8 @@
             <span>Mobile Screens</span>
           </div>
           <div class="metric-card">
-            <strong>01</strong>
-            <span>End-to-End Builder</span>
+            <strong>360°</strong>
+            <span>Systems Engineering</span>
           </div>
         </div>
 
@@ -2117,7 +2193,7 @@
     <section id="focus">
       <div class="wrap">
         <div class="section-head">
-          <div class="eyebrow">01 / Focus Pillars</div>
+          <div class="eyebrow">Focus Pillars</div>
           <h2>Three tracks that sharpen each other.</h2>
           <p>Software is rarely just lines of code; it is a blend of operational reality, technical architecture, and
             mathematical discipline.</p>
@@ -2125,19 +2201,19 @@
 
         <div class="tracks-grid">
           <div class="track-box">
-            <span class="num">A1 / Product Track</span>
+            <span class="track-tag">Products &amp; Ventures</span>
             <h3>Products &amp; Ventures</h3>
             <p>From a napkin idea to a viable business model. Shaping the user journey, validating market demand,
               designing simple interfaces, and solving real problems for emerging markets.</p>
           </div>
           <div class="track-box">
-            <span class="num">A2 / System Track</span>
+            <span class="track-tag">Systems &amp; Architecture</span>
             <h3>Systems &amp; Architecture</h3>
             <p>Reliable backends, offline-first SQLite synchronization for intermittent African connectivity, geospatial
               PostGIS queries, Supabase edge functions, and zero-cost scaling tiers.</p>
           </div>
           <div class="track-box">
-            <span class="num">A3 / Quantitative Track</span>
+            <span class="track-tag">Algorithmic Trading</span>
             <h3>Algorithmic Trading</h3>
             <p>Research-driven MQL5 trading robots built around strict mathematical confluences, liquidity sweeps, Smart
               Money Concepts, and disciplined risk-to-reward parameters.</p>
@@ -2150,7 +2226,7 @@
     <section id="work">
       <div class="wrap">
         <div class="section-head">
-          <div class="eyebrow">02 / Portfolio</div>
+          <div class="eyebrow">Portfolio</div>
           <h2>Featured Work</h2>
           <p>Real-world projects solved from the ground up. Click any project card to inspect the problem, contribution,
             tools, and outcomes.</p>
@@ -2168,7 +2244,7 @@
         <div class="projects-grid" id="projectsGrid">
 
           <!-- ZENCA -->
-          <details class="project-card" data-category="product">
+          <details class="project-card" data-category="product" data-cat="product">
             <summary>
               <div class="badge-row">
                 <span class="cat-tag">Emergency Response · Mobile + Agency</span>
@@ -2216,7 +2292,7 @@
           </details>
 
           <!-- NOJOAGORA -->
-          <details class="project-card" data-category="product">
+          <details class="project-card" data-category="product" data-cat="product">
             <summary>
               <div class="badge-row">
                 <span class="cat-tag">Agritech · Offline-First Marketplace</span>
@@ -2263,7 +2339,7 @@
           </details>
 
           <!-- ARRMAN -->
-          <details class="project-card" data-category="system">
+          <details class="project-card" data-category="system" data-cat="system">
             <summary>
               <div class="badge-row">
                 <span class="cat-tag">E-Commerce · Brand &amp; Storefront</span>
@@ -2305,7 +2381,7 @@
           </details>
 
           <!-- SMC EA -->
-          <details class="project-card" data-category="trading">
+          <details class="project-card" data-category="trading" data-cat="trading">
             <summary>
               <div class="badge-row">
                 <span class="cat-tag">Algorithmic Trading · MQL5</span>
@@ -2347,7 +2423,7 @@
           </details>
 
           <!-- VWAP HFT SCALPER -->
-          <details class="project-card" data-category="trading">
+          <details class="project-card" data-category="trading" data-cat="trading">
             <summary>
               <div class="badge-row">
                 <span class="cat-tag">Algorithmic Trading · MQL5</span>
@@ -2387,7 +2463,7 @@
           </details>
 
           <!-- FINAL CONSOLIDATED EA -->
-          <details class="project-card" data-category="trading">
+          <details class="project-card" data-category="trading" data-cat="trading">
             <summary>
               <div class="badge-row">
                 <span class="cat-tag">Algorithmic Trading · MQL5</span>
@@ -2426,7 +2502,7 @@
           </details>
 
           <!-- FULL ICHIMOKU EA -->
-          <details class="project-card" data-category="trading">
+          <details class="project-card" data-category="trading" data-cat="trading">
             <summary>
               <div class="badge-row">
                 <span class="cat-tag">Algorithmic Trading · MQL5</span>
@@ -2471,18 +2547,21 @@
     <section id="ai">
       <div class="wrap">
         <div class="section-head">
-          <div class="eyebrow">03 / AI Multiplier</div>
+          <div class="eyebrow">AI Multiplier</div>
           <h2>AI does the other 80%.</h2>
-          <p>I use generative models and autonomous agents as a relentless force multiplier across research, architecture, production code synthesis, and edge-case resilience.</p>
+          <p>I use generative models and autonomous agents as a relentless force multiplier across research,
+            architecture, production code synthesis, and edge-case resilience.</p>
         </div>
 
         <!-- AI Interactive Header Bar (Clean, no autoplay) -->
-        <div class="ai-controls-bar" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 14px;">
+        <div class="ai-controls-bar"
+          style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 14px;">
           <div style="display: flex; align-items: center; gap: 10px;">
             <span class="verified-pill" style="font-size: 0.72rem; padding: 4px 10px;">
               <span class="verified-pulse"></span> Interactive Workflow Engine
             </span>
-            <span class="ai-status-hint" id="aiStatusHint" style="font-size: 0.78rem; color: var(--muted);">Click any stage to inspect prompts, code outputs, and production impact</span>
+            <span class="ai-status-hint" id="aiStatusHint" style="font-size: 0.78rem; color: var(--muted);">Click any
+              stage to inspect prompts, code outputs, and production impact</span>
           </div>
           <div style="font-family: 'Space Mono', monospace; font-size: 0.78rem; color: var(--muted); font-weight: 700;">
             Stage <span id="aiCurrentStepNum" style="color: var(--accent); font-size: 0.95rem;">01</span> / 06
@@ -2520,21 +2599,25 @@
         <!-- Dynamic Stepper Detail Card -->
         <div class="step-detail-card" id="stepDetailCard">
           <div class="step-detail-info">
-            <h3 id="stepDetailTitle">01 / Rapid Problem Research</h3>
+            <h3 id="stepDetailTitle">Rapid Problem Research</h3>
             <p id="stepDetailDesc">
-              Synthesizing domain documentation, API rate limits, and competitor vulnerabilities before writing a single line of application code.
+              Synthesizing domain documentation, API rate limits, and competitor vulnerabilities before writing a single
+              line of application code.
             </p>
             <div class="tech-badges" id="stepDetailTags" style="margin-top: 18px;">
               <span>Claude 3.7</span><span>Deep Research</span><span>PostGIS Specs</span>
             </div>
 
             <!-- Stage Architecture Meta Spec -->
-            <div class="ai-stage-meta-card" style="margin-top: 20px; padding: 14px 16px; background: var(--bg-alt); border-radius: var(--radius-sm); border: 1px solid var(--line); font-family: 'Space Mono', monospace; font-size: 0.72rem;">
-              <div style="display: flex; justify-content: space-between; margin-bottom: 8px; border-bottom: 1px dashed var(--line); padding-bottom: 6px;">
+            <div class="ai-stage-meta-card"
+              style="margin-top: 20px; padding: 14px 16px; background: var(--bg-alt); border-radius: var(--radius-sm); border: 1px solid var(--line); font-family: 'Space Mono', monospace; font-size: 0.72rem;">
+              <div
+                style="display: flex; justify-content: space-between; margin-bottom: 8px; border-bottom: 1px dashed var(--line); padding-bottom: 6px;">
                 <span style="color: var(--muted); text-transform: uppercase;">Primary Tool:</span>
                 <span id="stagePrimaryTool" style="color: var(--ink); font-weight: 700;">Claude 3.7 Sonnet</span>
               </div>
-              <div style="display: flex; justify-content: space-between; margin-bottom: 8px; border-bottom: 1px dashed var(--line); padding-bottom: 6px;">
+              <div
+                style="display: flex; justify-content: space-between; margin-bottom: 8px; border-bottom: 1px dashed var(--line); padding-bottom: 6px;">
                 <span style="color: var(--muted); text-transform: uppercase;">Target Subsystem:</span>
                 <span id="stageSubsystem" style="color: var(--accent); font-weight: 700;">Spatial Query Engine</span>
               </div>
@@ -2561,7 +2644,8 @@
             <div class="prompt-box" id="tabPromptView">
               <strong id="stepCaseLabel">Real-World Case · Zenca Emergency Architecture</strong>
               <span id="stepDetailPrompt">
-                "Analyze PostGIS spatial index performance on Supabase under 500m radius queries. What are the latency trade-offs between ST_DWithin vs ST_PointInsideCircle under 5,000 concurrent updates?"
+                "Analyze PostGIS spatial index performance on Supabase under 500m radius queries. What are the latency
+                trade-offs between ST_DWithin vs ST_PointInsideCircle under 5,000 concurrent updates?"
               </span>
             </div>
 
@@ -2572,56 +2656,103 @@
                   <span class="code-view-lang" id="stepOutputLang">SQL / PostGIS</span>
                   <button type="button" class="code-copy-btn" id="copyOutputCodeBtn">Copy Code</button>
                 </div>
-                <pre class="code-block" id="stepOutputCode" style="margin: 0; max-height: 250px; overflow-y: auto; font-size: 0.76rem; border: none; border-radius: 0;"></pre>
+                <pre class="code-block" id="stepOutputCode"
+                  style="margin: 0; max-height: 250px; overflow-y: auto; font-size: 0.76rem; border: none; border-radius: 0;"></pre>
               </div>
             </div>
 
             <!-- Tab 3: Production Impact View -->
-            <div id="tabImpactView" style="display: none; padding: 20px; background: var(--bg-alt); border-radius: var(--radius-sm); border: 1px solid var(--line);">
-              <h4 id="stepImpactTitle" style="font-family: 'Fraunces', serif; font-size: 1.15rem; color: var(--accent); margin-bottom: 8px;">
+            <div id="tabImpactView"
+              style="display: none; padding: 20px; background: var(--bg-alt); border-radius: var(--radius-sm); border: 1px solid var(--line);">
+              <h4 id="stepImpactTitle"
+                style="font-family: 'Fraunces', serif; font-size: 1.15rem; color: var(--accent); margin-bottom: 8px;">
                 Zero False Alarms and 14ms Median Query Latency
               </h4>
-              <p id="stepImpactDesc" style="font-size: 0.88rem; color: var(--ink); line-height: 1.5; margin-bottom: 14px;">
-                Identified that unindexed ST_DWithin with geography type casting caused excessive CPU contention. Replaced with 2D GIST bounding box pre-filter, dropping peak latency by 78%.
+              <p id="stepImpactDesc"
+                style="font-size: 0.88rem; color: var(--ink); line-height: 1.5; margin-bottom: 14px;">
+                Identified that unindexed ST_DWithin with geography type casting caused excessive CPU contention.
+                Replaced with 2D GIST bounding box pre-filter, dropping peak latency by 78%.
               </p>
-              <div id="stepImpactStats" style="display: flex; flex-wrap: wrap; gap: 10px; font-family: 'Space Mono', monospace; font-size: 0.74rem;">
-                <span style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Speedup: 4.8x</span>
-                <span style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Index: GIST 2D Spatial</span>
-                <span style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Concurrency: 5,000 rps</span>
-                <span style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Median Latency: 14ms</span>
+              <div id="stepImpactStats"
+                style="display: flex; flex-wrap: wrap; gap: 10px; font-family: 'Space Mono', monospace; font-size: 0.74rem;">
+                <span
+                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Speedup:
+                  4.8x</span>
+                <span
+                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Index:
+                  GIST 2D Spatial</span>
+                <span
+                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Concurrency:
+                  5,000 rps</span>
+                <span
+                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Median
+                  Latency: 14ms</span>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Animated Motion Strip with Clickable Stations -->
-        <div class="motion-strip" aria-label="Animated developer workbench">
-          <div class="motion-stations" id="motionStations">
-            <button type="button" class="motion-station" data-station="github">GitHub</button>
-            <button type="button" class="motion-station active" data-station="claude">Claude</button>
-            <button type="button" class="motion-station" data-station="cursor">Cursor</button>
-            <button type="button" class="motion-station" data-station="figma">Figma</button>
-            <button type="button" class="motion-station" data-station="supabase">Supabase</button>
+        <!-- Systems Engineering Toolchain Workbench (Precision Architecture, No Vibe-Coding) -->
+        <div class="systems-workbench" aria-label="Systems Engineering Toolchain">
+          <div class="workbench-header">
+            <div class="workbench-meta">
+              <span class="workbench-tag">ENGINEERING TOOLCHAIN</span>
+              <span class="workbench-sub">Continuous systems pipeline from architectural reasoning to edge
+                deployment</span>
+            </div>
+            <div class="workbench-telemetry">
+              <span class="telemetry-pill">Production Architecture</span>
+              <span class="telemetry-pill">Full Lifecycle</span>
+            </div>
           </div>
-          <div class="walking-robot" aria-hidden="true">
-            <span class="robot-head"></span>
-            <span class="robot-body"></span>
-            <span class="robot-arm left"></span>
-            <span class="robot-arm right"></span>
-            <span class="robot-leg left"></span>
-            <span class="robot-leg right"></span>
+
+          <div class="motion-stations" id="motionStations" role="tablist">
+            <button type="button" class="motion-station" data-station="github" role="tab">
+              <span class="station-node-id">CI / CD</span>
+              <span class="station-name">GitHub Actions</span>
+              <span class="station-role">CI/CD Sentinel</span>
+            </button>
+            <button type="button" class="motion-station active" data-station="claude" role="tab">
+              <span class="station-node-id">REASONING</span>
+              <span class="station-name">Claude 3.7</span>
+              <span class="station-role">Reasoning Core</span>
+            </button>
+            <button type="button" class="motion-station" data-station="cursor" role="tab">
+              <span class="station-node-id">SYNTHESIS</span>
+              <span class="station-name">Cursor IDE</span>
+              <span class="station-role">Type Synthesis</span>
+            </button>
+            <button type="button" class="motion-station" data-station="figma" role="tab">
+              <span class="station-node-id">DESIGN</span>
+              <span class="station-name">Figma Tokens</span>
+              <span class="station-role">WCAG AAA Specs</span>
+            </button>
+            <button type="button" class="motion-station" data-station="supabase" role="tab">
+              <span class="station-node-id">DATABASE</span>
+              <span class="station-name">Supabase PostGIS</span>
+              <span class="station-role">Edge Spatial Cluster</span>
+            </button>
           </div>
         </div>
 
         <!-- Interactive Station Detail Inspection Drawer -->
         <div class="station-detail-box" id="stationDetailBox">
           <div class="station-detail-header">
-            <strong id="stationTitle">Claude 3.7 Intelligence Station</strong>
-            <button type="button" class="btn-ai-action" id="closeStationBtn" style="padding: 2px 8px; font-size: 0.68rem;">Close</button>
+            <div style="display: flex; align-items: center; gap: 8px;">
+              <span class="verified-pulse"></span>
+              <strong id="stationTitle">Claude 3.7 Architectural Reasoning</strong>
+            </div>
+            <button type="button" class="btn-ai-action" id="closeStationBtn"
+              style="padding: 4px 10px; font-size: 0.7rem; font-family: 'Space Mono', monospace;">Dismiss</button>
           </div>
-          <p id="stationDesc">Deep reasoning, architectural trade-off analysis, domain synthesis, and edge-case documentation.</p>
-          <div class="station-detail-footer">
-            <span id="stationMetric">Model: Claude 3.7 Sonnet</span>
+          <p id="stationDesc" style="margin: 12px 0 16px; font-size: 0.92rem; line-height: 1.55; color: var(--ink);">
+            Deep reasoning, distributed system trade-off evaluation, PostGIS index planning, and edge-case
+            documentation.</p>
+          <div class="station-detail-footer"
+            style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; border-top: 1px solid var(--line); padding-top: 12px;">
+            <span id="stationMetric"
+              style="font-family: 'Space Mono', monospace; font-size: 0.74rem; color: var(--accent); font-weight: 700;">Engine:
+              Anthropic Claude 3.7 Sonnet</span>
             <button type="button" class="station-jump-btn" id="stationJumpBtn">Jump to Stage 01</button>
           </div>
         </div>
@@ -2633,7 +2764,7 @@
     <section id="skills">
       <div class="wrap">
         <div class="section-head">
-          <div class="eyebrow">04 / Capabilities</div>
+          <div class="eyebrow">Capabilities</div>
           <h2>Skills &amp; Methodologies</h2>
           <p>The technical foundation and commercial acumen backing every product I deliver.</p>
         </div>
@@ -2733,18 +2864,19 @@
     </section>
 
     <!-- ─── HOBBIES / CURIOSITY SECTION ─── -->
-        <!-- ─── EDUCATION & CREDENTIALS ─── -->
+    <!-- ─── EDUCATION & CREDENTIALS ─── -->
     <section id="education">
       <div class="wrap">
         <div class="section-head">
-          <div class="eyebrow">05 / Education &amp; Credentials</div>
+          <div class="eyebrow">Education &amp; Credentials</div>
           <h2>Academic Foundation &amp; Certifications</h2>
-          <p>Formal university degree combined with certified programs from online schools backing every engineering and architecture decision.</p>
+          <p>Formal university degree combined with certified programs from online schools backing every engineering and
+            architecture decision.</p>
         </div>
 
         <!-- Primary Credentials: Academic Degree + Codar Verified Certificate -->
         <div class="edu-primary-grid">
-          
+
           <!-- Card 1: B.Sc. in Computer Science (Ahmadu Bello University, Zaria) -->
           <div class="edu-card">
             <div>
@@ -2755,9 +2887,11 @@
               <h3 class="edu-title">B.Sc. in Computer Science</h3>
               <div class="edu-institution">Ahmadu Bello University (ABU) · Zaria, Kaduna State, Nigeria</div>
               <p class="edu-desc">
-                Undergraduate academic foundation in computational logic, programming paradigms, relational database concepts, operating systems, and network communication. Enhanced through rigorous, continuous self-directed systems engineering and practical product delivery.
+                Undergraduate academic foundation in computational logic, programming paradigms, relational database
+                concepts, operating systems, and network communication. Enhanced through rigorous, continuous
+                self-directed systems engineering and practical product delivery.
               </p>
-              
+
               <div class="edu-meta-grid">
                 <div class="edu-meta-item">
                   <span class="label">Institution</span>
@@ -2779,7 +2913,8 @@
             </div>
 
             <div class="edu-project-link">
-              <strong>Applied in Systems Engineering:</strong> Foundational theory underpinning Zenca's emergency state engine and NojoAgora's offline synchronization protocols.
+              <strong>Applied in Systems Engineering:</strong> Foundational theory underpinning Zenca's emergency state
+              engine and NojoAgora's offline synchronization protocols.
             </div>
           </div>
 
@@ -2793,13 +2928,15 @@
               <h3 class="edu-title">Certificate of Completion in Data Analysis</h3>
               <div class="edu-institution">Codar (Codar Africa) · Online Tech Academy</div>
               <p class="edu-desc">
-                Awarded for outstanding results and conduct in the Data Analysis Program. Recognized for exceptional achievement and proficiency in implementing and managing data analysis practices, statistical data validation, and exploratory models.
+                Awarded for outstanding results and conduct in the Data Analysis Program. Recognized for exceptional
+                achievement and proficiency in implementing and managing data analysis practices, statistical data
+                validation, and exploratory models.
               </p>
-              
+
               <div class="edu-meta-grid">
                 <div class="edu-meta-item">
                   <span class="label">Recipient Name</span>
-                  <span class="val">Baba Ahmed</span>
+                  <span class="val">Ahmed Baba Ahmed</span>
                 </div>
                 <div class="edu-meta-item">
                   <span class="label">Certificate ID</span>
@@ -2817,7 +2954,8 @@
             </div>
 
             <div class="edu-project-link">
-              <strong>Applied in Projects:</strong> Agricultural price discovery algorithms for NojoAgora, emergency incident spatial telemetry in Zenca, and statistical market backtesting.
+              <strong>Applied in Projects:</strong> Agricultural price discovery algorithms for NojoAgora, emergency
+              incident spatial telemetry in Zenca, and statistical market backtesting.
             </div>
           </div>
 
@@ -2826,7 +2964,7 @@
         <!-- Row 2: Specialized Online School Credentials -->
         <h3 class="cert-grid-title">Specialized Online School Credentials</h3>
         <div class="cert-grid">
-          
+
           <!-- Cert 1: AltSchool Africa -->
           <div class="cert-card">
             <div>
@@ -2834,7 +2972,8 @@
               <h4 class="cert-card-title">Backend Engineering &amp; Distributed Systems</h4>
               <div class="cert-card-issuer">Associated Project: Zenca Guardian Network</div>
               <p class="cert-card-skills">
-                PostgreSQL database architecture, API engineering, microservices orchestration, data modeling, and NDPR privacy standards.
+                PostgreSQL database architecture, API engineering, microservices orchestration, data modeling, and NDPR
+                privacy standards.
               </p>
             </div>
             <div class="cert-card-app">
@@ -2849,7 +2988,8 @@
               <h4 class="cert-card-title">Cloud Native &amp; Serverless Infrastructure</h4>
               <div class="cert-card-issuer">Associated Project: Supabase Edge Architecture</div>
               <p class="cert-card-skills">
-                Edge compute functions, high-availability PostgreSQL clustering, event-driven pipelines, and serverless reliability.
+                Edge compute functions, high-availability PostgreSQL clustering, event-driven pipelines, and serverless
+                reliability.
               </p>
             </div>
             <div class="cert-card-app">
@@ -2864,7 +3004,8 @@
               <h4 class="cert-card-title">Quantitative Modeling &amp; Algorithmic Systems</h4>
               <div class="cert-card-issuer">Associated Project: MetaTrader 5 Institutional EAs</div>
               <p class="cert-card-skills">
-                Order block structure shift recognition, VWAP mean-reversion modeling, multi-buffer indicator caching, and drawdown risk caps.
+                Order block structure shift recognition, VWAP mean-reversion modeling, multi-buffer indicator caching,
+                and drawdown risk caps.
               </p>
             </div>
             <div class="cert-card-app">
@@ -2879,7 +3020,8 @@
               <h4 class="cert-card-title">Relational Databases &amp; API Development</h4>
               <div class="cert-card-issuer">Associated Project: NojoAgora &amp; Arrman Stores</div>
               <p class="cert-card-skills">
-                Offline queue persistence, deterministic Last-Write-Wins conflict resolution, monotonic sequencing, and Paystack cryptographic escrow.
+                Offline queue persistence, deterministic Last-Write-Wins conflict resolution, monotonic sequencing, and
+                Paystack cryptographic escrow.
               </p>
             </div>
             <div class="cert-card-app">
@@ -2895,7 +3037,7 @@
     <section id="hobbies">
       <div class="wrap">
         <div class="section-head">
-          <div class="eyebrow">06 / Offline Interests</div>
+          <div class="eyebrow">Offline Interests</div>
           <h2>The things that keep me curious.</h2>
           <p>Curiosity is not detached from engineering. Observation, pacing, scale, and pattern recognition originate
             outside code.</p>
@@ -2959,7 +3101,7 @@
       <div class="wrap">
         <div class="contact-wrapper">
           <div class="contact-hero-text">
-            <div class="eyebrow">07 / Contact · Lagos, Nigeria</div>
+            <div class="eyebrow">Contact &middot; Lagos, Nigeria</div>
             <h2>Let's build something enduring.</h2>
             <p>Have a venture to build, an architectural challenge to untangle, or need a technical partner with
               full-stack and quantitative depth? Send a note and tell me what you're working on.</p>
@@ -3010,8 +3152,9 @@
   <!-- ─── FOOTER ─── -->
   <footer>
     <div class="wrap">
-      <p>Babs (Ahmed Baba) | Product Builder, Systems Engineer &amp; Technical Founder · Lagos, Nigeria</p>
-      <p style="margin-top: 6px; font-size: 0.72rem; opacity: 0.75;">Designed with Fraunces, Inter &amp; Space Mono ·
+      <p>Ahmed Baba Ahmed (Babs) | Product Builder, Systems Engineer &amp; Technical Founder &middot; Lagos, Nigeria</p>
+      <p style="margin-top: 6px; font-size: 0.72rem; opacity: 0.75;">Designed with Fraunces, Inter &amp; Space Mono
+        &middot;
         Zero Heavy Framework Dependencies</p>
     </div>
   </footer>
@@ -3182,24 +3325,27 @@
         });
       }
 
-      // ─── Project Filter System ───
+      // ─── Project Filter System (Rock-Solid Multi-Category Matching) ───
       const filterBtns = document.querySelectorAll('.filter-btn');
       const projectCards = document.querySelectorAll('.project-card');
 
       filterBtns.forEach(btn => {
-        btn.addEventListener('click', function () {
+        btn.addEventListener('click', (e) => {
+          const currentBtn = e.currentTarget;
           filterBtns.forEach(b => b.classList.remove('active'));
-          this.classList.add('active');
-          const filter = this.getAttribute('data-filter');
+          currentBtn.classList.add('active');
+          const filter = (currentBtn.getAttribute('data-filter') || 'all').toLowerCase();
 
           projectCards.forEach(card => {
-            const cat = card.getAttribute('data-cat') || '';
-            if (filter === 'all' || cat.includes(filter)) {
-              card.style.display = 'flex';
+            const cat = (card.getAttribute('data-category') || card.getAttribute('data-cat') || '').toLowerCase();
+            if (filter === 'all' || cat === filter || cat.includes(filter)) {
+              card.style.display = '';
               card.style.opacity = '1';
+              card.style.pointerEvents = 'auto';
             } else {
               card.style.display = 'none';
               card.style.opacity = '0';
+              card.style.pointerEvents = 'none';
             }
           });
         });
@@ -3210,7 +3356,7 @@
         {
           stepNum: "01",
           name: "Research",
-          title: "01 / Rapid Problem Research",
+          title: "Rapid Problem Research",
           desc: "Synthesizing domain documentation, API rate limits, and competitor vulnerabilities before writing a single line of application code.",
           tags: ["Claude 3.7", "Deep Research", "PostGIS Specs"],
           primaryTool: "Claude 3.7 Sonnet",
@@ -3232,7 +3378,7 @@
         {
           stepNum: "02",
           name: "Analysis",
-          title: "02 / Architectural Analysis & Trade-Offs",
+          title: "Architectural Analysis & Trade-Offs",
           desc: "Stress-testing edge cases, distributed failure modes, and database connection pools under adverse network constraints.",
           tags: ["Supabase", "PostgreSQL RLS", "Connection Pooling", "Failover"],
           primaryTool: "Claude 3.7 & DeepSeek-R1",
@@ -3254,7 +3400,7 @@
         {
           stepNum: "03",
           name: "Code",
-          title: "03 / Production Code Synthesis",
+          title: "Production Code Synthesis",
           desc: "Generating type-safe primitives, defensive error boundaries, and zero-allocation parsing routines using Cursor and Claude.",
           tags: ["TypeScript", "Next.js 15", "Cursor IDE", "Zod"],
           primaryTool: "Cursor IDE & Sonnet 3.7",
@@ -3276,7 +3422,7 @@
         {
           stepNum: "04",
           name: "Prototyping",
-          title: "04 / Rapid Prototyping & Schema Design",
+          title: "Rapid Prototyping & Schema Design",
           desc: "Scaffolding responsive layouts, UI states, token systems, and database migrations in minutes rather than days.",
           tags: ["Figma Variables", "Design Tokens", "Vanilla CSS", "Micro-Interactions"],
           primaryTool: "Figma MCP & Cursor",
@@ -3298,7 +3444,7 @@
         {
           stepNum: "05",
           name: "Testing",
-          title: "05 / Defensive Testing & Edge Case Fuzzing",
+          title: "Defensive Testing & Edge Case Fuzzing",
           desc: "Generating generative property-based tests, mocking chaotic network latency, and probing race conditions.",
           tags: ["Vitest", "Property Testing", "Chaos Engineering", "Fuzzing"],
           primaryTool: "Vitest & Claude 3.7",
@@ -3320,7 +3466,7 @@
         {
           stepNum: "06",
           name: "Agentic Ops",
-          title: "06 / Agentic Ops & CI/CD Self-Healing",
+          title: "Agentic Ops & CI/CD Self-Healing",
           desc: "Deploying automated GitHub Actions, anomaly detection bots, and self-healing schema migration rollbacks.",
           tags: ["GitHub Actions", "PostgreSQL Migrations", "Autonomous CI", "Sentry"],
           primaryTool: "GitHub Actions & Autonomous Bots",
@@ -3341,36 +3487,36 @@
         }
       ];
 
-      // Workbench Stations metadata
+      // Workbench Stations metadata (Engineering Precision)
       const motionStationsData = {
         github: {
-          title: "GitHub Workbench Station",
-          desc: "Continuous integration, automated security scanning, branch protection policies, and autonomous pull-request review bots.",
-          metric: "Integration: Actions & Webhooks",
+          title: "GitHub Actions CI/CD Sentinel",
+          desc: "Automated continuous integration, ephemeral database migration spin-up, table-lock DDL auditing, and branch protection sentinels.",
+          metric: "Integration: GitHub Actions & Webhooks",
           stageIndex: 5
         },
         claude: {
-          title: "Claude 3.7 Intelligence Station",
-          desc: "Deep reasoning, architectural trade-off analysis, domain synthesis, and edge-case documentation.",
-          metric: "Model: Claude 3.7 Sonnet",
+          title: "Claude 3.7 Architectural Reasoning",
+          desc: "Deep reasoning, distributed system trade-off evaluation, PostGIS index planning, and edge-case documentation.",
+          metric: "Engine: Anthropic Claude 3.7 Sonnet",
           stageIndex: 0
         },
         cursor: {
-          title: "Cursor AI IDE Station",
-          desc: "Real-time inline code synthesis, multi-file codebase indexing, refactoring, and strict type generation.",
-          metric: "Environment: Local Cursor IDE",
+          title: "Cursor IDE Type-Safe Synthesis",
+          desc: "Full-codebase semantic indexing, Zod schema validation generation, idempotent route handler drafting, and strict TypeScript types.",
+          metric: "Environment: Local Cursor Engine",
           stageIndex: 2
         },
         figma: {
-          title: "Figma UI/UX Station",
-          desc: "Design tokens, color variable systems, component hierarchy, and accessible layout prototyping.",
-          metric: "Tooling: Figma Variables & Tokens",
+          title: "Figma WCAG AAA Design Tokens",
+          desc: "System token variables, high-contrast sunlight readability components (12.4:1 ratio), and zero-dependency emergency HUD layouts.",
+          metric: "Specification: Design Tokens & WCAG AAA",
           stageIndex: 3
         },
         supabase: {
-          title: "Supabase & PostgreSQL Station",
-          desc: "Serverless Edge Functions, PostGIS spatial queries, Row Level Security (RLS), real-time WebSockets, and database persistence.",
-          metric: "Infrastructure: PostGIS & Supabase",
+          title: "Supabase & PostGIS Spatial Cluster",
+          desc: "Serverless Edge Functions, 2D GIST bounding-box indexing, Row Level Security (RLS), and sub-15ms incident proximity queries.",
+          metric: "Infrastructure: PostgreSQL & PostGIS Cluster",
           stageIndex: 1
         }
       };

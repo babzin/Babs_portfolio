@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae | Ahmed Baba Ahmed - Systems Engineer &amp; Algorithmic Developer</title>
+  <meta name="description"
+    content="Curriculum Vitae of Ahmed Baba Ahmed: Product-Driven Full-Stack Systems Engineer and Algorithmic Quantitative Developer based in Lagos, Nigeria.">
+
+  <!-- Security & Privacy Headers -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Google Fonts: Editorial Serif + Neutral Sans + Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      /* Warm Editorial Light Theme (Default) */
+      --bg: #F7F5F0;
+      --bg-alt: #EFECE3;
+      --card-bg: #FFFFFF;
+      --card-border: #E2DDD0;
+      --ink: #222621;
+      --muted: #62655C;
+      --accent: #3E5B4A;
+      --accent-soft: #DCE7DF;
+      --clay: #9E643E;
+      --clay-soft: #F5EAE2;
+      --line: #E2DDD0;
+      --code-bg: #191D1A;
+      --code-line: #2D352E;
+      --code-text: #DFDDD2;
+      --code-accent: #86B793;
+      --radius-sm: 4px;
+      --radius: 8px;
+      --radius-lg: 12px;
+      --maxw: 920px;
+      --nav-bg: rgba(247, 245, 240, 0.94);
+      --shadow-sm: 0 1px 4px rgba(34, 38, 33, 0.04);
+      --shadow: 0 8px 24px rgba(34, 38, 33, 0.07);
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0B0D0E;
+      --bg-alt: #131718;
+      --card-bg: #181C1D;
+      --card-border: #262D2F;
+      --ink: #ECEAE4;
+      --muted: #959B96;
+      --accent: #86B793;
+      --accent-soft: #1C2620;
+      --clay: #D98C5F;
+      --clay-soft: #2B1E17;
+      --line: #262D2F;
+      --code-bg: #111415;
+      --code-line: #202628;
+      --code-text: #ECEAE4;
+      --code-accent: #86B793;
+      --nav-bg: rgba(11, 13, 14, 0.94);
+      --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.3);
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      font-size: 0.95rem;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      padding-bottom: 80px;
+    }
+
+    /* Action & Navigation Bar */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--nav-bg);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 24px;
+    }
+
+    .top-bar-inner {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .nav-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--ink);
+      text-decoration: none;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      transition: color 0.2s ease;
+    }
+
+    .nav-back-link:hover {
+      color: var(--accent);
+    }
+
+    .action-cluster {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      font-family: 'Space Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn-action.primary {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .btn-action.primary:hover {
+      background: var(--accent);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .btn-action.secondary {
+      background: var(--card-bg);
+      color: var(--ink);
+      border-color: var(--line);
+    }
+
+    .btn-action.secondary:hover {
+      background: var(--bg-alt);
+      border-color: var(--ink);
+    }
+
+    .theme-toggle-btn {
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      color: var(--ink);
+      padding: 7px 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.74rem;
+      transition: all 0.2s ease;
+    }
+
+    .theme-toggle-btn:hover {
+      border-color: var(--ink);
+    }
+
+    /* CV Document Sheet */
+    .cv-wrap {
+      max-width: var(--maxw);
+      margin: 36px auto 0;
+      padding: 0 24px;
+    }
+
+    .cv-sheet {
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      padding: 56px 64px;
+    }
+
+    /* Header Section */
+    .cv-header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 32px;
+      margin-bottom: 32px;
+    }
+
+    .cv-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 2.8rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .cv-role {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 18px;
+    }
+
+    .cv-contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .cv-contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .cv-contact-item a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .cv-contact-item a:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Sections */
+    .cv-section {
+      margin-bottom: 36px;
+      page-break-inside: avoid;
+    }
+
+    .cv-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-label {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .section-label span {
+      font-weight: 400;
+      color: var(--muted);
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    .summary-text {
+      color: var(--ink);
+      font-size: 0.96rem;
+      line-height: 1.7;
+    }
+
+    /* Skills Table */
+    .skills-summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.88rem;
+    }
+
+    .skills-summary-table tr {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .skills-summary-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .skills-summary-table td {
+      padding: 10px 0;
+      vertical-align: top;
+    }
+
+    .skills-category {
+      width: 28%;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink);
+      padding-right: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .skills-items {
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* Experience & Projects */
+    .entry-item {
+      margin-bottom: 28px;
+      page-break-inside: avoid;
+    }
+
+    .entry-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .entry-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .entry-role {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .entry-meta {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .entry-desc {
+      color: var(--ink);
+      font-size: 0.90rem;
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    .entry-bullets {
+      list-style-type: none;
+      padding-left: 0;
+      margin-bottom: 12px;
+    }
+
+    .entry-bullets li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.55;
+      margin-bottom: 6px;
+    }
+
+    .entry-bullets li::before {
+      content: "•";
+      position: absolute;
+      left: 4px;
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    .entry-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .entry-tag {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      padding: 3px 8px;
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      color: var(--muted);
+    }
+
+    /* Education & Credentials Section */
+    .edu-entry {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 24px;
+      page-break-inside: avoid;
+    }
+
+    .edu-card-cv {
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+    }
+
+    .edu-card-cv.featured {
+      border-color: var(--accent);
+    }
+
+    .edu-card-type {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .edu-card-degree {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .edu-card-school {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .edu-card-detail {
+      font-size: 0.82rem;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    .edu-card-meta {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-family: 'Space Mono', monospace;
+      font-size: 0.70rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Specialized Online School Grid */
+    .specialized-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .spec-item {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      background: var(--card-bg);
+    }
+
+    .spec-item strong {
+      font-size: 0.86rem;
+      color: var(--ink);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .spec-item .spec-school {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.70rem;
+      color: var(--accent);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .spec-item p {
+      font-size: 0.80rem;
+      color: var(--muted);
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    /* Footer Note */
+    .cv-footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Print Formatting Rules (A4 / Save as PDF) */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 10mm 14mm 10mm 14mm;
+      }
+
+      body {
+        background: #FFFFFF !important;
+        color: #111111 !important;
+        padding-bottom: 0 !important;
+        font-size: 9.5pt !important;
+        line-height: 1.4 !important;
+      }
+
+      .top-bar,
+      .cv-footer-actions {
+        display: none !important;
+      }
+
+      .cv-wrap {
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      .cv-sheet {
+        background: #FFFFFF !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        border-radius: 0 !important;
+      }
+
+      .cv-header {
+        padding-bottom: 16px !important;
+        margin-bottom: 20px !important;
+        border-bottom: 1.5pt solid #222222 !important;
+      }
+
+      .cv-name {
+        font-size: 24pt !important;
+        margin-bottom: 4px !important;
+        color: #000000 !important;
+      }
+
+      .cv-role {
+        font-size: 11pt !important;
+        margin-bottom: 10px !important;
+        color: #244738 !important;
+      }
+
+      .cv-contact-grid {
+        font-size: 7.5pt !important;
+        gap: 8px 16px !important;
+        color: #333333 !important;
+      }
+
+      .cv-section {
+        margin-bottom: 20px !important;
+        page-break-inside: avoid;
+      }
+
+      .section-label {
+        font-size: 7.5pt !important;
+        margin-bottom: 10px !important;
+        padding-bottom: 4px !important;
+        border-bottom: 1pt solid #CCCCCC !important;
+        color: #244738 !important;
+      }
+
+      .entry-item {
+        margin-bottom: 16px !important;
+        page-break-inside: avoid;
+      }
+
+      .entry-title {
+        font-size: 11pt !important;
+      }
+
+      .entry-bullets li {
+        font-size: 8.5pt !important;
+        line-height: 1.4 !important;
+        margin-bottom: 3px !important;
+      }
+
+      .entry-tags {
+        display: none !important;
+      }
+
+      .edu-entry {
+        gap: 16px !important;
+        margin-bottom: 16px !important;
+      }
+
+      .edu-card-cv {
+        background: #FDFDFD !important;
+        border: 1pt solid #DDDDDD !important;
+        padding: 12px 16px !important;
+      }
+
+      .specialized-grid {
+        gap: 8px !important;
+      }
+
+      .spec-item {
+        border: 1pt solid #DDDDDD !important;
+        padding: 10px 12px !important;
+        background: #FFFFFF !important;
+      }
+
+      .cv-footer {
+        margin-top: 20px !important;
+        padding-top: 12px !important;
+        font-size: 7pt !important;
+      }
+
+      a {
+        color: #000000 !important;
+        text-decoration: none !important;
+      }
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .cv-sheet {
+        padding: 36px 24px;
+      }
+
+      .cv-name {
+        font-size: 2.2rem;
+      }
+
+      .edu-entry {
+        grid-template-columns: 1fr;
+      }
+
+      .specialized-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-category {
+        width: 35%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top Action & Navigation Bar -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <a href="my portfolio.html" class="nav-back-link">
+        &larr; Return to Portfolio
+      </a>
+
+      <div class="action-cluster">
+        <button type="button" class="btn-action primary" id="printPdfBtn" title="Download formatted PDF">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download CV (PDF)
+        </button>
+
+        <button type="button" class="btn-action secondary" id="downloadTxtBtn" title="Download Plain Text CV">
+          Download Text (.txt)
+        </button>
+
+        <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme">
+          <span id="themeLabel">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main CV Document Wrapper -->
+  <main class="cv-wrap">
+    <article class="cv-sheet">
+
+      <!-- Header: Identity & Contact -->
+      <header class="cv-header">
+        <h1 class="cv-name">Ahmed Baba Ahmed</h1>
+        <div class="cv-role">Full-Stack Systems Engineer &amp; Algorithmic Quantitative Developer</div>
+
+        <div class="cv-contact-grid">
+          <div class="cv-contact-item">
+            <span>Location:</span>
+            <strong>Lagos, Nigeria</strong>
+          </div>
+          <div class="cv-contact-item">
+            <span>Email:</span>
+            <a href="mailto:hammedbaba963@gmail.com">hammedbaba963@gmail.com</a>
+          </div>
+          <div class="cv-contact-item">
+            <span>WhatsApp / Phone:</span>
+            <a href="https://wa.me/2347066618110" target="_blank" rel="noopener noreferrer">+234 706 661 8110</a>
+          </div>
+          <div class="cv-contact-item">
+            <span>Interactive Portfolio:</span>
+            <a href="my portfolio.html">my portfolio.html</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Executive Summary -->
+      <section class="cv-section">
+        <h2 class="section-label">Executive Summary</h2>
+        <p class="summary-text">
+          Product-driven full-stack software engineer and quantitative algorithmic builder with 4+ years of systems
+          architecture experience across emerging markets. Specialized in designing resilient, offline-first mobile
+          applications (SQLite synchronization over intermittent connectivity), zero-cost serverless backends (Supabase
+          Edge Functions &amp; PostGIS geospatial clusters), and disciplined mathematical trading robots (MQL5). Proven
+          capacity to take complete products from market validation to production deployment with rigorous security,
+          automated CI/CD, and business model design.
+        </p>
+      </section>
+
+      <!-- Core Technical Competencies -->
+      <section class="cv-section">
+        <h2 class="section-label">Core Technical Competencies</h2>
+        <table class="skills-summary-table">
+          <tbody>
+            <tr>
+              <td class="skills-category">Languages</td>
+              <td class="skills-items">TypeScript, JavaScript (ESNext), MQL5 (MetaQuotes Language 5), SQL, Python,
+                HTML5, CSS3</td>
+            </tr>
+            <tr>
+              <td class="skills-category">Frontend &amp; Mobile</td>
+              <td class="skills-items">React Native, Expo, Next.js, React, Responsive Layouts, WCAG Accessibility
+                Tokens, Offline SQLite Caching</td>
+            </tr>
+            <tr>
+              <td class="skills-category">Backend &amp; Database</td>
+              <td class="skills-items">Node.js, Express, PostgreSQL, PostGIS (2D GIST Spatial Indexing), Supabase, Edge
+                Functions, SQLite, RESTful APIs, Webhooks</td>
+            </tr>
+            <tr>
+              <td class="skills-category">Quantitative Finance</td>
+              <td class="skills-items">MetaTrader 5 (MT5), Algorithmic Expert Advisors (EAs), Order Flow Liquidity
+                Sweeps, VWAP Mean Reversion, Risk Modeling</td>
+            </tr>
+            <tr>
+              <td class="skills-category">DevOps &amp; Security</td>
+              <td class="skills-items">Git, GitHub Actions CI/CD, Content Security Policy (CSP), Row Level Security
+                (RLS), NDPR Compliance, Paystack Escrow Integration</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Featured Systems & Professional Experience -->
+      <section class="cv-section">
+        <h2 class="section-label">Featured Production Systems &amp; Engineering Experience</h2>
+
+        <!-- Project 1: Zenca -->
+        <div class="entry-item">
+          <div class="entry-header">
+            <h3 class="entry-title">Zenca: Proximity Guardian Network</h3>
+            <span class="entry-role">Sole Architect &amp; Technical Founder</span>
+          </div>
+          <div class="entry-meta">Emergency SOS Network · Mobile App &amp; Government Agency Portal · 2023 to Present
+          </div>
+          <p class="entry-desc">
+            Engineered a citizen safety ecosystem dispatching verified neighborhood guardians within 500 meters of an
+            incident, backed by a real-time command portal for municipal security agencies.
+          </p>
+          <ul class="entry-bullets">
+            <li>Architected 10 serverless Supabase Edge Functions handling geofenced dispatching, automated guardian
+              matchmaking, and the "Echo Delete" false-alarm verification protocol.</li>
+            <li>Implemented 2D GIST bounding-box indexing in PostGIS, maintaining sub-15ms proximity query response
+              under simulated 5,000 requests/second load.</li>
+            <li>Built a 25+ screen cross-platform React Native application featuring background location telemetry and
+              Firebase Cloud Messaging (FCM) high-priority push dispatch.</li>
+            <li>Designed a sustainable B2G licensing model ($0/month hosting cost tier at 10,000 DAU; annual agency
+              contract provisioning).</li>
+          </ul>
+          <div class="entry-tags">
+            <span class="entry-tag">React Native</span>
+            <span class="entry-tag">Supabase</span>
+            <span class="entry-tag">PostGIS</span>
+            <span class="entry-tag">TypeScript</span>
+            <span class="entry-tag">FCM</span>
+            <span class="entry-tag">Edge Functions</span>
+          </div>
+        </div>
+
+        <!-- Project 2: NojoAgora -->
+        <div class="entry-item">
+          <div class="entry-header">
+            <h3 class="entry-title">NojoAgora: "From Soil to Sale"</h3>
+            <span class="entry-role">Lead Systems Architect &amp; Developer</span>
+          </div>
+          <div class="entry-meta">Agritech B2B Marketplace · Offline-First Architecture · 2024 to Present</div>
+          <p class="entry-desc">
+            Direct marketplace connecting smallholder rural farmers to urban produce wholesalers, cutting post-harvest
+            spoilage and eliminating exploitative middleman fees.
+          </p>
+          <ul class="entry-bullets">
+            <li>Designed an offline-first SQLite synchronization engine allowing farmers in rural belts with
+              intermittent 2G/3G connectivity to log crops, bids, and transactions seamlessly.</li>
+            <li>Created a conflict-free resolution queue reconciling offline orders upon network restoration without
+              transactional data loss.</li>
+            <li>Integrated automated SMS status fallbacks alongside Paystack escrow settlement to ensure verified
+              payment release upon physical delivery inspection.</li>
+            <li>Onboarded 150+ smallholder farmers across pilot agricultural clusters.</li>
+          </ul>
+          <div class="entry-tags">
+            <span class="entry-tag">React Native</span>
+            <span class="entry-tag">Node.js</span>
+            <span class="entry-tag">SQLite Sync</span>
+            <span class="entry-tag">Paystack Escrow</span>
+            <span class="entry-tag">SMS Gateway</span>
+          </div>
+        </div>
+
+        <!-- Project 3: Arrman -->
+        <div class="entry-item">
+          <div class="entry-header">
+            <h3 class="entry-title">Arrman: Luxury Streetwear Platform</h3>
+            <span class="entry-role">Lead Full-Stack Developer</span>
+          </div>
+          <div class="entry-meta">Headless E-Commerce · Next.js &amp; Secure Checkout · 2024</div>
+          <p class="entry-desc">
+            High-performance digital commerce platform delivering editorial brand aesthetics, responsive catalog
+            browsing, and instant payment confirmation.
+          </p>
+          <ul class="entry-bullets">
+            <li>Engineered a headless Next.js frontend with server-side rendering, achieving sub-1.2s Largest Contentful
+              Paint (LCP) and 99/100 Lighthouse performance score.</li>
+            <li>Implemented secure Paystack webhook handlers with HMAC SHA512 signature verification to prevent payment
+              spoofing and duplicate cart processing.</li>
+            <li>Constructed an administrative inventory management dashboard with live stock depletion alerts.</li>
+          </ul>
+          <div class="entry-tags">
+            <span class="entry-tag">Next.js</span>
+            <span class="entry-tag">TypeScript</span>
+            <span class="entry-tag">Paystack</span>
+            <span class="entry-tag">Tailored CSS</span>
+          </div>
+        </div>
+
+        <!-- Project 4: Quantitative Algorithmic EAs -->
+        <div class="entry-item">
+          <div class="entry-header">
+            <h3 class="entry-title">Quantitative Algorithmic Systems Suite (MQL5)</h3>
+            <span class="entry-role">Quantitative Systems Engineer</span>
+          </div>
+          <div class="entry-meta">MetaTrader 5 Algorithmic Bots · 10+ EAs &amp; Indicators · 2022 to Present</div>
+          <p class="entry-desc">
+            Suite of production algorithmic trading engines developed for institutional FX and commodities markets,
+            driven by strict risk mathematics and automated order flow confluences.
+          </p>
+          <ul class="entry-bullets">
+            <li><strong>SMC Institutional Footprint EA:</strong> Automates order block detection, liquidity sweeps, and
+              Fair Value Gaps (FVG) with dynamic 1.5% maximum position risk caps and multi-lot partial take-profits.
+            </li>
+            <li><strong>Session VWAP Dynamic Scalper:</strong> Exploits intraday mean-reversion around Volume Weighted
+              Average Price (VWAP) across standard deviation bands (1σ, 2σ, 3σ) with ATR volatility stops.</li>
+            <li><strong>Consolidated Momentum Breakout EA:</strong> Captures structural expansion following protracted
+              range compression via ATR-normalized trailing stop management.</li>
+            <li><strong>Ichimoku Cloud Trend Rider:</strong> Multi-timeframe trend-following algorithm confirming
+              entries via Kumo twist dynamics and Chikou Span momentum filtering.</li>
+          </ul>
+          <div class="entry-tags">
+            <span class="entry-tag">MQL5</span>
+            <span class="entry-tag">MetaTrader 5</span>
+            <span class="entry-tag">Quantitative Modeling</span>
+            <span class="entry-tag">Risk Management</span>
+            <span class="entry-tag">Backtesting</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Academic Foundation & Verified Credentials -->
+      <section class="cv-section">
+        <h2 class="section-label">Academic Foundation &amp; Verified Certifications</h2>
+
+        <div class="edu-entry">
+          <!-- ABU Zaria -->
+          <div class="edu-card-cv">
+            <div class="edu-card-type">Academic Degree</div>
+            <h3 class="edu-card-degree">B.Sc. in Computer Science</h3>
+            <div class="edu-card-school">Ahmadu Bello University (ABU) · Zaria, Kaduna State, Nigeria</div>
+            <p class="edu-card-detail">
+              Undergraduate education covering computational theory, programming paradigms, relational database
+              normalization, operating systems, and network communication. Strengthened through continuous, disciplined
+              practical systems development.
+            </p>
+            <div class="edu-card-meta">
+              <span>Classification: Third Class Honours</span>
+              <span>Focus: Computer Science</span>
+            </div>
+          </div>
+
+          <!-- Codar Africa -->
+          <div class="edu-card-cv featured">
+            <div class="edu-card-type">Online School Credential</div>
+            <h3 class="edu-card-degree">Certificate in Data Analysis</h3>
+            <div class="edu-card-school">Codar (Codar Africa) · Online Tech Academy</div>
+            <p class="edu-card-detail">
+              Awarded for outstanding performance in the Data Analysis Program. Mastered exploratory data analysis,
+              statistical model validation, data pipeline processing, and visual telemetry reporting.
+            </p>
+            <div class="edu-card-meta">
+              <span>Certificate ID: 17720625981YQ</span>
+              <span>Issue Date: 18.06.2026</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Specialized Online Schools -->
+        <h3
+          style="font-size: 0.92rem; font-family: 'Space Mono', monospace; text-transform: uppercase; color: var(--ink); margin-bottom: 10px; letter-spacing: 0.04em;">
+          Specialized Online School Credentials</h3>
+        <div class="specialized-grid">
+          <div class="spec-item">
+            <strong>Backend Engineering &amp; Distributed Systems</strong>
+            <span class="spec-school">Applied in: AltSchool Africa (Online School)</span>
+            <p>PostgreSQL schema design, microservices orchestration, resilient REST APIs, and NDPR compliance
+              protocols.</p>
+          </div>
+          <div class="spec-item">
+            <strong>Cloud Native &amp; Serverless Infrastructure</strong>
+            <span class="spec-school">Applied in: Udacity (Online School)</span>
+            <p>Serverless Edge Functions, high-availability data replication, asynchronous queues, and zero-cost scaling
+              tiers.</p>
+          </div>
+          <div class="spec-item">
+            <strong>Quantitative Modeling &amp; Algorithmic Systems</strong>
+            <span class="spec-school">Applied in: Corporate Finance Institute &amp; MQL5</span>
+            <p>Algorithmic order execution, liquidity sweeps, multi-buffer indicator caching, and drawdown risk caps.
+            </p>
+          </div>
+          <div class="spec-item">
+            <strong>Relational Databases &amp; System Architecture</strong>
+            <span class="spec-school">Applied in: freeCodeCamp (Online School)</span>
+            <p>Database indexing, ACID transaction guarantees, spatial PostGIS queries, and clean full-stack
+              architecture.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Document Footer -->
+      <footer class="cv-footer">
+        <div>Ahmed Baba Ahmed &middot; Curriculum Vitae</div>
+        <div>Verified &amp; Shipped Systems · Lagos, Nigeria</div>
+      </footer>
+
+    </article>
+  </main>
+
+  <script>
+    // ─── Theme Synchronization with Portfolio ───
+    (function () {
+      const htmlEl = document.documentElement;
+      const themeToggleBtn = document.getElementById('themeToggleBtn');
+      const themeLabel = document.getElementById('themeLabel');
+
+      function applyTheme(theme) {
+        htmlEl.setAttribute('data-theme', theme);
+        if (themeLabel) themeLabel.textContent = (theme === 'dark') ? 'Dark' : 'Light';
+        try { localStorage.setItem('babs_theme', theme); } catch (e) { }
+      }
+
+      const savedTheme = (function () {
+        try { return localStorage.getItem('babs_theme'); } catch (e) { return null; }
+      })() || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+
+      applyTheme(savedTheme);
+
+      if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', function () {
+          const current = htmlEl.getAttribute('data-theme') || 'light';
+          applyTheme(current === 'dark' ? 'light' : 'dark');
+        });
+      }
+    })();
+
+    // ─── Download CV (PDF) via Print Dialog ───
+    document.getElementById('printPdfBtn').addEventListener('click', function () {
+      window.print();
+    });
+
+    // ─── Download Plain Text CV (.txt) ───
+    document.getElementById('downloadTxtBtn').addEventListener('click', function () {
+      const cvText = `AHMED BABA AHMED (BABS)
+Full-Stack Systems Engineer & Algorithmic Quantitative Developer
+Lagos, Nigeria | hammedbaba963@gmail.com | +234 706 661 8110
+Portfolio: https://localhost:8080/my%20portfolio.html
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+Product-driven full-stack software engineer and quantitative algorithmic builder with 4+ years of systems architecture experience across emerging markets. Specialized in designing resilient, offline-first mobile applications (SQLite synchronization over intermittent connectivity), zero-cost serverless backends (Supabase Edge Functions & PostGIS geospatial clusters), and disciplined mathematical trading robots (MQL5). Proven capacity to take complete products from market validation to production deployment with rigorous security, automated CI/CD, and business model design.
+
+================================================================================
+CORE TECHNICAL COMPETENCIES
+================================================================================
+- Languages: TypeScript, JavaScript (ESNext), MQL5, SQL, Python, HTML5, CSS3
+- Frontend & Mobile: React Native, Expo, Next.js, React, Responsive Layouts, WCAG Accessibility Tokens
+- Backend & Cloud: Node.js, Express, PostgreSQL, PostGIS (2D GIST Spatial Indexing), Supabase, Edge Functions, SQLite, REST APIs
+- Quantitative Finance: MetaTrader 5 (MT5), Algorithmic Expert Advisors (EAs), Order Flow Liquidity Sweeps, VWAP Mean Reversion, Risk Modeling
+- DevOps & Security: Git, GitHub Actions CI/CD, Content Security Policy (CSP), Row Level Security (RLS), NDPR Compliance, Paystack Escrow
+
+================================================================================
+FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
+================================================================================
+1. ZENCA: PROXIMITY GUARDIAN NETWORK (Sole Architect & Technical Founder)
+   Emergency SOS Network | Mobile App & Agency Portal | 2023 to Present
+   - Architected 10 serverless Supabase Edge Functions handling geofenced dispatching, automated guardian matchmaking, and the "Echo Delete" false-alarm protocol.
+   - Implemented 2D GIST bounding-box indexing in PostGIS, maintaining sub-15ms proximity query response under simulated 5,000 req/sec load.
+   - Built a 25+ screen cross-platform React Native application featuring background location telemetry and Firebase Cloud Messaging (FCM).
+   - Designed a sustainable B2G licensing model ($0/month hosting cost tier at 10,000 DAU; annual agency contract provisioning).
+   - Tech: React Native, Supabase, PostGIS, TypeScript, FCM, Edge Functions.
+
+2. NOJOAGORA: "FROM SOIL TO SALE" (Lead Systems Architect & Developer)
+   Agritech B2B Marketplace | Offline-First Architecture | 2024 to Present
+   - Designed an offline-first SQLite synchronization engine allowing farmers in rural belts with intermittent 2G/3G connectivity to log crops, bids, and transactions seamlessly.
+   - Created a conflict-free resolution queue reconciling offline orders upon network restoration without transactional data loss.
+   - Integrated automated SMS status fallbacks alongside Paystack escrow settlement to ensure verified payment release upon physical delivery inspection.
+   - Tech: React Native, Node.js, SQLite Sync, Paystack Escrow, SMS Gateway.
+
+3. ARRMAN: LUXURY STREETWEAR PLATFORM (Lead Full-Stack Developer)
+   Headless E-Commerce | Next.js & Secure Checkout | 2024
+   - Engineered a headless Next.js frontend with server-side rendering, achieving sub-1.2s Largest Contentful Paint (LCP) and 99/100 Lighthouse performance score.
+   - Implemented secure Paystack webhook handlers with HMAC SHA512 signature verification to prevent payment spoofing and duplicate cart processing.
+   - Constructed an administrative inventory management dashboard with live stock depletion alerts.
+   - Tech: Next.js, TypeScript, Paystack, Tailored CSS.
+
+4. QUANTITATIVE ALGORITHMIC SYSTEMS SUITE (Quantitative Systems Engineer)
+   MetaTrader 5 Algorithmic Bots | 10+ EAs & Indicators | 2022 to Present
+   - SMC Institutional Footprint EA: Automates order block detection, liquidity sweeps, and Fair Value Gaps (FVG) with dynamic 1.5% maximum position risk caps and multi-lot partial take-profits.
+   - Session VWAP Dynamic Scalper: Exploits intraday mean-reversion around Volume Weighted Average Price (VWAP) across standard deviation bands (1s, 2s, 3s) with ATR volatility stops.
+   - Consolidated Momentum Breakout EA: Captures structural expansion following protracted range compression via ATR-normalized trailing stop management.
+   - Ichimoku Cloud Trend Rider: Multi-timeframe trend-following algorithm confirming entries via Kumo twist dynamics and Chikou Span momentum filtering.
+   - Tech: MQL5, MetaTrader 5, Quantitative Modeling, Risk Management, Backtesting.
+
+================================================================================
+ACADEMIC FOUNDATION & VERIFIED CREDENTIALS
+================================================================================
+- B.Sc. in Computer Science | Ahmadu Bello University (ABU), Zaria, Kaduna State, Nigeria
+  Classification: Third Class Honours
+  Undergraduate academic foundation covering computational theory, programming paradigms, relational database normalization, operating systems, and network communication.
+
+- Certificate in Data Analysis | Codar (Codar Africa) Online Tech Academy
+  Certificate ID: 17720625981YQ | Issue Date: 18.06.2026
+  Awarded for outstanding performance in the Data Analysis Program. Mastered exploratory data analysis, statistical model validation, data pipeline processing, and visual telemetry reporting.
+
+- Specialized Online School Credentials:
+  * Backend Engineering & Distributed Systems: AltSchool Africa (Online School)
+  * Cloud Native & Serverless Infrastructure: Udacity (Online School)
+  * Quantitative Modeling & Algorithmic Systems: Corporate Finance Institute & MQL5 (Online School)
+  * Relational Databases & System Architecture: freeCodeCamp (Online School)
+
+================================================================================
+Contact: hammedbaba963@gmail.com | +234 706 661 8110 | Lagos, Nigeria
+`;
+
+      const blob = new Blob([cvText], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'Ahmed_Baba_Ahmed_CV.txt';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+
+</html>
