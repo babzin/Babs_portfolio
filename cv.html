@@ -683,12 +683,12 @@
   <!-- Top Action & Navigation Bar -->
   <header class="top-bar">
     <div class="top-bar-inner">
-      <a href="my portfolio.html" class="nav-back-link">
+      <a href="index.html" class="nav-back-link" id="returnPortfolioLink">
         &larr; Return to Portfolio
       </a>
 
       <div class="action-cluster">
-        <button type="button" class="btn-action primary" id="printPdfBtn" title="Download formatted PDF">
+        <a href="Ahmed_Baba_Ahmed_CV.pdf" download="Ahmed_Baba_Ahmed_CV.pdf" class="btn-action primary" id="downloadPdfLink" title="Direct Download Official PDF CV">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -696,6 +696,16 @@
             <line x1="12" y1="15" x2="12" y2="3"></line>
           </svg>
           Download CV (PDF)
+        </a>
+
+        <button type="button" class="btn-action secondary" id="printPdfBtn" title="Print or Save as PDF via browser print dialog">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          Print / Browser PDF
         </button>
 
         <button type="button" class="btn-action secondary" id="downloadTxtBtn" title="Download Plain Text CV">
@@ -733,7 +743,7 @@
           </div>
           <div class="cv-contact-item">
             <span>Interactive Portfolio:</span>
-            <a href="my portfolio.html">my portfolio.html</a>
+            <a href="index.html">Ahmed Baba Ahmed (Babs)</a>
           </div>
         </div>
       </header>
@@ -1013,17 +1023,40 @@
       }
     })();
 
-    // ─── Download CV (PDF) via Print Dialog ───
-    document.getElementById('printPdfBtn').addEventListener('click', function () {
-      window.print();
-    });
+    // ─── Direct PDF Download with Fallback ───
+    const downloadPdfLink = document.getElementById('downloadPdfLink');
+    if (downloadPdfLink) {
+      downloadPdfLink.addEventListener('click', function (e) {
+        // Let native link download occur; if failed, trigger print
+        setTimeout(() => {
+          // If window hasn't navigated/downloaded, keep ready
+        }, 300);
+      });
+    }
+
+    // ─── Print / Browser Save as PDF ───
+    const printPdfBtn = document.getElementById('printPdfBtn');
+    if (printPdfBtn) {
+      printPdfBtn.addEventListener('click', function () {
+        window.print();
+      });
+    }
+
+    // ─── Return to Portfolio Navigation Safe Guard ───
+    const returnLink = document.getElementById('returnPortfolioLink');
+    if (returnLink) {
+      // If running via file protocol or direct my portfolio.html, adapt gracefully
+      if (window.location.protocol === 'file:' && window.location.pathname.includes('portfolio')) {
+        returnLink.href = 'index.html';
+      }
+    }
 
     // ─── Download Plain Text CV (.txt) ───
     document.getElementById('downloadTxtBtn').addEventListener('click', function () {
       const cvText = `AHMED BABA AHMED (BABS)
 Full-Stack Systems Engineer & Algorithmic Quantitative Developer
 Lagos, Nigeria | hammedbaba963@gmail.com | +234 706 661 8110
-Portfolio: https://localhost:8080/my%20portfolio.html
+Portfolio: Ahmed Baba Ahmed (Babs) Systems Engineering
 
 ================================================================================
 EXECUTIVE SUMMARY

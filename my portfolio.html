@@ -7,12 +7,12 @@
 
   <!-- Enterprise Security & Privacy Directives -->
   <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-  <meta http-equiv="X-Frame-Options" content="DENY" />
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta http-equiv="Permissions-Policy"
     content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), screen-wake-lock=()" />
   <meta http-equiv="Content-Security-Policy"
-    content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests;" />
+    content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me;" />
 
   <title>Ahmed Baba Ahmed (Babs) | Product-Driven Full-Stack Systems Engineer &amp; Technical Founder</title>
   <meta name="description"
@@ -1882,10 +1882,240 @@
       border-color: var(--accent);
     }
 
+    /* ── Live Message Customizer ── */
+    .custom-message-container {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .custom-message-container:focus-within {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px var(--accent-soft);
+    }
+
+    .custom-message-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .custom-message-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--accent);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+      animation: pulseAnim 2s infinite;
+    }
+
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.85); }
+    }
+
+    .copy-msg-btn {
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      border-radius: var(--radius-sm);
+      padding: 4px 9px;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .copy-msg-btn:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .custom-message-textarea {
+      width: 100%;
+      border: none;
+      background: transparent;
+      color: var(--ink);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.5;
+      resize: vertical;
+      outline: none;
+      min-height: 72px;
+      padding: 2px 0;
+    }
+
+    .custom-message-hint {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      color: var(--muted);
+      margin-top: 6px;
+      border-top: 1px dashed var(--line);
+      padding-top: 6px;
+    }
+
     .contact-actions {
       display: flex;
       flex-direction: column;
       gap: 14px;
+    }
+
+    /* ── Interactive CV Modal ── */
+    .cv-modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(17, 19, 17, 0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      z-index: 99990;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .cv-modal-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .cv-modal-dialog {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 960px;
+      height: 92vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-hover);
+      transform: translateY(20px);
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow: hidden;
+    }
+
+    .cv-modal-overlay.open .cv-modal-dialog {
+      transform: translateY(0);
+    }
+
+    .cv-modal-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 20px;
+      background: var(--nav-bg);
+      border-bottom: 1px solid var(--line);
+      flex-wrap: wrap;
+    }
+
+    .cv-modal-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cv-modal-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .cv-modal-actions .btn-sm {
+      padding: 6px 12px;
+      font-size: 0.72rem;
+      font-family: 'Space Mono', monospace;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .cv-modal-actions .btn-sm.primary {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .cv-modal-actions .btn-sm.primary:hover {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .cv-modal-actions .btn-sm.secondary {
+      background: var(--card-bg);
+      border-color: var(--line);
+      color: var(--ink);
+    }
+
+    .cv-modal-actions .btn-sm.secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .cv-modal-close-btn {
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      border-radius: var(--radius-sm);
+      width: 28px;
+      height: 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 1.2rem;
+      line-height: 1;
+      transition: all 0.2s ease;
+    }
+
+    .cv-modal-close-btn:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .cv-modal-iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: var(--bg);
+      flex: 1;
     }
 
     /* ── Back to Top ── */
@@ -2160,7 +2390,7 @@
         <li><a href="#education">Education</a></li>
         <li><a href="#hobbies">Hobbies</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a href="cv.html" style="color: var(--accent); font-weight: 700;">CV</a></li>
+        <li><a href="cv.html" target="_blank" rel="noopener noreferrer" class="cv-trigger-btn" style="color: var(--accent); font-weight: 700;">CV &nearr;</a></li>
       </ul>
 
       <!-- Controls Cluster -->
@@ -2205,8 +2435,7 @@
         <li><a href="#education" class="mobile-link">Education</a></li>
         <li><a href="#hobbies" class="mobile-link">Hobbies</a></li>
         <li><a href="#contact" class="mobile-link">Contact</a></li>
-        <li><a href="cv.html" class="mobile-link" style="color: var(--accent); font-weight: 700;">View &amp; Download
-            CV</a></li>
+        <li><a href="cv.html" target="_blank" rel="noopener noreferrer" class="mobile-link cv-trigger-btn" style="color: var(--accent); font-weight: 700;">View &amp; Download CV &nearr;</a></li>
       </ul>
       <div class="mobile-theme-row">
         <span class="mobile-theme-text">Theme</span>
@@ -2251,8 +2480,9 @@
           </div>
           <div class="hero-actions">
             <a href="#work" class="btn btn-primary">Explore Case Studies</a>
-            <a href="cv.html" class="btn btn-secondary">View &amp; Download CV</a>
-            <button class="btn btn-terracotta" id="heroCopyEmail">Copy Direct Email</button>
+            <a href="cv.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-trigger-btn" id="heroCvBtn">View &amp; Download CV &nearr;</a>
+            <a href="Ahmed_Baba_Ahmed_CV.pdf" download="Ahmed_Baba_Ahmed_CV.pdf" class="btn btn-terracotta" id="heroPdfBtn" title="Direct Download Official PDF Document">Download PDF &darr;</a>
+            <button class="btn btn-secondary" id="heroCopyEmail">Copy Direct Email</button>
           </div>
         </div>
 
@@ -3208,26 +3438,54 @@
             <h3>Direct Communication</h3>
             <p>Select your topic below to customize your message:</p>
 
-            <div class="topic-selector" id="topicSelector">
-              <button class="topic-btn selected" data-topic="co-founding">Technical Co-Founding</button>
-              <button class="topic-btn" data-topic="mql5">MQL5 Trading Systems</button>
-              <button class="topic-btn" data-topic="fullstack">Full-Stack System Build</button>
+            <div class="topic-selector" id="topicSelector" role="tablist" aria-label="Message Topic Selector">
+              <button type="button" class="topic-btn selected" data-topic="co-founding" role="tab" aria-selected="true">
+                Technical Co-Founding
+              </button>
+              <button type="button" class="topic-btn" data-topic="mql5" role="tab" aria-selected="false">
+                MQL5 Trading Systems
+              </button>
+              <button type="button" class="topic-btn" data-topic="fullstack" role="tab" aria-selected="false">
+                Full-Stack System Build
+              </button>
+            </div>
+
+            <!-- Live Interactive Message Box & Customizer -->
+            <div class="custom-message-container">
+              <div class="custom-message-header">
+                <span class="custom-message-badge" id="customMessageBadge">
+                  <span class="pulse-dot"></span> Topic: Technical Co-Founding
+                </span>
+                <button type="button" class="copy-msg-btn" id="copyMsgBtn" title="Copy customized message text">
+                  Copy Message
+                </button>
+              </div>
+              <textarea id="customMessageText" class="custom-message-textarea" rows="3" aria-label="Customized Message Draft">Hi Babs, I reviewed your portfolio and would love to discuss a Technical Co-Founding opportunity.</textarea>
+              <div class="custom-message-hint">
+                <span>Editable &middot; Automatically syncs to WhatsApp &amp; Email</span>
+                <span id="charCount">96 chars</span>
+              </div>
             </div>
 
             <div class="contact-actions">
               <a id="whatsappLink"
                 href="https://wa.me/2347066618110?text=Hi%20Babs,%20I%20reviewed%20your%20portfolio%20and%20would%20love%20to%20discuss%20a%20Technical%20Co-Founding%20opportunity."
                 target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">
-                Open in WhatsApp ↗
+                Open in WhatsApp &nearr;
               </a>
-              <button id="copyEmailBtn" class="btn btn-secondary" style="width: 100%;">
+              <a id="emailMailtoLink"
+                href="mailto:hammedbaba963@gmail.com?subject=Technical%20Co-Founding%20Inquiry&amp;body=Hi%20Babs,%20I%20reviewed%20your%20portfolio%20and%20would%20love%20to%20discuss%20a%20Technical%20Co-Founding%20opportunity."
+                class="btn btn-secondary" style="width: 100%;">
+                Send via Email Client &nearr;
+              </a>
+              <button type="button" id="copyEmailBtn" class="btn btn-secondary" style="width: 100%;">
                 Copy Direct Email: hammedbaba963@gmail.com
               </button>
             </div>
 
             <div
               style="margin-top: 20px; font-family: 'Space Mono', monospace; font-size: 0.72rem; color: var(--muted); text-align: center;">
-              ● Typically responds within 24 hours · West Africa Time (WAT)
+              &bull; Typically responds within 24 hours &middot; West Africa Time (WAT)
             </div>
           </div>
         </div>
@@ -3264,6 +3522,33 @@
       </div>
     </div>
   </footer>
+
+  <!-- ─── Interactive In-Page CV Modal ─── -->
+  <div class="cv-modal-overlay" id="cvModalOverlay" role="dialog" aria-modal="true" aria-labelledby="cvModalHeading" aria-hidden="true">
+    <div class="cv-modal-dialog">
+      <div class="cv-modal-topbar">
+        <div class="cv-modal-title" id="cvModalHeading">
+          <span>Ahmed Baba Ahmed (Babs) &mdash; Curriculum Vitae</span>
+        </div>
+        <div class="cv-modal-actions">
+          <a href="Ahmed_Baba_Ahmed_CV.pdf" download="Ahmed_Baba_Ahmed_CV.pdf" class="btn-sm primary" id="modalDownloadPdfBtn" title="Download official PDF version">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download PDF
+          </a>
+          <button type="button" class="btn-sm secondary" id="modalPrintCvBtn" title="Print or save as PDF">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            Print
+          </button>
+          <a href="cv.html" target="_blank" rel="noopener noreferrer" class="btn-sm secondary" id="modalOpenExternalBtn" title="Open CV in separate tab">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Open in Tab
+          </a>
+          <button type="button" class="cv-modal-close-btn" id="closeCvModalBtn" aria-label="Close CV preview modal">&times;</button>
+        </div>
+      </div>
+      <iframe id="cvModalIframe" src="cv.html" class="cv-modal-iframe" title="Ahmed Baba Ahmed CV Document"></iframe>
+    </div>
+  </div>
 
   <!-- ─── SCRIPT ─── -->
   <script>
@@ -3821,36 +4106,208 @@
         });
 
         mobileMenu.querySelectorAll('a').forEach(link => {
-          link.addEventListener('click', () => {
-            mobileMenu.classList.remove('open');
-            menuToggle.classList.remove('active');
-            menuToggle.setAttribute('aria-expanded', 'false');
+          link.addEventListener('click', (e) => {
+            const href = link.getAttribute('href') || '';
+            if (href.startsWith('#')) {
+              mobileMenu.classList.remove('open');
+              menuToggle.classList.remove('active');
+              menuToggle.setAttribute('aria-expanded', 'false');
+            } else {
+              // Delay menu close slightly for non-hash links to guarantee browser dispatch
+              setTimeout(() => {
+                mobileMenu.classList.remove('open');
+                menuToggle.classList.remove('active');
+                menuToggle.setAttribute('aria-expanded', 'false');
+              }, 200);
+            }
           });
         });
       }
 
-      // ─── Contact WhatsApp Link Customizer ───
+      // ─── Contact Message Customizer & Live Sync ───
       const topicBtns = document.querySelectorAll('.topic-btn');
+      const customMessageBadge = document.getElementById('customMessageBadge');
+      const customMessageText = document.getElementById('customMessageText');
+      const charCount = document.getElementById('charCount');
+      const copyMsgBtn = document.getElementById('copyMsgBtn');
       const whatsappLink = document.getElementById('whatsappLink');
+      const emailMailtoLink = document.getElementById('emailMailtoLink');
 
-      const messages = {
-        'co-founding': "Hi Babs, I reviewed your portfolio and would love to discuss a Technical Co-Founding opportunity.",
-        'mql5': "Hi Babs, I'm interested in building or optimizing an MQL5 quantitative trading system for MetaTrader 5.",
-        'fullstack': "Hi Babs, I have a full-stack system project and would love to discuss architecture and implementation."
+      const topicPresets = {
+        'co-founding': {
+          label: 'Technical Co-Founding',
+          subject: 'Technical Co-Founding Inquiry',
+          text: 'Hi Babs, I reviewed your portfolio and would love to discuss a Technical Co-Founding opportunity.'
+        },
+        'mql5': {
+          label: 'MQL5 Trading Systems',
+          subject: 'MQL5 Quantitative Trading System Inquiry',
+          text: "Hi Babs, I'm interested in building or optimizing an MQL5 quantitative trading system for MetaTrader 5."
+        },
+        'fullstack': {
+          label: 'Full-Stack System Build',
+          subject: 'Full-Stack Architecture & Development Project',
+          text: 'Hi Babs, I have a full-stack system project and would love to discuss architecture and implementation.'
+        }
       };
 
-      const allowedTopics = new Set(['co-founding', 'mql5', 'fullstack']);
+      let activeTopicKey = 'co-founding';
+
+      function syncContactLinks(text, subject) {
+        const encodedText = encodeURIComponent(text);
+        const encodedSubject = encodeURIComponent(subject || (topicPresets[activeTopicKey] ? topicPresets[activeTopicKey].subject : 'Portfolio Inquiry'));
+
+        if (whatsappLink) {
+          whatsappLink.href = `https://wa.me/2347066618110?text=${encodedText}`;
+        }
+        if (emailMailtoLink) {
+          emailMailtoLink.href = `mailto:hammedbaba963@gmail.com?subject=${encodedSubject}&body=${encodedText}`;
+        }
+        if (charCount) {
+          charCount.textContent = `${text.length} chars`;
+        }
+      }
+
+      function selectTopic(topicKey) {
+        const safeKey = topicPresets[topicKey] ? topicKey : 'co-founding';
+        activeTopicKey = safeKey;
+        const preset = topicPresets[safeKey];
+
+        // Update Topic Button States
+        topicBtns.forEach(b => {
+          const isSelected = (b.getAttribute('data-topic') === safeKey);
+          b.classList.toggle('selected', isSelected);
+          b.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+        });
+
+        // Update Live Badge
+        if (customMessageBadge) {
+          customMessageBadge.innerHTML = `<span class="pulse-dot"></span> Topic: ${preset.label}`;
+        }
+
+        // Update Textarea with subtle flash
+        if (customMessageText) {
+          customMessageText.value = preset.text;
+          customMessageText.style.borderColor = 'var(--accent)';
+          setTimeout(() => {
+            customMessageText.style.borderColor = '';
+          }, 350);
+        }
+
+        // Sync Outgoing Links
+        syncContactLinks(preset.text, preset.subject);
+        showToast(`Topic set to: ${preset.label}`);
+      }
+
       topicBtns.forEach(btn => {
         btn.addEventListener('click', function () {
-          topicBtns.forEach(b => b.classList.remove('selected'));
-          this.classList.add('selected');
           const topic = this.getAttribute('data-topic');
-          const safeTopic = allowedTopics.has(topic) ? topic : 'co-founding';
-          const text = encodeURIComponent(messages[safeTopic] || messages['co-founding']);
-          if (whatsappLink) {
-            whatsappLink.href = `https://wa.me/2347066618110?text=${text}`;
+          selectTopic(topic);
+        });
+      });
+
+      // Live typing listener: updates links in real time as the user edits the message!
+      if (customMessageText) {
+        customMessageText.addEventListener('input', function () {
+          const currentText = this.value;
+          const currentSubject = topicPresets[activeTopicKey] ? topicPresets[activeTopicKey].subject : 'Portfolio Inquiry';
+          syncContactLinks(currentText, currentSubject);
+        });
+      }
+
+      // Copy customized message to clipboard
+      if (copyMsgBtn && customMessageText) {
+        copyMsgBtn.addEventListener('click', function () {
+          const textToCopy = customMessageText.value || '';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(textToCopy).then(() => {
+              showToast('Customized message copied to clipboard!');
+              const origText = copyMsgBtn.textContent;
+              copyMsgBtn.textContent = 'Copied!';
+              setTimeout(() => { copyMsgBtn.textContent = origText; }, 2000);
+            }).catch(() => {
+              showToast('Message ready to send');
+            });
+          } else {
+            showToast('Message ready to send');
           }
         });
+      }
+
+      // Initialize links with default preset
+      syncContactLinks(topicPresets['co-founding'].text, topicPresets['co-founding'].subject);
+
+      // ─── CV Modal & Navigation Handling ───
+      const cvModalOverlay = document.getElementById('cvModalOverlay');
+      const closeCvModalBtn = document.getElementById('closeCvModalBtn');
+      const cvModalIframe = document.getElementById('cvModalIframe');
+      const modalPrintCvBtn = document.getElementById('modalPrintCvBtn');
+      const cvTriggers = document.querySelectorAll('.cv-trigger-btn');
+      let previousActiveElement = null;
+
+      function openCvModal(e) {
+        if (e) e.preventDefault();
+        if (!cvModalOverlay) return;
+        previousActiveElement = document.activeElement;
+        
+        // Ensure iframe src is loaded
+        if (cvModalIframe && (!cvModalIframe.src || cvModalIframe.src === 'about:blank' || cvModalIframe.getAttribute('src') === 'about:blank')) {
+          cvModalIframe.src = 'cv.html';
+        }
+        
+        cvModalOverlay.classList.add('open');
+        cvModalOverlay.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        
+        if (closeCvModalBtn) {
+          setTimeout(() => closeCvModalBtn.focus(), 50);
+        }
+      }
+
+      function closeCvModal() {
+        if (!cvModalOverlay) return;
+        cvModalOverlay.classList.remove('open');
+        cvModalOverlay.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        if (previousActiveElement && typeof previousActiveElement.focus === 'function') {
+          previousActiveElement.focus();
+        }
+      }
+
+      cvTriggers.forEach(btn => {
+        btn.addEventListener('click', openCvModal);
+      });
+
+      if (closeCvModalBtn) {
+        closeCvModalBtn.addEventListener('click', closeCvModal);
+      }
+
+      if (cvModalOverlay) {
+        cvModalOverlay.addEventListener('click', (e) => {
+          if (e.target === cvModalOverlay) {
+            closeCvModal();
+          }
+        });
+      }
+
+      if (modalPrintCvBtn && cvModalIframe) {
+        modalPrintCvBtn.addEventListener('click', () => {
+          try {
+            if (cvModalIframe.contentWindow) {
+              cvModalIframe.contentWindow.focus();
+              cvModalIframe.contentWindow.print();
+            }
+          } catch (err) {
+            window.open('cv.html', '_blank');
+          }
+        });
+      }
+
+      // Keyboard Esc to close CV modal
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && cvModalOverlay && cvModalOverlay.classList.contains('open')) {
+          closeCvModal();
+        }
       });
 
       // ─── Direct Email Copy Handlers ───
@@ -3893,17 +4350,6 @@
         });
       }
 
-      // ─── Mobile Navigation Links Close Menu ───
-      const mobileNavLinks = document.querySelectorAll('.mobile-link');
-      mobileNavLinks.forEach(link => {
-        link.addEventListener('click', () => {
-          if (mobileMenu) mobileMenu.classList.remove('open');
-          if (menuToggle) {
-            menuToggle.classList.remove('active');
-            menuToggle.setAttribute('aria-expanded', 'false');
-          }
-        });
-      });
 
     })();
   </script>
