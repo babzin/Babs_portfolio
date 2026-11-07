@@ -2546,9 +2546,9 @@
         <!-- Metrics Grid (Production Systems Benchmarks) -->
         <div class="metrics-container" aria-label="Key Production Benchmarks">
           <div class="metric-card">
-            <strong>7+</strong>
+            <strong>8+</strong>
             <span>Production Systems</span>
-            <small class="metric-detail">Deployed across emergency dispatch, agritech, and e-commerce</small>
+            <small class="metric-detail">Deployed across emergency dispatch, AI verification, agritech, and e-commerce</small>
           </div>
           <div class="metric-card">
             <strong>10+</strong>
@@ -2615,8 +2615,8 @@
 
         <!-- Project Filter Bar -->
         <div class="filter-bar" id="projectFilterBar">
-          <button class="filter-btn active" data-filter="all">All Projects (7)</button>
-          <button class="filter-btn" data-filter="product">Mobile &amp; Ventures (2)</button>
+          <button class="filter-btn active" data-filter="all">All Projects (8)</button>
+          <button class="filter-btn" data-filter="product">Mobile &amp; Ventures (3)</button>
           <button class="filter-btn" data-filter="system">Systems &amp; E-Commerce (1)</button>
           <button class="filter-btn" data-filter="trading">Algorithmic EAs (4)</button>
         </div>
@@ -2665,6 +2665,48 @@
                 <span>Edge Functions</span>
                 <span>TypeScript</span>
                 <span>FCM</span>
+              </div>
+            </div>
+          </details>
+
+          <!-- QUNDAR -->
+          <details class="project-card" data-category="product" data-cat="product">
+            <summary>
+              <div class="badge-row">
+                <span class="cat-tag">AI Verification · Truth Index Platform</span>
+                <span class="highlight-pill">&lt;15s Triangulation SLA</span>
+              </div>
+              <h3>Qundar: Automated Digital Verification &amp; Truth Index</h3>
+              <p class="summary-text">An AI-powered verification engine and Chrome extension that validates social media claims in under 15 seconds via 3-way search triangulation and digital fingerprint caching.</p>
+              <div class="expand-action">
+                <span class="text"></span>
+                <span class="arrow">▾</span>
+              </div>
+            </summary>
+            <div class="card-body">
+              <h4>The Problem</h4>
+              <p>The convergence of generative AI and algorithmic social distribution creates viral misinformation that spreads in seconds across WhatsApp, TikTok, and Twitter/X. Traditional manual fact-checking takes 24 to 48 hours to publish debunks, leaving users without immediate tools to detect recycled footage, manipulated context, or out-of-date news.</p>
+
+              <h4>My Contribution</h4>
+              <ul>
+                <li>Technical Founder &amp; Architect: Formulated technical specifications, architecture designs, and core data schemas.</li>
+                <li>Engineered a proprietary 3-way search triangulation pipeline cross-referencing claim origin timelines, Tier-1 news coverage (Reuters, BBC), and authoritative fact-checking databases (Snopes, PolitiFact) to generate verifiable verdicts in &lt;15 seconds.</li>
+                <li>Built automated scraper and transcript extraction routines for social platforms (YouTube, TikTok, Instagram, Twitter/X) that isolate single falsifiable claims without heavy video frame compute.</li>
+                <li>Designed a deterministic SHA-256 digital fingerprint caching database ("Truth Index") mapping verified claim hashes to minimize external API roundtrips and enable sub-$60/month operational costs.</li>
+                <li>Developed a Manifest V3 Chrome Extension and responsive web interface presenting users with actionable "Verdict Cards", calibrated Trust Scores (0–100), and auditable "Source Trail" evidence cards.</li>
+              </ul>
+
+              <h4>Outcome &amp; Architecture</h4>
+              <p>Delivered a sub-15 second verification pipeline with transparent evidence trails, engineered on an ultra-lean serverless edge stack designed to scale to 500,000+ cached truth records with minimal operating overhead.</p>
+
+              <div class="tech-badges">
+                <span>TypeScript</span>
+                <span>Node.js</span>
+                <span>Next.js</span>
+                <span>Chrome Extension (MV3)</span>
+                <span>Search Triangulation</span>
+                <span>SHA-256 Hashing</span>
+                <span>Edge Architecture</span>
               </div>
             </div>
           </details>
@@ -3211,7 +3253,7 @@
               <tbody>
                 <tr>
                   <td>Product Strategy &amp; GTM</td>
-                  <td class="tag-cell">Zenca, NojoAgora</td>
+                  <td class="tag-cell">Zenca, Qundar, NojoAgora</td>
                 </tr>
                 <tr>
                   <td>Business Model Design</td>
@@ -3227,7 +3269,7 @@
                 </tr>
                 <tr>
                   <td>Brand Identity &amp; Copy</td>
-                  <td class="tag-cell">Arrman, NojoAgora</td>
+                  <td class="tag-cell">Arrman, Qundar, NojoAgora</td>
                 </tr>
                 <tr>
                   <td>Pitch Decks &amp; Investor Prep</td>

@@ -635,7 +635,7 @@
 
       .cv-section {
         margin-bottom: 20px !important;
-        page-break-inside: avoid;
+        page-break-inside: auto;
       }
 
       .section-label {
@@ -828,13 +828,13 @@
             </tr>
             <tr>
               <td class="skills-category">Frontend &amp; Mobile</td>
-              <td class="skills-items">React Native, Expo, Next.js, React, Responsive Layouts, WCAG Accessibility
-                Tokens, Offline SQLite Caching</td>
+              <td class="skills-items">React Native, Expo, Next.js, React, Chrome Extension (Manifest V3), Responsive
+                Layouts, WCAG Accessibility Tokens, Offline SQLite Caching</td>
             </tr>
             <tr>
               <td class="skills-category">Backend &amp; Database</td>
               <td class="skills-items">Node.js, Express, PostgreSQL, PostGIS (2D GIST Spatial Indexing), Supabase, Edge
-                Functions, SQLite, RESTful APIs, Webhooks</td>
+                Functions, Multi-Source Search Triangulation, SHA-256 Hashing, SQLite, RESTful APIs, Webhooks</td>
             </tr>
             <tr>
               <td class="skills-category">Quantitative Finance</td>
@@ -885,7 +885,37 @@
           </div>
         </div>
 
-        <!-- Project 2: NojoAgora -->
+        <!-- Project 2: Qundar -->
+        <div class="entry-item">
+          <div class="entry-header">
+            <h3 class="entry-title">Qundar: Automated Digital Verification &amp; Truth Index</h3>
+            <span class="entry-role">Technical Founder &amp; Lead Systems Architect</span>
+          </div>
+          <div class="entry-meta">
+            <span>Automated Fact-Checking Engine · Chrome Extension &amp; Web Platform · 2026 to Present</span>
+          </div>
+          <p class="entry-desc">
+            Engineered an automated verification platform that validates viral social media content and news claims in under
+            15 seconds, countering context manipulation and synthetic disinformation through multi-source search triangulation.
+          </p>
+          <ul class="entry-bullets">
+            <li>Architected a proprietary 3-way search triangulation pipeline cross-referencing claim timeline origins, Tier-1 news coverage (Reuters, BBC), and authoritative fact-checker consensus (Snopes) to deliver transparent Verdict Cards in &lt;15 seconds.</li>
+            <li>Engineered an automated ingestion pipeline extracting metadata and auto-transcripts across YouTube, TikTok, Instagram, and Twitter/X to isolate single falsifiable claims without expensive video rendering.</li>
+            <li>Designed a deterministic SHA-256 digital fingerprint caching database ("Truth Index") mapping verified content hashes to minimize external API overhead and maintain ultra-lean operating costs (~$60/month).</li>
+            <li>Developed the client ecosystem comprising a responsive web application and a Manifest V3 Chrome Extension delivering calibrated Trust Scores (0–100) and auditable "Source Trail" evidence cards.</li>
+          </ul>
+          <div class="entry-tags">
+            <span class="entry-tag">TypeScript</span>
+            <span class="entry-tag">Node.js</span>
+            <span class="entry-tag">Next.js</span>
+            <span class="entry-tag">Chrome Extension (MV3)</span>
+            <span class="entry-tag">Search Triangulation</span>
+            <span class="entry-tag">SHA-256 Hashing</span>
+            <span class="entry-tag">Edge Architecture</span>
+          </div>
+        </div>
+
+        <!-- Project 3: NojoAgora -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">
@@ -927,7 +957,7 @@
           </div>
         </div>
 
-        <!-- Project 3: Arrman -->
+        <!-- Project 4: Arrman -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">
@@ -966,7 +996,7 @@
           </div>
         </div>
 
-        <!-- Project 4: Quantitative Algorithmic EAs -->
+        <!-- Project 5: Quantitative Algorithmic EAs -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">Quantitative Algorithmic Systems Suite (MQL5)</h3>
@@ -1161,7 +1191,15 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Engineered an efficient serverless edge architecture maintaining minimal operating costs at scale, supported by a B2G licensing model that allows free public access for citizens.
    - Tech: React Native, Supabase, PostGIS, TypeScript, FCM, Edge Functions.
 
-2. NOJOAGORA: "FROM SOIL TO SALE" (Lead Systems Architect & Developer)
+2. QUNDAR: AUTOMATED DIGITAL VERIFICATION & TRUTH INDEX (Technical Founder & Lead Systems Architect)
+   Automated Fact-Checking Engine | Chrome Extension & Web Platform | 2026 to Present
+   - Architected a proprietary 3-way search triangulation pipeline cross-referencing claim timeline origins, Tier-1 news coverage (Reuters, BBC), and authoritative fact-checker consensus (Snopes) to deliver transparent Verdict Cards in <15 seconds.
+   - Engineered an automated ingestion pipeline extracting metadata and auto-transcripts across YouTube, TikTok, Instagram, and Twitter/X to isolate single falsifiable claims without expensive video rendering.
+   - Designed a deterministic SHA-256 digital fingerprint caching database ("Truth Index") mapping verified content hashes to minimize external API overhead and maintain ultra-lean operating costs (~$60/month).
+   - Developed the client ecosystem comprising a responsive web application and a Manifest V3 Chrome Extension delivering calibrated Trust Scores (0-100) and auditable "Source Trail" evidence cards.
+   - Tech: TypeScript, Node.js, Next.js, Chrome Extension (MV3), Search Triangulation, SHA-256 Hashing, Edge Architecture.
+
+3. NOJOAGORA: "FROM SOIL TO SALE" (Lead Systems Architect & Developer)
    Live Platform: https://nojoagora.netlify.app/
    Agritech B2B Marketplace | Offline-First Architecture | 2024 to Present
    - Designed an offline-first SQLite synchronization engine allowing farmers in rural belts with intermittent 2G/3G connectivity to log crops, bids, and transactions seamlessly.
@@ -1169,7 +1207,7 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Integrated automated SMS status fallbacks alongside Paystack escrow settlement to ensure verified payment release upon physical delivery inspection.
    - Tech: React Native, Node.js, SQLite Sync, Paystack Escrow, SMS Gateway.
 
-3. ARRMAN: LUXURY STREETWEAR PLATFORM (Lead Full-Stack Developer)
+4. ARRMAN: LUXURY STREETWEAR PLATFORM (Lead Full-Stack Developer)
    Live Storefront: https://arrmanfootware.netlify.app/
    Headless E-Commerce | Next.js & Secure Checkout | 2024
    - Engineered a headless Next.js frontend with server-side rendering, achieving sub-1.2s Largest Contentful Paint (LCP) and 99/100 Lighthouse performance score.
@@ -1177,7 +1215,7 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Constructed an administrative inventory management dashboard with live stock depletion alerts.
    - Tech: Next.js, TypeScript, Paystack, Tailored CSS.
 
-4. QUANTITATIVE ALGORITHMIC SYSTEMS SUITE (Quantitative Systems Engineer)
+5. QUANTITATIVE ALGORITHMIC SYSTEMS SUITE (Quantitative Systems Engineer)
    MetaTrader 5 Algorithmic Bots | 10+ EAs & Indicators | 2022 to Present
    - SMC Institutional Footprint EA: Automates order block detection, liquidity sweeps, and Fair Value Gaps (FVG) with dynamic 1.5% maximum position risk caps and multi-lot partial take-profits.
    - Session VWAP Dynamic Scalper: Exploits intraday mean-reversion around Volume Weighted Average Price (VWAP) across standard deviation bands (1s, 2s, 3s) with ATR volatility stops.
