@@ -355,6 +355,51 @@
       color: var(--ink);
     }
 
+    .entry-title-link {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .entry-title-link:hover {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .entry-meta-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      font-weight: 600;
+      transition: color 0.15s ease;
+    }
+
+    .entry-meta-link:hover {
+      color: var(--clay);
+    }
+
+    .entry-tag-live {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.15s ease;
+    }
+
+    .entry-tag-live:hover {
+      background: var(--accent);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
     .entry-role {
       font-family: 'Space Mono', monospace;
       font-size: 0.75rem;
@@ -610,6 +655,17 @@
         font-size: 11pt !important;
       }
 
+      .entry-title-link {
+        color: #000000 !important;
+        text-decoration: none !important;
+      }
+
+      .entry-meta-link {
+        color: #244738 !important;
+        text-decoration: underline !important;
+        font-weight: 600 !important;
+      }
+
       .entry-bullets li {
         font-size: 8.5pt !important;
         line-height: 1.4 !important;
@@ -832,10 +888,19 @@
         <!-- Project 2: NojoAgora -->
         <div class="entry-item">
           <div class="entry-header">
-            <h3 class="entry-title">NojoAgora: "From Soil to Sale"</h3>
+            <h3 class="entry-title">
+              <a href="https://nojoagora.netlify.app/" target="_blank" rel="noopener noreferrer" class="entry-title-link" title="Open live NojoAgora platform">NojoAgora: "From Soil to Sale" ↗</a>
+            </h3>
             <span class="entry-role">Lead Systems Architect &amp; Developer</span>
           </div>
-          <div class="entry-meta">Agritech B2B Marketplace · Offline-First Architecture · 2024 to Present</div>
+          <div class="entry-meta">
+            <span>Agritech B2B Marketplace · Offline-First Architecture · 2024 to Present</span>
+            <span>·</span>
+            <a href="https://nojoagora.netlify.app/" target="_blank" rel="noopener noreferrer" class="entry-meta-link" title="Open live NojoAgora platform">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              https://nojoagora.netlify.app/
+            </a>
+          </div>
           <p class="entry-desc">
             Direct marketplace connecting smallholder rural farmers to urban produce wholesalers, cutting post-harvest
             spoilage and eliminating exploitative middleman fees.
@@ -850,6 +915,10 @@
             <li>Onboarded 150+ smallholder farmers across pilot agricultural clusters.</li>
           </ul>
           <div class="entry-tags">
+            <a href="https://nojoagora.netlify.app/" target="_blank" rel="noopener noreferrer" class="entry-tag entry-tag-live" title="Open NojoAgora in new tab">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Live Demo: nojoagora.netlify.app
+            </a>
             <span class="entry-tag">React Native</span>
             <span class="entry-tag">Node.js</span>
             <span class="entry-tag">SQLite Sync</span>
@@ -861,10 +930,19 @@
         <!-- Project 3: Arrman -->
         <div class="entry-item">
           <div class="entry-header">
-            <h3 class="entry-title">Arrman: Luxury Streetwear Platform</h3>
+            <h3 class="entry-title">
+              <a href="https://arrmanfootware.netlify.app/" target="_blank" rel="noopener noreferrer" class="entry-title-link" title="Open live Arrman Footwears storefront">Arrman: Luxury Streetwear Platform ↗</a>
+            </h3>
             <span class="entry-role">Lead Full-Stack Developer</span>
           </div>
-          <div class="entry-meta">Headless E-Commerce · Next.js &amp; Secure Checkout · 2024</div>
+          <div class="entry-meta">
+            <span>Headless E-Commerce · Next.js &amp; Secure Checkout · 2024</span>
+            <span>·</span>
+            <a href="https://arrmanfootware.netlify.app/" target="_blank" rel="noopener noreferrer" class="entry-meta-link" title="Open live Arrman Footwears storefront">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              https://arrmanfootware.netlify.app/
+            </a>
+          </div>
           <p class="entry-desc">
             High-performance digital commerce platform delivering editorial brand aesthetics, responsive catalog
             browsing, and instant payment confirmation.
@@ -877,6 +955,10 @@
             <li>Constructed an administrative inventory management dashboard with live stock depletion alerts.</li>
           </ul>
           <div class="entry-tags">
+            <a href="https://arrmanfootware.netlify.app/" target="_blank" rel="noopener noreferrer" class="entry-tag entry-tag-live" title="Open Arrman Footwears in new tab">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Live: arrmanfootware.netlify.app
+            </a>
             <span class="entry-tag">Next.js</span>
             <span class="entry-tag">TypeScript</span>
             <span class="entry-tag">Paystack</span>
@@ -1080,6 +1162,7 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Tech: React Native, Supabase, PostGIS, TypeScript, FCM, Edge Functions.
 
 2. NOJOAGORA: "FROM SOIL TO SALE" (Lead Systems Architect & Developer)
+   Live Platform: https://nojoagora.netlify.app/
    Agritech B2B Marketplace | Offline-First Architecture | 2024 to Present
    - Designed an offline-first SQLite synchronization engine allowing farmers in rural belts with intermittent 2G/3G connectivity to log crops, bids, and transactions seamlessly.
    - Created a conflict-free resolution queue reconciling offline orders upon network restoration without transactional data loss.
@@ -1087,6 +1170,7 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Tech: React Native, Node.js, SQLite Sync, Paystack Escrow, SMS Gateway.
 
 3. ARRMAN: LUXURY STREETWEAR PLATFORM (Lead Full-Stack Developer)
+   Live Storefront: https://arrmanfootware.netlify.app/
    Headless E-Commerce | Next.js & Secure Checkout | 2024
    - Engineered a headless Next.js frontend with server-side rendering, achieving sub-1.2s Largest Contentful Paint (LCP) and 99/100 Lighthouse performance score.
    - Implemented secure Paystack webhook handlers with HMAC SHA512 signature verification to prevent payment spoofing and duplicate cart processing.

@@ -733,6 +733,64 @@
       border-radius: 4px;
     }
 
+    .project-card .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .project-card .live-pill:hover {
+      background: var(--accent);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    .project-card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin: 18px 0 14px;
+      padding: 12px 14px;
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    .project-live-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      font-size: 0.76rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .project-url-link {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.74rem;
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      word-break: break-all;
+      transition: color 0.15s ease;
+    }
+
+    .project-url-link:hover {
+      color: var(--clay);
+    }
+
     .project-card h3 {
       font-size: 1.38rem;
       line-height: 1.2;
@@ -2617,6 +2675,10 @@
               <div class="badge-row">
                 <span class="cat-tag">Agritech · Offline-First Marketplace</span>
                 <span class="highlight-pill">150+ Farmers Onboarded</span>
+                <a href="https://nojoagora.netlify.app/" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="Open live platform">
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Platform ↗
+                </a>
               </div>
               <h3>NojoAgora: "From Soil to Sale"</h3>
               <p class="summary-text">An offline-first agricultural marketplace connecting smallholder farmers directly with
@@ -2644,6 +2706,14 @@
               <h4>Outcome</h4>
               <p>Onboarded 150+ farmers and secured 30 wholesale buyer letters of intent across three agricultural pilot regions.</p>
 
+              <div class="project-card-actions">
+                <a href="https://nojoagora.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-live-btn" title="Open NojoAgora in new tab">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  <span>Launch Live Platform</span>
+                </a>
+                <a href="https://nojoagora.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-url-link">https://nojoagora.netlify.app/</a>
+              </div>
+
               <div class="tech-badges">
                 <span>React Native</span>
                 <span>Node.js</span>
@@ -2661,6 +2731,10 @@
               <div class="badge-row">
                 <span class="cat-tag">E-Commerce · Storefront &amp; Order Pipeline</span>
                 <span class="highlight-pill">Direct WhatsApp Checkout</span>
+                <a href="https://arrmanfootware.netlify.app/" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="Open live storefront">
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Store ↗
+                </a>
               </div>
               <h3>Arrman Footwears</h3>
               <p class="summary-text">A high-performance artisanal footwear storefront featuring direct-to-WhatsApp order fulfillment.</p>
@@ -2682,6 +2756,14 @@
 
               <h4>Outcome</h4>
               <p>Delivered a clean, high-speed storefront with zero platform subscription costs and high order conversion rates.</p>
+
+              <div class="project-card-actions">
+                <a href="https://arrmanfootware.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-live-btn" title="Open Arrman Footwears in new tab">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  <span>Launch Live Storefront</span>
+                </a>
+                <a href="https://arrmanfootware.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-url-link">https://arrmanfootware.netlify.app/</a>
+              </div>
 
               <div class="tech-badges">
                 <span>HTML5/CSS3</span>
