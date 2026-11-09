@@ -421,6 +421,130 @@
       margin-top: 14px;
     }
 
+    /* ── Hero Profile Badge & Photo ── */
+    .hero-profile-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      padding: 8px 20px 8px 8px;
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      text-decoration: none;
+    }
+
+    .hero-profile-badge:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-avatar-wrap {
+      position: relative;
+      width: 52px;
+      height: 52px;
+      flex-shrink: 0;
+    }
+
+    .hero-avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      border: 2px solid var(--accent);
+      display: block;
+    }
+
+    .status-pulse {
+      position: absolute;
+      bottom: 1px;
+      right: 1px;
+      width: 12px;
+      height: 12px;
+      background: #10B981;
+      border: 2px solid var(--bg-alt);
+      border-radius: 50%;
+      box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+    }
+
+    .hero-profile-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .hero-profile-name {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-profile-aka {
+      color: var(--clay);
+      font-weight: 600;
+    }
+
+    .hero-profile-tag {
+      font-size: 0.74rem;
+      color: var(--muted);
+      font-family: 'Space Mono', monospace;
+      letter-spacing: 0.02em;
+    }
+
+    .contact-profile-lead {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+      padding: 8px 18px 8px 8px;
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      border: 2px solid var(--accent);
+      display: block;
+    }
+
+    .contact-profile-name {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .contact-profile-status {
+      font-size: 0.72rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Space Mono', monospace;
+    }
+
+    .status-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: #10B981;
+      border-radius: 50%;
+    }
+
     /* ── Hero Section ── */
     .hero {
       min-height: 88vh;
@@ -2526,6 +2650,17 @@
     <section class="hero">
       <div class="wrap">
 
+        <div class="hero-profile-badge">
+          <div class="hero-avatar-wrap">
+            <img src="profile.jpg" alt="Ahmed Baba Ahmed (Babs)" class="hero-avatar" width="52" height="52">
+            <span class="status-pulse" title="Available for engineering contracts &amp; architecture roles"></span>
+          </div>
+          <div class="hero-profile-info">
+            <div class="hero-profile-name">Ahmed Baba Ahmed <span class="hero-profile-aka">(Babs)</span></div>
+            <div class="hero-profile-tag">Full-Stack Systems Engineer &middot; Lagos, Nigeria</div>
+          </div>
+        </div>
+
         <h1>Engineering reliable systems from concept to production.</h1>
 
         <div class="hero-grid">
@@ -2546,9 +2681,9 @@
         <!-- Metrics Grid (Production Systems Benchmarks) -->
         <div class="metrics-container" aria-label="Key Production Benchmarks">
           <div class="metric-card">
-            <strong>8+</strong>
+            <strong>9+</strong>
             <span>Production Systems</span>
-            <small class="metric-detail">Deployed across emergency dispatch, AI verification, agritech, and e-commerce</small>
+            <small class="metric-detail">Deployed across emergency dispatch, AI verification, institutional alert PWAs, agritech, and e-commerce</small>
           </div>
           <div class="metric-card">
             <strong>10+</strong>
@@ -2615,9 +2750,9 @@
 
         <!-- Project Filter Bar -->
         <div class="filter-bar" id="projectFilterBar">
-          <button class="filter-btn active" data-filter="all">All Projects (8)</button>
+          <button class="filter-btn active" data-filter="all">All Projects (9)</button>
           <button class="filter-btn" data-filter="product">Mobile &amp; Ventures (3)</button>
-          <button class="filter-btn" data-filter="system">Systems &amp; E-Commerce (1)</button>
+          <button class="filter-btn" data-filter="system">Systems &amp; Institutional (2)</button>
           <button class="filter-btn" data-filter="trading">Algorithmic EAs (4)</button>
         </div>
 
@@ -2763,6 +2898,47 @@
                 <span>SQLite Sync</span>
                 <span>Paystack</span>
                 <span>NDPR</span>
+              </div>
+            </div>
+          </details>
+
+          <!-- NILEST LECTURE ALERT SYSTEM -->
+          <details class="project-card" data-category="system" data-cat="system">
+            <summary>
+              <div class="badge-row">
+                <span class="cat-tag">Institutional PWA · Client-Side System</span>
+                <span class="highlight-pill">100% Offline &amp; Zero-Hosting Cost</span>
+              </div>
+              <h3>NILEST: Real-Time Lecture Alert &amp; Timetable PWA</h3>
+              <p class="summary-text">A high-performance Progressive Web Application providing real-time timetable tracking, synthesized audio chimes, and native OS notifications for institutional academic departments.</p>
+              <div class="expand-action">
+                <span class="text"></span>
+                <span class="arrow">▾</span>
+              </div>
+            </summary>
+            <div class="card-body">
+              <h4>The Problem</h4>
+              <p>Academic departments frequently struggle with communication latency, missed lectures, and last-minute room relocations when relying on physical notice boards or fragmented messaging groups. Traditional native apps often require high backend infrastructure budgets and fail in low-connectivity campus environments.</p>
+
+              <h4>My Contribution</h4>
+              <ul>
+                <li>Lead Systems Architect &amp; Front-End Engineer: Designed and implemented the complete client-side architecture, data models, and native browser API integrations.</li>
+                <li>Engineered a multi-tier alert engine combining the native <strong>Web Notification API</strong> for desktop/mobile OS notifications, the <strong>Web Audio API</strong> for algorithmic synthesizer tone generation (zero audio asset dependencies), and animated in-app toast fallbacks.</li>
+                <li>Built a 1-second continuous timetable evaluation scheduler that detects active lecture sessions, calculates live countdowns, and triggers 15-minute advance alerts.</li>
+                <li>Implemented an offline-first <strong>Service Worker</strong> cache-first routing architecture enabling instant loading, full offline execution, and mobile home-screen installability.</li>
+                <li>Developed a real-time timetable management and schedule simulation console with state persistence via <code>localStorage</code>.</li>
+              </ul>
+
+              <h4>Outcome &amp; Institutional Value</h4>
+              <p>Eliminated server hosting overhead completely while providing zero-latency lecture tracking, dependable offline accessibility, and sub-second schedule reconciliation across departmental devices.</p>
+
+              <div class="tech-badges">
+                <span>JavaScript (ES6+)</span>
+                <span>PWA &amp; Service Workers</span>
+                <span>Web Notification API</span>
+                <span>Web Audio API (Synth)</span>
+                <span>CSS3 Design Tokens</span>
+                <span>LocalStorage</span>
               </div>
             </div>
           </details>
@@ -3253,7 +3429,7 @@
               <tbody>
                 <tr>
                   <td>Product Strategy &amp; GTM</td>
-                  <td class="tag-cell">Zenca, Qundar, NojoAgora</td>
+                  <td class="tag-cell">Zenca, Qundar, NojoAgora, NILEST</td>
                 </tr>
                 <tr>
                   <td>Business Model Design</td>
@@ -3512,6 +3688,13 @@
       <div class="wrap">
         <div class="contact-wrapper">
           <div class="contact-hero-text">
+            <div class="contact-profile-lead">
+              <img src="profile.jpg" alt="Ahmed Baba Ahmed" class="contact-avatar" width="48" height="48">
+              <div>
+                <div class="contact-profile-name">Ahmed Baba Ahmed <span style="color: var(--clay);">(Babs)</span></div>
+                <div class="contact-profile-status"><span class="status-dot"></span> Available for engineering contracts &amp; roles</div>
+              </div>
+            </div>
             <div class="eyebrow">Contact &middot; Lagos, Nigeria</div>
             <h2>Let's work together.</h2>
             <p>Whether you need a full-stack engineer to build a production system, an architectural consultation, or an algorithmic trading solution, feel free to reach out.</p>

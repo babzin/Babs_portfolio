@@ -209,6 +209,34 @@
       margin-bottom: 32px;
     }
 
+    .cv-header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .cv-header-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .cv-photo-wrap {
+      flex-shrink: 0;
+    }
+
+    .cv-photo {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      border: 2.5px solid var(--accent);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      background: var(--bg-alt);
+      display: block;
+    }
+
     .cv-name {
       font-family: 'Fraunces', Georgia, serif;
       font-size: 2.8rem;
@@ -615,6 +643,21 @@
         border-bottom: 1.5pt solid #222222 !important;
       }
 
+      .cv-header-flex {
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        gap: 20px !important;
+      }
+
+      .cv-photo {
+        width: 72pt !important;
+        height: 72pt !important;
+        border-radius: 50% !important;
+        border: 1.5pt solid #244738 !important;
+        box-shadow: none !important;
+      }
+
       .cv-name {
         font-size: 24pt !important;
         margin-bottom: 4px !important;
@@ -715,6 +758,17 @@
         padding: 36px 24px;
       }
 
+      .cv-header-flex {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 20px;
+      }
+
+      .cv-photo {
+        width: 90px;
+        height: 90px;
+      }
+
       .cv-name {
         font-size: 2.2rem;
       }
@@ -781,25 +835,32 @@
 
       <!-- Header: Identity & Contact -->
       <header class="cv-header">
-        <h1 class="cv-name">Ahmed Baba Ahmed</h1>
-        <div class="cv-role">Full-Stack Software Engineer &amp; Quantitative Systems Developer</div>
+        <div class="cv-header-flex">
+          <div class="cv-header-main">
+            <h1 class="cv-name">Ahmed Baba Ahmed</h1>
+            <div class="cv-role">Full-Stack Software Engineer &amp; Quantitative Systems Developer</div>
 
-        <div class="cv-contact-grid">
-          <div class="cv-contact-item">
-            <span>Location:</span>
-            <strong>Lagos, Nigeria</strong>
+            <div class="cv-contact-grid">
+              <div class="cv-contact-item">
+                <span>Location:</span>
+                <strong>Lagos, Nigeria</strong>
+              </div>
+              <div class="cv-contact-item">
+                <span>Email:</span>
+                <a href="mailto:hammedbaba963@gmail.com">hammedbaba963@gmail.com</a>
+              </div>
+              <div class="cv-contact-item">
+                <span>WhatsApp / Phone:</span>
+                <a href="https://wa.me/2347066618110" target="_blank" rel="noopener noreferrer">+234 706 661 8110</a>
+              </div>
+              <div class="cv-contact-item">
+                <span>Interactive Portfolio:</span>
+                <a href="index.html">Ahmed Baba Ahmed (Babs)</a>
+              </div>
+            </div>
           </div>
-          <div class="cv-contact-item">
-            <span>Email:</span>
-            <a href="mailto:hammedbaba963@gmail.com">hammedbaba963@gmail.com</a>
-          </div>
-          <div class="cv-contact-item">
-            <span>WhatsApp / Phone:</span>
-            <a href="https://wa.me/2347066618110" target="_blank" rel="noopener noreferrer">+234 706 661 8110</a>
-          </div>
-          <div class="cv-contact-item">
-            <span>Interactive Portfolio:</span>
-            <a href="index.html">Ahmed Baba Ahmed (Babs)</a>
+          <div class="cv-photo-wrap">
+            <img src="profile.jpg" alt="Ahmed Baba Ahmed" class="cv-photo" width="110" height="110">
           </div>
         </div>
       </header>
@@ -828,13 +889,13 @@
             </tr>
             <tr>
               <td class="skills-category">Frontend &amp; Mobile</td>
-              <td class="skills-items">React Native, Expo, Next.js, React, Chrome Extension (Manifest V3), Responsive
-                Layouts, WCAG Accessibility Tokens, Offline SQLite Caching</td>
+              <td class="skills-items">React Native, Expo, Next.js, React, Progressive Web Apps (PWA), Chrome Extension (Manifest V3),
+                Service Workers, Web Audio API, Web Notification API, Responsive Layouts, WCAG Accessibility Tokens, Offline Caching</td>
             </tr>
             <tr>
               <td class="skills-category">Backend &amp; Database</td>
               <td class="skills-items">Node.js, Express, PostgreSQL, PostGIS (2D GIST Spatial Indexing), Supabase, Edge
-                Functions, Multi-Source Search Triangulation, SHA-256 Hashing, SQLite, RESTful APIs, Webhooks</td>
+                Functions, Multi-Source Search Triangulation, SHA-256 Hashing, SQLite, LocalStorage, RESTful APIs, Webhooks</td>
             </tr>
             <tr>
               <td class="skills-category">Quantitative Finance</td>
@@ -957,7 +1018,38 @@
           </div>
         </div>
 
-        <!-- Project 4: Arrman -->
+        <!-- Project 4: NILEST Lecture Alert System -->
+        <div class="entry-item">
+          <div class="entry-header">
+            <h3 class="entry-title">NILEST: Real-Time Lecture Alert &amp; Timetable PWA</h3>
+            <span class="entry-role">Lead Systems Architect &amp; Front-End Engineer</span>
+          </div>
+          <div class="entry-meta">
+            <span>Institutional Progressive Web App · Client-Side Architecture · 2024 to 2025</span>
+          </div>
+          <p class="entry-desc">
+            Architected an engineering-grade Progressive Web Application for the Nigerian Institute of Leather and Science
+            Technology (NILEST) Computer Science Department, eliminating timetable confusion and missed lectures through
+            zero-latency client-side notifications.
+          </p>
+          <ul class="entry-bullets">
+            <li>Engineered a 100% client-side Progressive Web Application operating with zero backend hosting costs and zero server latency, supporting full offline execution via a cache-first Service Worker lifecycle.</li>
+            <li>Architected a multi-tier alert engine integrating native OS push alerts (Web Notification API), algorithmic synthesized harmonic chime tones (Web Audio API), and visual in-app toast fallbacks.</li>
+            <li>Built a continuous 1-second timetable evaluation scheduler that detects active lecture sessions, calculates real-time countdowns, and automatically dispatches advance alerts 15 minutes prior to class commencement.</li>
+            <li>Constructed a live timetable administration and schedule simulation console with instant browser persistence via localStorage, enabling real-time venue relocations and session updates.</li>
+          </ul>
+          <div class="entry-tags">
+            <span class="entry-tag">JavaScript (ES6+)</span>
+            <span class="entry-tag">Progressive Web App (PWA)</span>
+            <span class="entry-tag">Web Notification API</span>
+            <span class="entry-tag">Web Audio API (Synth)</span>
+            <span class="entry-tag">Service Workers</span>
+            <span class="entry-tag">CSS3 Design Tokens</span>
+            <span class="entry-tag">LocalStorage</span>
+          </div>
+        </div>
+
+        <!-- Project 5: Arrman -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">
@@ -996,7 +1088,7 @@
           </div>
         </div>
 
-        <!-- Project 5: Quantitative Algorithmic EAs -->
+        <!-- Project 6: Quantitative Algorithmic EAs -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">Quantitative Algorithmic Systems Suite (MQL5)</h3>
@@ -1207,7 +1299,16 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Integrated automated SMS status fallbacks alongside Paystack escrow settlement to ensure verified payment release upon physical delivery inspection.
    - Tech: React Native, Node.js, SQLite Sync, Paystack Escrow, SMS Gateway.
 
-4. ARRMAN: LUXURY STREETWEAR PLATFORM (Lead Full-Stack Developer)
+4. NILEST: REAL-TIME LECTURE ALERT & TIMETABLE PWA (Lead Systems Architect & Front-End Engineer)
+   Institutional Progressive Web App | Web Audio & Web Notification APIs | 2024 to 2025
+   - Architected a 100% client-side Progressive Web Application (PWA) delivering real-time lecture notifications and schedule tracking for the Computer Science Department without external backend server costs.
+   - Engineered a multi-tier notification engine integrating native OS push alerts (Web Notification API), algorithmic synthesized harmonic chime tones (Web Audio API), and in-app toast fallbacks.
+   - Built a 1-second continuous timetable evaluation scheduler detecting active sessions, computing countdowns, and triggering automatic 15-minute advance alerts.
+   - Implemented a cache-first Service Worker lifecycle ensuring full offline functionality and home-screen installation on mobile and desktop devices.
+   - Constructed a live timetable modification and schedule simulation console with instant browser persistence via localStorage.
+   - Tech: JavaScript (ES6+), HTML5, CSS3 Custom Properties, Web Notification API, Web Audio API, Service Workers (PWA), LocalStorage.
+
+5. ARRMAN: LUXURY STREETWEAR PLATFORM (Lead Full-Stack Developer)
    Live Storefront: https://arrmanfootware.netlify.app/
    Headless E-Commerce | Next.js & Secure Checkout | 2024
    - Engineered a headless Next.js frontend with server-side rendering, achieving sub-1.2s Largest Contentful Paint (LCP) and 99/100 Lighthouse performance score.
@@ -1215,7 +1316,7 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Constructed an administrative inventory management dashboard with live stock depletion alerts.
    - Tech: Next.js, TypeScript, Paystack, Tailored CSS.
 
-5. QUANTITATIVE ALGORITHMIC SYSTEMS SUITE (Quantitative Systems Engineer)
+6. QUANTITATIVE ALGORITHMIC SYSTEMS SUITE (Quantitative Systems Engineer)
    MetaTrader 5 Algorithmic Bots | 10+ EAs & Indicators | 2022 to Present
    - SMC Institutional Footprint EA: Automates order block detection, liquidity sweeps, and Fair Value Gaps (FVG) with dynamic 1.5% maximum position risk caps and multi-lot partial take-profits.
    - Session VWAP Dynamic Scalper: Exploits intraday mean-reversion around Volume Weighted Average Price (VWAP) across standard deviation bands (1s, 2s, 3s) with ATR volatility stops.
