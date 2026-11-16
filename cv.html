@@ -892,13 +892,13 @@
             </tr>
             <tr>
               <td class="skills-category">Frontend &amp; Mobile</td>
-              <td class="skills-items">React, Next.js, React Native, Expo, Progressive Web Apps (PWA), Chrome Extension (Manifest V3),
+              <td class="skills-items">React 19, Next.js 15, Three.js (WebGL 3D), MapLibre GL JS, React Native, Expo, Progressive Web Apps (PWA), Chrome Extension (Manifest V3),
                 Service Workers, Web Audio API, Web Notification API, Responsive Layouts, WCAG Accessibility Tokens, Offline Caching</td>
             </tr>
             <tr>
               <td class="skills-category">Backend &amp; Database</td>
-              <td class="skills-items">Node.js, Express, Fastify, Prisma ORM, PostgreSQL, PostGIS (2D GIST Spatial Indexing), Supabase, Edge
-                Functions, Server-Sent Events (SSE), Multi-Source Search Triangulation, SHA-256 Hashing, SQLite, Redis, RESTful APIs, Webhooks</td>
+              <td class="skills-items">Node.js, Express, Fastify, Prisma ORM, PostgreSQL 16, PostGIS 3.4 (Geodesic Distance &amp; 2D GIST Spatial Indexing), PgBouncer, Supabase, Edge
+                Functions, Server-Sent Events (SSE), Multi-Source Search Triangulation, SHA-256 Hashing, SQLite, Redis, RESTful &amp; GeoJSON APIs, Webhooks</td>
             </tr>
             <tr>
               <td class="skills-category">Data Science &amp; Analysis</td>
@@ -911,7 +911,7 @@
             </tr>
             <tr>
               <td class="skills-category">DevOps, Security &amp; Tools</td>
-              <td class="skills-items">Git, GitHub Actions CI/CD, AES-256-GCM Key Encryption, Non-Custodial Key Management, Content Security Policy (CSP), Row Level Security
+              <td class="skills-items">Git, GitHub Actions CI/CD, Docker, Caddy (TLS 1.3), Vitest (263 Tests), Modular Monolith Architecture, STRIDE Threat Modeling, AES-256-GCM Key Encryption, Non-Custodial Key Management, Content Security Policy (CSP), Row Level Security
                 (RLS), NDPR Compliance, Paystack Escrow Integration</td>
             </tr>
           </tbody>
@@ -922,7 +922,49 @@
       <section class="cv-section">
         <h2 class="section-label">Featured Production Systems &amp; Engineering Experience</h2>
 
-        <!-- Project 1: Zenca -->
+        <!-- Project 1: SENTRA -->
+        <div class="entry-item">
+          <div class="entry-header">
+            <h3 class="entry-title">
+              <a href="https://github.com/babzin/SENTRA" target="_blank" rel="noopener noreferrer" class="entry-title-link" title="Open SENTRA on GitHub">SENTRA: Geospatial Security Intelligence &amp; Emergency Preparedness ↗</a>
+            </h3>
+            <span class="entry-role">Lead Systems Architect &amp; Full-Stack Engineer</span>
+          </div>
+          <div class="entry-meta">
+            <span>Enterprise Modular Monolith · Next.js 15, Three.js WebGL &amp; PostGIS · 2026</span>
+            <span>·</span>
+            <a href="https://github.com/babzin/SENTRA" target="_blank" rel="noopener noreferrer" class="entry-meta-link" title="Open SENTRA GitHub Repository">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              github.com/babzin/SENTRA
+            </a>
+          </div>
+          <p class="entry-desc">
+            Enterprise geospatial intelligence platform delivering procedural 3D building digital twins, deterministic egress pathfinding, dynamic obstacle detouring, street-level illumination telemetry, and life-safety response coordination.
+          </p>
+          <ul class="entry-bullets">
+            <li>Architected a modular monolith using Next.js 15 (React 19), TypeScript (Strict), PostgreSQL 16 + PostGIS 3.4, and PgBouncer connection pooling supporting 500+ concurrent requests on a single lean VPS footprint.</li>
+            <li>Engineered a procedural Three.js WebGL 3D digital twin engine converting 2D floor plans into interactive volumetric models in &lt;15ms (&lt;150KB payload) with exploded vertical floor stacks and luminous 3D evacuation ribbons at 60 FPS.</li>
+            <li>Constructed deterministic egress pathfinding routing occupants to muster zones with automated blocked-exit detouring and automatic fallback to 120-minute reinforced fire refuge bays.</li>
+            <li>Implemented geodesic k-NN spatial lookup (&lt;50ms) locating critical trauma centers, police hubs, and emergency resources, alongside multi-criteria pedestrian routing factoring illumination ratings and active hazards.</li>
+            <li>Built real-time crowd density telemetry ($p/m^2$) triggering automated critical surge alerts ($ge 4.0\text{ }p/m^2$), one-touch SOS distress activation with a 5-second abort window, and offline life-safety GSM SMS emergency fallback.</li>
+            <li>Passed 263/263 Vitest automated tests; verified for 10,000 DAU scale with empirical throughput of 18,328 req/s on bounding-box spatial queries (1.05ms p50) and zero memory leaks.</li>
+          </ul>
+          <div class="entry-tags">
+            <a href="https://github.com/babzin/SENTRA" target="_blank" rel="noopener noreferrer" class="entry-tag entry-tag-live" title="View Source on GitHub">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              GitHub: babzin/SENTRA
+            </a>
+            <span class="entry-tag">Next.js 15</span>
+            <span class="entry-tag">TypeScript</span>
+            <span class="entry-tag">Three.js (WebGL)</span>
+            <span class="entry-tag">MapLibre GL</span>
+            <span class="entry-tag">PostgreSQL / PostGIS</span>
+            <span class="entry-tag">PgBouncer</span>
+            <span class="entry-tag">Vitest</span>
+          </div>
+        </div>
+
+        <!-- Project 2: Zenca -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">Zenca: Proximity Guardian Network</h3>
@@ -963,7 +1005,7 @@
           </div>
         </div>
 
-        <!-- Project 2: Qundar -->
+        <!-- Project 3: Qundar -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">Qundar: Automated Digital Verification &amp; Truth Index</h3>
@@ -997,7 +1039,7 @@
           </div>
         </div>
 
-        <!-- Project 3: NojoAgora -->
+        <!-- Project 4: NojoAgora -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">
@@ -1047,7 +1089,7 @@
           </div>
         </div>
 
-        <!-- Project 4: NILEST Lecture Alert System -->
+        <!-- Project 5: NILEST Lecture Alert System -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">NILEST: Real-Time Lecture Alert &amp; Timetable PWA</h3>
@@ -1078,7 +1120,7 @@
           </div>
         </div>
 
-        <!-- Project 5: Arrman -->
+        <!-- Project 6: Arrman -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">
@@ -1117,7 +1159,7 @@
           </div>
         </div>
 
-        <!-- Project 6: Solana Autonomous Breakout Sniper & Copy-Trading Engine -->
+        <!-- Project 7: Solana Autonomous Breakout Sniper & Copy-Trading Engine -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">Solana Breakout Sniper &amp; Copy-Trading Engine</h3>
@@ -1159,7 +1201,7 @@
           </div>
         </div>
 
-        <!-- Project 7: Quantitative Algorithmic EAs -->
+        <!-- Project 8: Quantitative Algorithmic EAs -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">Quantitative Algorithmic Systems Suite (MQL5)</h3>
@@ -1201,7 +1243,7 @@
           </div>
         </div>
 
-        <!-- Project 8: Retail Sales Analysis & Customer Intelligence (Python) -->
+        <!-- Project 9: Retail Sales Analysis & Customer Intelligence (Python) -->
         <div class="entry-item">
           <div class="entry-header">
             <h3 class="entry-title">
@@ -1389,16 +1431,27 @@ Full-stack software engineer and quantitative developer with 4+ years of experie
 CORE TECHNICAL COMPETENCIES
 ================================================================================
 - Languages: TypeScript, JavaScript (ESNext), Python, MQL5, SQL, HTML5, CSS3
-- Frontend & Mobile: React, Next.js, React Native, Expo, Progressive Web Apps (PWA), Service Workers, Responsive Layouts
-- Backend & Cloud: Node.js, Express, Fastify, Prisma ORM, PostgreSQL, PostGIS (2D GIST Spatial Indexing), Supabase, Edge Functions, Server-Sent Events (SSE), SQLite, Redis, REST APIs
+- Frontend & Mobile: React 19, Next.js 15, Three.js (WebGL 3D), MapLibre GL JS, React Native, Expo, PWA, Service Workers
+- Backend & Cloud: Node.js, Express, Fastify, Prisma ORM, PostgreSQL 16, PostGIS 3.4 (Geodesic & 2D GIST), PgBouncer, Supabase, Edge Functions, Server-Sent Events (SSE), SQLite, Redis, REST & GeoJSON APIs
 - Data Science & Analysis: Python, Pandas, NumPy, Matplotlib, Seaborn, Exploratory Data Analysis (EDA), Statistical Modeling
 - Quantitative Finance & Web3: Solana Web3.js, MetaTrader 5 (MT5), Algorithmic EAs, Breakout Snipers, On-Chain Rug Auditing, Order Flow Liquidity Sweeps, VWAP Mean Reversion, Risk Modeling
-- DevOps & Tools: Git, GitHub Actions CI/CD, AES-256-GCM Key Encryption, Non-Custodial Key Custody, Content Security Policy (CSP), Row Level Security (RLS), NDPR Compliance, Paystack Escrow
+- DevOps & Security: Git, GitHub Actions CI/CD, Docker, Caddy (TLS 1.3), Vitest, Modular Monoliths, STRIDE Threat Modeling, AES-256-GCM, Non-Custodial Key Custody, CSP, RLS, NDPR Compliance
 
 ================================================================================
 FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
 ================================================================================
-1. ZENCA: PROXIMITY GUARDIAN NETWORK (Sole Architect & Technical Founder)
+1. SENTRA: GEOSPATIAL SECURITY INTELLIGENCE & EMERGENCY PREPAREDNESS (Lead Systems Architect & Full-Stack Engineer)
+   GitHub: https://github.com/babzin/SENTRA
+   Enterprise Geospatial Modular Monolith | Next.js 15, Three.js WebGL & PostGIS | 2026
+   - Architected an enterprise modular monolith using Next.js 15 (React 19), TypeScript (Strict), PostgreSQL 16 + PostGIS 3.4, and PgBouncer connection pooling supporting 500+ concurrent requests on a single VPS footprint.
+   - Engineered a procedural Three.js WebGL 3D digital twin engine converting 2D floor plans into interactive volumetric models in <15ms (<150KB payload) with exploded vertical floor stacks and luminous 3D evacuation ribbons at 60 FPS.
+   - Constructed deterministic egress pathfinding routing occupants to muster zones with automated blocked-exit detouring and automatic fallback to 120-minute reinforced fire refuge bays.
+   - Implemented geodesic k-NN spatial lookup (<50ms) locating critical trauma centers, police hubs, and emergency resources, alongside multi-criteria pedestrian routing factoring illumination ratings and active hazards.
+   - Built real-time crowd density telemetry (p/m2) triggering automated critical surge alerts (>=4.0 p/m2), one-touch SOS distress activation with a 5-second abort window, and offline life-safety GSM SMS emergency fallback.
+   - Passed 263/263 Vitest automated tests; verified for 10,000 DAU scale with empirical throughput of 18,328 req/s on bounding-box spatial queries (1.05ms p50) and zero memory leaks.
+   - Tech: Next.js 15, React 19, TypeScript, Three.js (WebGL), MapLibre GL, PostgreSQL 16, PostGIS 3.4, PgBouncer, PWA, Vitest.
+
+2. ZENCA: PROXIMITY GUARDIAN NETWORK (Sole Architect & Technical Founder)
    GitHub: https://github.com/babzin/zenca
    Emergency SOS Network | Mobile App & Agency Portal | 2023 to Present
    - Architected 10 serverless Supabase Edge Functions handling geofenced dispatching, automated guardian matchmaking, and an automated false-alarm cancellation protocol.
@@ -1407,7 +1460,7 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Engineered an efficient serverless edge architecture maintaining minimal operating costs at scale, supported by a B2G licensing model that allows free public access for citizens.
    - Tech: React Native, Supabase, PostGIS, TypeScript, FCM, Edge Functions.
 
-2. QUNDAR: AUTOMATED DIGITAL VERIFICATION & TRUTH INDEX (Technical Founder & Lead Systems Architect)
+3. QUNDAR: AUTOMATED DIGITAL VERIFICATION & TRUTH INDEX (Technical Founder & Lead Systems Architect)
    Automated Fact-Checking Engine | Chrome Extension & Web Platform | 2026 to Present
    - Architected a proprietary 3-way search triangulation pipeline cross-referencing claim timeline origins, Tier-1 news coverage (Reuters, BBC), and authoritative fact-checker consensus (Snopes) to deliver transparent Verdict Cards in <15 seconds.
    - Engineered an automated ingestion pipeline extracting metadata and auto-transcripts across YouTube, TikTok, Instagram, and Twitter/X to isolate single falsifiable claims without expensive video rendering.
@@ -1415,7 +1468,7 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Developed the client ecosystem comprising a responsive web application and a Manifest V3 Chrome Extension delivering calibrated Trust Scores (0-100) and auditable "Source Trail" evidence cards.
    - Tech: TypeScript, Node.js, Next.js, Chrome Extension (MV3), Search Triangulation, SHA-256 Hashing, Edge Architecture.
 
-3. NOJOAGORA: "FROM SOIL TO SALE" (Lead Systems Architect & Developer)
+4. NOJOAGORA: "FROM SOIL TO SALE" (Lead Systems Architect & Developer)
    Live Platform: https://nojoagora.netlify.app/ | GitHub: https://github.com/babzin/NojoAgora
    Agritech B2B Marketplace | Offline-First Architecture | 2024 to Present
    - Designed an offline-first SQLite synchronization engine allowing farmers in rural belts with intermittent 2G/3G connectivity to log crops, bids, and transactions seamlessly.
@@ -1423,7 +1476,7 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Integrated automated SMS status fallbacks alongside Paystack escrow settlement to ensure verified payment release upon physical delivery inspection.
    - Tech: React Native, Node.js, SQLite Sync, Paystack Escrow, SMS Gateway.
 
-4. NILEST: REAL-TIME LECTURE ALERT & TIMETABLE PWA (Lead Systems Architect & Front-End Engineer)
+5. NILEST: REAL-TIME LECTURE ALERT & TIMETABLE PWA (Lead Systems Architect & Front-End Engineer)
    Institutional Progressive Web App | Web Audio & Web Notification APIs | 2024 to 2025
    - Architected a 100% client-side Progressive Web Application (PWA) delivering real-time lecture notifications and schedule tracking for the Computer Science Department without external backend server costs.
    - Engineered a multi-tier notification engine integrating native OS push alerts (Web Notification API), algorithmic synthesized harmonic chime tones (Web Audio API), and in-app toast fallbacks.
@@ -1432,7 +1485,7 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Constructed a live timetable modification and schedule simulation console with instant browser persistence via localStorage.
    - Tech: JavaScript (ES6+), HTML5, CSS3 Custom Properties, Web Notification API, Web Audio API, Service Workers (PWA), LocalStorage.
 
-5. ARRMAN: LUXURY STREETWEAR PLATFORM (Lead Full-Stack Developer)
+6. ARRMAN: LUXURY STREETWEAR PLATFORM (Lead Full-Stack Developer)
    Live Storefront: https://arrmanfootware.netlify.app/
    Headless E-Commerce | Next.js & Secure Checkout | 2024
    - Engineered a headless Next.js frontend with server-side rendering, achieving sub-1.2s Largest Contentful Paint (LCP) and 99/100 Lighthouse performance score.
@@ -1440,7 +1493,7 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Constructed an administrative inventory management dashboard with live stock depletion alerts.
    - Tech: Next.js, TypeScript, Paystack, Tailored CSS.
 
-6. SOLANA AUTONOMOUS BREAKOUT SNIPER & COPY-TRADING ENGINE (Lead Systems Architect & Quantitative Engineer)
+7. SOLANA AUTONOMOUS BREAKOUT SNIPER & COPY-TRADING ENGINE (Lead Systems Architect & Quantitative Engineer)
    GitHub: https://github.com/babzin/solanabot
    Autonomous Solana Web3 Engine | Fastify, Prisma & AES-256 Custody | 2024 to Present
    - Engineered an automated 24/7 channel ingestion pipeline scraping trending token alerts every 25 seconds with state-persisted incremental post tracking (< 2.6 GB/month VPS bandwidth).
@@ -1450,7 +1503,7 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Architected a Fastify REST API with Server-Sent Events (SSE) live push stream backed by a zero-downtime dual-layer store (PostgreSQL/Prisma + atomic local disk JSON fallback) ensuring 100% uptime.
    - Tech: TypeScript, Node.js, Solana Web3.js, Fastify, Prisma, PostgreSQL, AES-256-GCM, Server-Sent Events, Telegram Bot API.
 
-7. QUANTITATIVE ALGORITHMIC SYSTEMS SUITE (Quantitative Systems Engineer)
+8. QUANTITATIVE ALGORITHMIC SYSTEMS SUITE (Quantitative Systems Engineer)
    GitHub: https://github.com/babzin/EA-BOT
    MetaTrader 5 Algorithmic Bots | 10+ EAs & Indicators | 2022 to Present
    - SMC Institutional Footprint EA: Automates order block detection, liquidity sweeps, and Fair Value Gaps (FVG) with dynamic 1.5% maximum position risk caps and multi-lot partial take-profits.
@@ -1459,7 +1512,7 @@ FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
    - Ichimoku Cloud Trend Rider: Multi-timeframe trend-following algorithm confirming entries via Kumo twist dynamics and Chikou Span momentum filtering.
    - Tech: MQL5, MetaTrader 5, Quantitative Modeling, Risk Management, Backtesting.
 
-8. RETAIL SALES ANALYSIS & CUSTOMER INTELLIGENCE (Data Analyst & Developer)
+9. RETAIL SALES ANALYSIS & CUSTOMER INTELLIGENCE (Data Analyst & Developer)
    GitHub: https://github.com/babzin/retail-sale-analysis
    Exploratory Data Analysis & Statistical Modeling | Python, Pandas & Seaborn | 2026
    - Constructed a multi-stage data wrangling pipeline using Pandas and NumPy, normalizing transactional and payment records across branch locations.
