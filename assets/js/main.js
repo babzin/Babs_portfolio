@@ -116,7 +116,7 @@
           title: "Discovery & System Requirements",
           desc: "Decomposing problem requirements, analyzing latency budgets, and defining data schemas before interface implementation.",
           tags: ["Requirements Analysis", "Latency Budgeting", "PostGIS Indexing"],
-          primaryTool: "Claude 3.7 Sonnet",
+          primaryTool: "Architecture Review",
           subsystem: "Spatial Query Engine",
           discipline: "Geospatial Optimization",
           caseLabel: "Illustrative workflow · Zenca Proximity Dispatch Engine",
@@ -138,7 +138,7 @@
           title: "Data Architecture & State Invariants",
           desc: "Designing state transitions, evaluating synchronization trade-offs, and establishing data consistency guarantees across network partitions.",
           tags: ["Data Architecture", "Offline SQLite", "Replication", "Conflict Resolution"],
-          primaryTool: "Claude 3.7 Architectural Reasoning",
+          primaryTool: "Architecture Review",
           subsystem: "Distributed Sync Engine",
           discipline: "Partition-Tolerant State",
           caseLabel: "Illustrative workflow · NojoAgora Offline Conflict Resolution",
@@ -160,7 +160,7 @@
           title: "Type-Safe Implementation & Integration",
           desc: "Writing clean, type-safe API endpoints, robust cryptographic signature verification, and idempotent database transactions.",
           tags: ["TypeScript", "Zod Validation", "Idempotent Handlers", "PostgreSQL"],
-          primaryTool: "Cursor IDE",
+          primaryTool: "Implementation Workflow",
           subsystem: "Payment Ingestion Gateway",
           discipline: "Type-Safe Backend Engineering",
           caseLabel: "Illustrative workflow · Idempotent Paystack Webhook Handler",
@@ -182,7 +182,7 @@
           title: "Interface Design & Accessibility",
           desc: "Developing responsive, accessible interfaces (WCAG AAA contrast) optimized for high readability and zero layout shifts.",
           tags: ["Design System", "WCAG AAA", "Responsive UI", "High Contrast"],
-          primaryTool: "Figma WCAG AAA Tokens",
+          primaryTool: "Design System",
           subsystem: "Incident Dispatch Console",
           discipline: "Interface Design",
           caseLabel: "Illustrative workflow · High-Contrast Sunlight Emergency HUD",
@@ -253,19 +253,19 @@
           stageIndex: 5
         },
         claude: {
-          title: "Claude 3.7 Architectural Planning",
+          title: "System Architecture Planning",
           desc: "System architecture analysis, distributed trade-off evaluations, database indexing strategy, and technical documentation.",
           metric: "Role: Technical Architecture & Planning",
           stageIndex: 0
         },
         cursor: {
-          title: "Cursor IDE Type-Safe Development",
+          title: "Type-Safe Implementation",
           desc: "Semantic codebase search, schema validation generation, idempotent route handlers, and strict TypeScript types.",
           metric: "Environment: Modern Development Setup",
           stageIndex: 2
         },
         figma: {
-          title: "Figma WCAG AAA Design System",
+          title: "Design System",
           desc: "Design tokens, accessible typography palettes, high-contrast components, and responsive layout specifications.",
           metric: "Standards: Design Tokens & WCAG AAA",
           stageIndex: 3
