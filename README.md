@@ -10,9 +10,9 @@ Requires Node.js 18 or newer.
 npm start
 ```
 
-Open the local address printed by the server. The server binds to `127.0.0.1` by default. Set `HOST` or `PORT` explicitly if you need a different binding.
+Open the local address printed by the server. The server binds to `127.0.0.1` by default. Set `HOST` or `PORT` explicitly if needed.
 
-For automatic restarts during development:
+For automatic restarts:
 
 ```bash
 npm run dev
@@ -20,13 +20,11 @@ npm run dev
 
 ## Tests
 
-Run the built-in Node.js test suite:
-
 ```bash
 npm test
 ```
 
-The tests cover URL path resolution, traversal attempts, malformed paths, and hidden-file restrictions.
+The Node.js test suite covers path traversal, malformed URLs, static responses, security headers, HEAD requests, and unsupported methods.
 
 ## Project structure
 
@@ -35,13 +33,13 @@ The tests cover URL path resolution, traversal attempts, malformed paths, and hi
 - `assets/js/main.js`: Portfolio interactions.
 - `assets/js/cv.js`: CV theme and text-export interactions.
 - `server.js`: Dependency-free local static server.
+- `test/server.test.js`: Server path and HTTP behaviour tests.
 - `_headers`, `vercel.json`, `.htaccess`: Hosting-specific security headers and routing.
-- `test/server.test.js`: Static-server path validation tests.
 
-## Deployment notes
+## Deployment
 
-The site is static and can be deployed from the repository root to a static hosting provider. Confirm the provider's publish-directory settings and test the deployed routes and response headers.
+The site can be deployed as a static site. Confirm the hosting provider's publish-directory settings and test the deployed routes and response headers.
 
-Inline JavaScript has been moved into same-origin files, so the script Content Security Policy does not need `unsafe-inline`. Inline CSS and style attributes remain, so the style policy still permits inline styles.
+Inline JavaScript has been moved into same-origin files, so the script Content Security Policy does not need `unsafe-inline`. Inline CSS remains in the current HTML, so the style policy still permits inline styles.
 
-Project descriptions should distinguish prototypes, evolving projects, deployed applications, and measured results. Do not publish user counts, latency, availability, conversion, or load-test claims without reproducible evidence and the environment details needed to interpret them.
+Project descriptions distinguish prototypes, evolving projects, and deployed applications. Do not publish performance, user-count, availability, conversion, or load-test claims without reproducible evidence and the environment details needed to interpret them.
