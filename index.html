@@ -3000,7 +3000,6 @@
           <div class="hero-actions">
             <a href="#work" class="btn btn-primary">Explore Case Studies</a>
             <a href="cv.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-trigger-btn" id="heroCvBtn">View &amp; Download CV &nearr;</a>
-            <a href="Ahmed_Baba_Ahmed_CV.pdf" download="Ahmed_Baba_Ahmed_CV.pdf" class="btn btn-terracotta" id="heroPdfBtn" title="Direct Download Official PDF Document">Download PDF &darr;</a>
             <button class="btn btn-secondary" id="heroCopyEmail">Copy Direct Email</button>
           </div>
         </div>
@@ -3744,16 +3743,16 @@
           </div>
 
           <div class="step-detail-sandbox">
-            <!-- Tab Bar: Specification, Deterministic Artifact, Production Telemetry -->
+            <!-- Tab Bar: Example specification, code sample, and engineering considerations -->
             <div class="step-tab-bar" id="stepTabBar">
               <button type="button" class="step-tab-btn active" data-tab="prompt">System Specification</button>
               <button type="button" class="step-tab-btn" data-tab="output">Implementation Code</button>
-              <button type="button" class="step-tab-btn" data-tab="impact">Verified Benchmarks</button>
+              <button type="button" class="step-tab-btn" data-tab="impact">Engineering Considerations</button>
             </div>
 
             <!-- Tab 1: Architectural Spec View -->
             <div class="prompt-box" id="tabPromptView">
-              <strong id="stepCaseLabel">Production Case &middot; Zenca Emergency Geospatial Mesh</strong>
+              <strong id="stepCaseLabel">Illustrative workflow &middot; Geospatial query design</strong>
               <span id="stepDetailPrompt">
                 "Analyze PostGIS spatial index performance on Supabase under 500m radius queries. What are the latency
                 trade-offs between ST_DWithin vs ST_PointInsideCircle under 5,000 concurrent updates?"
@@ -3772,32 +3771,27 @@
               </div>
             </div>
 
-            <!-- Tab 3: Production Impact View -->
+            <!-- Tab 3: Engineering considerations -->
             <div id="tabImpactView"
               style="display: none; padding: 20px; background: var(--bg-alt); border-radius: var(--radius-sm); border: 1px solid var(--line);">
               <h4 id="stepImpactTitle"
                 style="font-family: 'Fraunces', serif; font-size: 1.15rem; color: var(--accent); margin-bottom: 8px;">
-                Zero False Alarms and 14ms Median Query Latency
+                Illustrative engineering considerations
               </h4>
               <p id="stepImpactDesc"
                 style="font-size: 0.88rem; color: var(--ink); line-height: 1.5; margin-bottom: 14px;">
-                Identified that unindexed ST_DWithin with geography type casting caused excessive CPU contention.
-                Replaced with 2D GIST bounding box pre-filter, dropping peak latency by 78%.
+                This is a conceptual example. Validate behaviour with project-specific tests and publish measured results only with reproducible evidence.
               </p>
               <div id="stepImpactStats"
                 style="display: flex; flex-wrap: wrap; gap: 10px; font-family: 'Space Mono', monospace; font-size: 0.74rem;">
                 <span
-                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Speedup:
-                  4.8x</span>
+                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Status: Illustrative</span>
                 <span
-                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Index:
-                  GIST 2D Spatial</span>
+                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Validation: Project-specific</span>
                 <span
-                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Concurrency:
-                  5,000 rps</span>
+                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Evidence: Test reports</span>
                 <span
-                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Median
-                  Latency: 14ms</span>
+                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Environment: Documented</span>
               </div>
             </div>
           </div>
@@ -3808,11 +3802,11 @@
           <div class="workbench-header">
             <div class="workbench-meta">
               <span class="workbench-tag">ENGINEERING TOOLCHAIN</span>
-              <span class="workbench-sub">Continuous verification workflow from architecture to production deployment</span>
+              <span class="workbench-sub">Example workflow from architecture through testing and deployment</span>
             </div>
             <div class="workbench-telemetry">
               <span class="telemetry-pill">Type-Safe Architecture</span>
-              <span class="telemetry-pill">Zero Overhead</span>
+              <span class="telemetry-pill">Maintainable Design</span>
             </div>
           </div>
 
@@ -4375,10 +4369,6 @@
           <span>Ahmed Baba Ahmed (Babs) &mdash; Curriculum Vitae</span>
         </div>
         <div class="cv-modal-actions">
-          <a href="Ahmed_Baba_Ahmed_CV.pdf" download="Ahmed_Baba_Ahmed_CV.pdf" class="btn-sm primary" id="modalDownloadPdfBtn" title="Download official PDF version">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Download PDF
-          </a>
           <button type="button" class="btn-sm secondary" id="modalPrintCvBtn" title="Print or save as PDF">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
             Print
