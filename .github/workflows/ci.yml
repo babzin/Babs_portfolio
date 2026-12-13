@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - portfolio/engineering-hardening
   pull_request:
     branches:
       - main
