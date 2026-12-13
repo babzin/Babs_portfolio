@@ -540,7 +540,7 @@
         'web3': {
           label: 'Web3 Content & Community',
           subject: 'Web3 Storytelling, Design & Community Collaboration',
-          text: 'Hi Babs (@unholy_bot), I reviewed your portfolio and would love to discuss a Web3 content, design, or community collaboration.'
+          text: 'Hi Babs (@Saintbabz), I reviewed your portfolio and would love to discuss a Web3 content, design, or community collaboration.'
         }
       };
 
