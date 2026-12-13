@@ -119,17 +119,17 @@
           primaryTool: "Claude 3.7 Sonnet",
           subsystem: "Spatial Query Engine",
           discipline: "Geospatial Optimization",
-          caseLabel: "Production Case · Zenca Proximity Dispatch Engine",
+          caseLabel: "Illustrative workflow · Zenca Proximity Dispatch Engine",
           prompt: "Analyze PostGIS spatial index performance on Supabase under 500m radius queries. What are the latency trade-offs between ST_DWithin vs ST_PointInsideCircle under 5,000 concurrent updates?",
           outputLang: "SQL / PostGIS",
           outputCode: "CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_responders_gist_location\nON responders USING GIST (location);\n\n-- High-concurrency 500m bounding-box filter\nSELECT id, name, ST_Distance(location, ST_SetSRID(ST_MakePoint(3.3792, 6.5244), 4326)::geography) AS dist_meters\nFROM responders\nWHERE location && ST_Expand(ST_SetSRID(ST_MakePoint(3.3792, 6.5244), 4326), 0.0045)\n  AND status = 'AVAILABLE'\nORDER BY dist_meters ASC\nLIMIT 5;",
-          impactTitle: "14ms Median Query Latency with 2D GIST Spatial Indexing",
-          impactDesc: "Replaced unindexed spatial queries with 2D GIST bounding-box filters, reducing peak query latency by 78% under high concurrency.",
+          impactTitle: "Illustrative engineering considerations",
+          impactDesc: "This is a conceptual example. Validate behaviour with project-specific tests and publish measured results only with reproducible evidence.",
           impactStats: [
-            { label: "Speedup", val: "4.8x" },
-            { label: "Index", val: "GIST 2D Spatial" },
-            { label: "Concurrency", val: "5,000 rps" },
-            { label: "Median Latency", val: "14ms" }
+            { label: "Status", val: "Illustrative" },
+            { label: "Validation", val: "Project-specific" },
+            { label: "Evidence", val: "Test reports" },
+            { label: "Environment", val: "Documented" }
           ]
         },
         {
@@ -141,17 +141,17 @@
           primaryTool: "Claude 3.7 Architectural Reasoning",
           subsystem: "Distributed Sync Engine",
           discipline: "Partition-Tolerant State",
-          caseLabel: "Production Case · NojoAgora Offline Conflict Resolution",
+          caseLabel: "Illustrative workflow · NojoAgora Offline Conflict Resolution",
           prompt: "Evaluate conflict-resolution tradeoffs between Last-Write-Wins (LWW) and Operation-based CRDTs for rural commodity price updates over intermittent 2G GSM cellular connections.",
           outputLang: "TypeScript / Architecture Spec",
-          outputCode: "interface OfflineMutationRecord<T> {\n  readonly id: UUID;\n  readonly entityId: UUID;\n  readonly sequenceNum: number;\n  readonly localTimestamp: number;\n  readonly payload: T;\n  readonly hashSignature: string;\n}\n\n// Monotonic sequence resolution prevents LWW clock drift skew\nexport function resolveTradeConflict(\n  local: OfflineMutationRecord<TradeOffer>,\n  server: OfflineMutationRecord<TradeOffer>\n): ResolutionResult {\n  if (local.sequenceNum > server.sequenceNum) return { winner: 'LOCAL_APPLY', rebase: false };\n  return { winner: 'SERVER_AUTHORITY', rebase: true };\n}",
-          impactTitle: "Deterministic Conflict Resolution Across Intermittent Networks",
-          impactDesc: "Prevented transaction overwrites and data loss during offline reconnections in rural trading centers.",
+          outputCode: "interface OfflineMutationRecord<T> {\n  readonly id: UUID;\n  readonly entityId: UUID;\n  readonly sequenceNum: number;\n  readonly localTimestamp: number;\n  readonly payload: T;\n  readonly hashSignature: string;\n}\n\n// Monotonic sequence resolution prevents LWW clock drift skew\nexport function resolveSyncConflict(\n  local: OfflineMutationRecord<MarketplaceOffer>,\n  server: OfflineMutationRecord<MarketplaceOffer>\n): ResolutionResult {\n  if (local.sequenceNum > server.sequenceNum) return { winner: 'LOCAL_APPLY', rebase: false };\n  return { winner: 'SERVER_AUTHORITY', rebase: true };\n}",
+          impactTitle: "Illustrative engineering considerations",
+          impactDesc: "This is a conceptual example. Validate behaviour with project-specific tests and publish measured results only with reproducible evidence.",
           impactStats: [
-            { label: "Sync Overhead", val: "< 1.2 KB" },
-            { label: "Conflict Rate", val: "0.00% Divergence" },
-            { label: "Recovery Time", val: "< 400ms" },
-            { label: "Storage Engine", val: "SQLite WAL" }
+            { label: "Status", val: "Illustrative" },
+            { label: "Validation", val: "Project-specific" },
+            { label: "Evidence", val: "Test reports" },
+            { label: "Environment", val: "Documented" }
           ]
         },
         {
@@ -163,17 +163,17 @@
           primaryTool: "Cursor IDE",
           subsystem: "Payment Ingestion Gateway",
           discipline: "Type-Safe Backend Engineering",
-          caseLabel: "Production Case · Idempotent Paystack Webhook Handler",
+          caseLabel: "Illustrative workflow · Idempotent Paystack Webhook Handler",
           prompt: "Synthesize an idempotent Next.js edge route handler verifying Paystack HMAC SHA512 signatures with replay prevention and atomic balance credit.",
           outputLang: "TypeScript / Edge API",
           outputCode: "import crypto from 'crypto';\nimport { z } from 'zod';\n\nexport async function POST(req: Request) {\n  const signature = req.headers.get('x-paystack-signature');\n  const rawBody = await req.text();\n  const secret = process.env.PAYSTACK_SECRET_KEY!;\n  \n  const hash = crypto.createHmac('sha512', secret).update(rawBody).digest('hex');\n  if (hash !== signature) {\n    return new Response(JSON.stringify({ error: 'INVALID_SIGNATURE' }), { status: 401 });\n  }\n\n  const event = JSON.parse(rawBody);\n  // Atomically lock and process transaction idempotently\n  const { data, error } = await supabase.rpc('process_idempotent_payment', {\n    p_reference: event.data.reference,\n    p_amount: event.data.amount\n  });\n  \n  return new Response(JSON.stringify({ success: true, status: data }), { status: 200 });\n}",
-          impactTitle: "Zero Duplicate Transactions Across High-Volume Retries",
-          impactDesc: "Implemented HMAC SHA512 signature validation with atomic idempotency tokens, eliminating duplicate processing during network retry bursts.",
+          impactTitle: "Illustrative engineering considerations",
+          impactDesc: "This is a conceptual example. Validate behaviour with project-specific tests and publish measured results only with reproducible evidence.",
           impactStats: [
-            { label: "Replay Protection", val: "Strict 100%" },
-            { label: "Handler Latency", val: "22ms" },
-            { label: "Payload Safety", val: "Zod Strict" },
-            { label: "Duplicate Rejection", val: "Deterministic" }
+            { label: "Status", val: "Illustrative" },
+            { label: "Validation", val: "Project-specific" },
+            { label: "Evidence", val: "Test reports" },
+            { label: "Environment", val: "Documented" }
           ]
         },
         {
@@ -185,17 +185,17 @@
           primaryTool: "Figma WCAG AAA Tokens",
           subsystem: "Incident Dispatch Console",
           discipline: "Interface Design",
-          caseLabel: "Production Case · High-Contrast Sunlight Emergency HUD",
+          caseLabel: "Illustrative workflow · High-Contrast Sunlight Emergency HUD",
           prompt: "Design a high-contrast emergency HUD component with WCAG AAA sunlight visibility (> 12:1 ratio) and zero layout shift under variable network latency.",
           outputLang: "HTML / CSS Tokens",
           outputCode: "<div class=\"emergency-hud-card\" role=\"alert\" aria-live=\"assertive\">\n  <div class=\"hud-status-strip priority-critical\">\n    <span class=\"hud-badge\">DISPATCH PRIORITY 1</span>\n    <span class=\"hud-timer\">T-00:42</span>\n  </div>\n  <h2 class=\"hud-title\">Severe Vehicle Collision &middot; Third Mainland Bridge</h2>\n  <div class=\"hud-coords\">6.4952&deg; N, 3.3891&deg; E &middot; ETA: 4.2 mins</div>\n  <div class=\"hud-actions\">\n    <button class=\"btn-ack\" aria-label=\"Acknowledge dispatch\">Acknowledge</button>\n  </div>\n</div>",
-          impactTitle: "12.4:1 High-Contrast Visibility Exceeding WCAG AAA",
-          impactDesc: "Ensured clear readability and zero layout shift for field responders operating in bright outdoor environments.",
+          impactTitle: "Illustrative engineering considerations",
+          impactDesc: "This is a conceptual example. Validate behaviour with project-specific tests and publish measured results only with reproducible evidence.",
           impactStats: [
-            { label: "Contrast Ratio", val: "12.4:1 (AAA)" },
-            { label: "CLS Metric", val: "0.000" },
-            { label: "Render Time", val: "< 8ms" },
-            { label: "Tap Target", val: "54px Minimal" }
+            { label: "Status", val: "Illustrative" },
+            { label: "Validation", val: "Project-specific" },
+            { label: "Evidence", val: "Test reports" },
+            { label: "Environment", val: "Documented" }
           ]
         },
         {
@@ -203,21 +203,21 @@
           name: "Testing",
           title: "Concurrency & Stress Testing",
           desc: "Executing automated property-based tests, concurrency checks, and stress simulations to prevent race conditions and balance discrepancies.",
-          tags: ["Automated Testing", "Concurrency Testing", "MQL5 Backtesting", "Stress Profiling"],
+          tags: ["Automated Testing", "Concurrency Testing", "Integration Testing", "Stress Profiling"],
           primaryTool: "Vitest & Property-Based Fuzzing",
           subsystem: "Escrow State Machine",
           discipline: "Concurrency Verification",
-          caseLabel: "Production Case · Concurrent Escrow Transaction Invariants",
+          caseLabel: "Illustrative workflow · Concurrent Escrow Transaction Invariants",
           prompt: "Generate a deterministic concurrency test spinning up 100 parallel workers attempting to debit a single balance of $500 simultaneously.",
           outputLang: "TypeScript / Vitest",
           outputCode: "import { describe, it, expect } from 'vitest';\n\ndescribe('Escrow Account Invariant Tests', () => {\n  it('must prevent balance overdraft under 100 simultaneous concurrent debits', async () => {\n    const accountId = await createTestAccount(500);\n    const promises = Array.from({ length: 100 }, () =>\n      attemptDebit(accountId, 100)\n    );\n    \n    const results = await Promise.allSettled(promises);\n    const successfulDebits = results.filter(r => r.status === 'fulfilled');\n    \n    expect(successfulDebits.length).toBe(5); // 5 * 100 = 500\n    const finalBalance = await getAccountBalance(accountId);\n    expect(finalBalance).toBe(0);\n  });\n});",
-          impactTitle: "Verified Balance Integrity Under Extreme Concurrency",
-          impactDesc: "Validated that PostgreSQL row-level locks prevent balance discrepancies even under high simultaneous request spikes.",
+          impactTitle: "Illustrative engineering considerations",
+          impactDesc: "This is a conceptual example. Validate behaviour with project-specific tests and publish measured results only with reproducible evidence.",
           impactStats: [
-            { label: "Concurrency Workers", val: "100 Parallel" },
-            { label: "Total Invocations", val: "500,000" },
-            { label: "Race Conditions", val: "0 Detected" },
-            { label: "Balance Leakage", val: "$0.00" }
+            { label: "Status", val: "Illustrative" },
+            { label: "Validation", val: "Project-specific" },
+            { label: "Evidence", val: "Test reports" },
+            { label: "Environment", val: "Documented" }
           ]
         },
         {
@@ -229,17 +229,17 @@
           primaryTool: "GitHub Actions & Automated Workflows",
           subsystem: "Deployment Automation & Migration Checks",
           discipline: "Reliability Engineering",
-          caseLabel: "Production Case · Database Migration Verification & Zero Downtime",
+          caseLabel: "Illustrative workflow · Database Migration Verification & Zero Downtime",
           prompt: "Create an automated GitHub Actions workflow that executes declarative database migrations against an ephemeral Supabase test branch, audits schema locks, and automatically fails PRs introducing table-lock DDL.",
           outputLang: "YAML / GitHub Actions",
           outputCode: "name: CI Database Migration Sentinel\non:\n  pull_request:\n    paths:\n      - 'supabase/migrations/**'\n\njobs:\n  audit-migrations:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - name: Spin up ephemeral Postgres instance\n        run: docker run --name test-db -e POSTGRES_PASSWORD=postgres -p 5432:5432 -d postgis/postgis:15-3.3\n      - name: Audit for exclusive table locks\n        run: |\n          python scripts/audit_ddl_locks.py --migrations-dir supabase/migrations/\n      - name: Run forward and backward migration smoke test\n        run: |\n          npx supabase db push --dry-run\n          npx supabase test db",
-          impactTitle: "Zero-Downtime Database Migrations in Production",
-          impactDesc: "Automated checks for table locks and non-concurrent indexes prevent database connection bottlenecks during production releases.",
+          impactTitle: "Illustrative engineering considerations",
+          impactDesc: "This is a conceptual example. Validate behaviour with project-specific tests and publish measured results only with reproducible evidence.",
           impactStats: [
-            { label: "Audit Run Time", val: "18s" },
-            { label: "Outages Prevented", val: "100% Lock Preventions" },
-            { label: "Deployment Confidence", val: "P99.99" },
-            { label: "Automated PR Feedback", val: "< 45s" }
+            { label: "Status", val: "Illustrative" },
+            { label: "Validation", val: "Project-specific" },
+            { label: "Evidence", val: "Test reports" },
+            { label: "Environment", val: "Documented" }
           ]
         }
       ];
@@ -532,12 +532,7 @@
           subject: 'Technical Co-Founding Inquiry',
           text: 'Hi Babs, I reviewed your portfolio and would love to discuss a Technical Co-Founding opportunity.'
         },
-        'mql5': {
-          label: 'MQL5 Trading Systems',
-          subject: 'MQL5 Quantitative Trading System Inquiry',
-          text: "Hi Babs, I'm interested in building or optimizing an MQL5 quantitative trading system for MetaTrader 5."
-        },
-        'fullstack': {
+                'fullstack': {
           label: 'Full-Stack System Build',
           subject: 'Full-Stack Architecture & Development Project',
           text: 'Hi Babs, I have a full-stack system project and would love to discuss architecture and implementation.'
