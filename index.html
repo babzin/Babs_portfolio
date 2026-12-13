@@ -12,11 +12,11 @@
   <meta http-equiv="Permissions-Policy"
     content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), screen-wake-lock=()" />
   <meta http-equiv="Content-Security-Policy"
-    content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me;" />
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me;" />
 
   <title>Ahmed Baba Ahmed (Babs) | Full-Stack Software Engineer &amp; Systems Developer</title>
   <meta name="description"
-    content="Ahmed Baba Ahmed (Babs) is a full-stack software engineer and systems developer in Lagos, Nigeria, building reliable web applications, distributed systems, and algorithmic trading software." />
+    content="Ahmed Baba Ahmed builds web and mobile applications, backend APIs, and data-driven tools, and writes about technology and Web3 products." />
 
   <!-- Preconnect & Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -151,6 +151,9 @@
       outline: 2px solid var(--accent);
       outline-offset: 3px;
     }
+
+    .skip-link { position: absolute; left: 12px; top: -60px; z-index: 200; padding: 10px 14px; background: var(--ink); color: var(--bg); border-radius: 4px; }
+    .skip-link:focus { top: 12px; }
 
     /* ── Top Scroll Progress Indicator (Quiet, Single-Tone Hairline) ── */
     #scroll-progress {
@@ -2859,6 +2862,7 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#top">Skip to main content</a>
 
   <!-- ─── Top Scroll Indicator ─── -->
   <div id="scroll-progress" aria-hidden="true"></div>
@@ -2953,25 +2957,25 @@
     </div>
   </header>
 
-  <main id="top">
+  <main id="top" tabindex="-1">
 
     <!-- ─── HERO SECTION ─── -->
     <section class="hero">
       <div class="wrap">
 
         <div class="hero-headline-row">
-          <h1>Engineering reliable systems from concept to production.</h1>
+          <h1>Building thoughtful software from idea to implementation.</h1>
 
           <div class="hero-portrait-card" aria-label="Ahmed Baba Ahmed (Babs) - Systems Engineer">
             <div class="hero-portrait-frame">
               <img src="profile.jpg" alt="Ahmed Baba Ahmed (Babs)" class="hero-portrait-img">
-              <span class="status-pulse-large" title="Available for engineering contracts &amp; architecture roles"></span>
+              <span class="status-pulse-large" aria-hidden="true"></span>
               <div class="hero-portrait-overlay">
                 <div class="hero-portrait-identity">
                   <div class="hero-portrait-name">
                     Ahmed Baba Ahmed <span class="hero-portrait-aka">(Babs)</span>
                   </div>
-                  <div class="hero-portrait-role">Systems Engineer &amp; Web3 Storyteller</div>
+                  <div class="hero-portrait-role">Full-Stack Developer &amp; Web3 Writer</div>
                   <div class="hero-portrait-meta">
                     <span class="hero-portrait-loc">
                       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -2990,45 +2994,17 @@
         <div class="hero-grid">
           <div>
             <p class="hero-lede">
-              Full-stack software engineer and systems developer based in Lagos, Nigeria (Remote). Experienced in building
-              offline-first mobile applications, scalable backend APIs, and automated quantitative trading systems — alongside
-              Web3 storytelling, minimalist design, and community strategy as <a href="https://x.com/unholy_bot" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline; text-underline-offset: 3px;">@unholy_bot</a>.
+              Full-stack software developer based in Nigeria, building web and mobile applications, backend APIs, and data-driven tools. Also writes about technical products and contributes to Web3 storytelling, design, and community work as <a href="https://x.com/unholy_bot" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline; text-underline-offset: 3px;">@unholy_bot</a>.
             </p>
           </div>
           <div class="hero-actions">
             <a href="#work" class="btn btn-primary">Explore Case Studies</a>
             <a href="cv.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-trigger-btn" id="heroCvBtn">View &amp; Download CV &nearr;</a>
-            <a href="Ahmed_Baba_Ahmed_CV.pdf" download="Ahmed_Baba_Ahmed_CV.pdf" class="btn btn-terracotta" id="heroPdfBtn" title="Direct Download Official PDF Document">Download PDF &darr;</a>
             <button class="btn btn-secondary" id="heroCopyEmail">Copy Direct Email</button>
           </div>
         </div>
 
-        <!-- Metrics Grid (Production Systems Benchmarks) -->
-        <div class="metrics-container" aria-label="Key Production Benchmarks">
-          <div class="metric-card">
-            <strong>12+</strong>
-            <span>Production Systems &amp; Enterprise Platforms</span>
-            <small class="metric-detail">Deployed across emergency dispatch, AI verification, institutional alert PWAs, agritech, and e-commerce</small>
-          </div>
-          <div class="metric-card">
-            <strong>10+</strong>
-            <span>Trading Algorithms</span>
-            <small class="metric-detail">Production MQL5 expert advisors with strict risk management</small>
-          </div>
-          <div class="metric-card">
-            <strong>&lt; 1.5ms</strong>
-            <span>Spatial Query Latency</span>
-            <small class="metric-detail">18,328 req/s PostGIS &amp; spatial bounding-box benchmarks</small>
-          </div>
-          <div class="metric-card">
-            <strong>99.9%</strong>
-            <span>Sync Reliability</span>
-            <small class="metric-detail">Offline-first SQLite local queues with automatic reconciliation</small>
-          </div>
         </div>
-      </div>
-
-      </div>
     </section>
 
     <!-- ─── FOCUS SECTION ─── -->
@@ -3037,8 +3013,7 @@
         <div class="section-head">
           <div class="eyebrow">Core Expertise</div>
           <h2>Core engineering disciplines.</h2>
-          <p>Delivering reliable software by combining practical product thinking, sound systems architecture, and
-            quantitative rigor.</p>
+          <p>Combining product thinking, software architecture, and clear technical communication.</p>
         </div>
 
         <div class="tracks-grid">
@@ -3055,10 +3030,9 @@
               PostGIS geospatial indexing, and serverless cloud architectures.</p>
           </div>
           <div class="track-box">
-            <span class="track-tag">03 &middot; Quantitative Finance &amp; Trading Systems</span>
-            <h3>Algorithmic Trading</h3>
-            <p>Developing automated trading systems in MQL5 for MetaTrader 5. Implementing institutional market structure
-              models, volume-weighted confluences, and automated risk controls.</p>
+            <span class="track-tag">03 &middot; Technical Writing &amp; Product Communication</span>
+            <h3>Technical Communication</h3>
+            <p>Explaining software concepts, product decisions, APIs, and technical workflows in clear language for developers and broader audiences.</p>
           </div>
           <div class="track-box">
             <span class="track-tag">04 &middot; Web3 Storytelling, Design &amp; Community</span>
@@ -3076,16 +3050,15 @@
         <div class="section-head">
           <div class="eyebrow">Portfolio</div>
           <h2>Featured Work</h2>
-          <p>Selected production systems spanning mobile applications, web platforms, and automated trading software.</p>
+          <p>Selected projects across web applications, mobile workflows, geospatial systems, and data analysis. Project status and measured results are described conservatively.</p>
         </div>
 
         <!-- Project Filter Bar -->
         <div class="filter-bar" id="projectFilterBar">
-          <button class="filter-btn active" data-filter="all">All Projects (12)</button>
-          <button class="filter-btn" data-filter="product">Mobile &amp; Ventures (3)</button>
-          <button class="filter-btn" data-filter="system">Systems &amp; Data Analysis (4)</button>
-          <button class="filter-btn" data-filter="trading">Algorithmic EAs &amp; Trading Bots (5)</button>
-        </div>
+          <button class="filter-btn active" data-filter="all">All Projects (7)</button>
+          <button class="filter-btn" data-filter="product">Mobile &amp; Product Work (3)</button>
+          <button class="filter-btn" data-filter="system">Systems &amp; Data (4)</button>
+          </div>
 
         <!-- Projects Grid -->
         <div class="projects-grid" id="projectsGrid">
@@ -3096,7 +3069,7 @@
               <div class="badge-row">
                 <span class="cat-tag">Emergency Response · Mobile + Agency</span>
                 <span class="highlight-pill">Serverless Edge Architecture</span>
-                <a href="https://github.com/babzin/zenca" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="View Source on GitHub">
+                <a href="https://github.com/babzin/zenca" target="_blank" rel="noopener noreferrer" class="live-pill"  title="View Source on GitHub">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                   GitHub ↗
                 </a>
@@ -3119,7 +3092,7 @@
               <ul>
                 <li>Lead Architect &amp; Developer: Designed and implemented the complete platform architecture from concept to deployment.</li>
                 <li>Built 10 serverless Supabase Edge Functions handling geofenced responder dispatch and an automated false-alarm cancellation protocol.</li>
-                <li>Developed a 25+ screen cross-platform React Native mobile application with background location tracking and high-priority FCM push notifications.</li>
+                <li>Developed a cross-platform React Native application with location-aware workflows and Firebase Cloud Messaging integration.</li>
                 <li>Built a dedicated incident management agency portal with role-based access control and live incident telemetry.</li>
                 <li>Established data privacy standards aligned with the Nigeria Data Protection Regulation (NDPR).</li>
               </ul>
@@ -3153,7 +3126,7 @@
               <div class="badge-row">
                 <span class="cat-tag">AI Verification · Truth Index Platform</span>
                 <span class="highlight-pill">&lt;15s Triangulation SLA</span>
-                <a href="https://github.com/babzin/qundar" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="View Source on GitHub">
+                <a href="https://github.com/babzin/qundar" target="_blank" rel="noopener noreferrer" class="live-pill"  title="View Source on GitHub">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                   GitHub ↗
                 </a>
@@ -3207,11 +3180,11 @@
               <div class="badge-row">
                 <span class="cat-tag">Agritech · Offline-First Marketplace</span>
                 <span class="highlight-pill">150+ Farmers Onboarded</span>
-                <a href="https://nojoagora.netlify.app/" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="Open live platform">
+                <a href="https://nojoagora.netlify.app/" target="_blank" rel="noopener noreferrer" class="live-pill"  title="Open live platform">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
                   Live Platform ↗
                 </a>
-                <a href="https://github.com/babzin/NojoAgora" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="View Source on GitHub">
+                <a href="https://github.com/babzin/NojoAgora" target="_blank" rel="noopener noreferrer" class="live-pill"  title="View Source on GitHub">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                   GitHub ↗
                 </a>
@@ -3270,8 +3243,8 @@
             <summary>
               <div class="badge-row">
                 <span class="cat-tag">Enterprise Geospatial · Digital Twin Platform</span>
-                <span class="highlight-pill">10,000+ DAU · Sub-15ms Spatial SLA</span>
-                <a href="https://github.com/babzin/SENTRA" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="View Source on GitHub">
+                <span class="highlight-pill">Geospatial safety &amp; digital twin prototype</span>
+                <a href="https://github.com/babzin/SENTRA" target="_blank" rel="noopener noreferrer" class="live-pill"  title="View Source on GitHub">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                   GitHub ↗
                 </a>
@@ -3289,16 +3262,16 @@
 
               <h4>My Contribution</h4>
               <ul>
-                <li><strong>Enterprise Modular Monolith:</strong> Architected a high-performance system leveraging Next.js 15 (React 19), TypeScript (Strict), PostgreSQL 16 + PostGIS 3.4, and PgBouncer connection pooling supporting 500+ concurrent requests on a single lean VPS footprint.</li>
-                <li><strong>Procedural 3D Digital Twin Engine (Three.js):</strong> Developed an in-process volumetric twin generator converting 2D floor plans into 3D multi-floor architectural models in &lt;15ms (&lt;150KB payload) running at 60 FPS on mobile with exploded floor stack sliders and 3D luminous egress ribbons.</li>
+                <li><strong>Application Architecture:</strong> Structured the project around Next.js, TypeScript, PostgreSQL, and PostGIS, with clear boundaries between interface, data access, and geospatial functionality.</li>
+                <li><strong>3D Building Visualisation:</strong> Prototyped Three.js views that represent floor-plan information as multi-floor models with visual route overlays.</li>
                 <li><strong>Deterministic Egress &amp; Dynamic Detours:</strong> Built a real-time pathfinding engine routing occupants to exterior assembly muster zones, automatically rerouting around blocked doors and routing to reinforced 120-minute fire refuge bays.</li>
-                <li><strong>Geodesic k-NN &amp; Multi-Criteria Routing:</strong> Engineered sub-50ms radial spatial discovery for medical centers and police hubs, alongside safe pedestrian routing factoring street lighting ratings and hazard buffers.</li>
-                <li><strong>Crowd Surge &amp; Life-Safety Dispatch:</strong> Implemented real-time crowd density telemetry ($p/m^2$) triggering automated critical surge alerts ($ge 4.0\text{ }p/m^2$), one-touch SOS with 5-second abort countdowns, and offline GSM SMS emergency payloads.</li>
-                <li><strong>Zero-Cost NLP Deduplication:</strong> Integrated in-process Jaccard token similarity and spatial distance clustering resolving duplicate incident reports in &lt;35ms at zero external LLM API cost.</li>
+                <li><strong>Geospatial Discovery:</strong> Explored location-based discovery for emergency resources and route context using spatial database queries.</li>
+                <li><strong>Safety Workflow Prototype:</strong> Explored crowd-density indicators, incident reporting, and offline notification fallbacks. This project is not presented as a deployed emergency-response service.</li>
+                <li><strong>Incident Deduplication:</strong> Explored text similarity and location-based grouping to help identify potentially duplicate incident reports.</li>
               </ul>
 
-              <h4>Outcome &amp; Empirical Benchmarks</h4>
-              <p>Achieved 100% clean pass across 263 Vitest automated tests; verified for 10,000 DAU with measured throughput of 18,328 req/s on bounding-box spatial queries (1.05ms p50) and zero memory leaks under 1,500 continuous soak cycles.</p>
+              <h4>Validation Status</h4>
+              <p>Performance and scale figures are not claimed here. They should only be added when repeatable benchmark scripts, environment details, and test reports can be published alongside the repository.</p>
 
               <div class="project-card-actions">
                 <a href="https://github.com/babzin/SENTRA" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-github-btn" title="View Source on GitHub">
@@ -3316,7 +3289,7 @@
                 <span>PostgreSQL 16 / PostGIS 3.4</span>
                 <span>PgBouncer</span>
                 <span>PWA Service Worker</span>
-                <span>Vitest (263 Tests)</span>
+                <span>Vitest</span>
               </div>
             </div>
           </details>
@@ -3327,7 +3300,7 @@
               <div class="badge-row">
                 <span class="cat-tag">Institutional PWA · Client-Side System</span>
                 <span class="highlight-pill">100% Offline &amp; Zero-Hosting Cost</span>
-                <a href="https://github.com/babzin/leather-research-timetable-alarm" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="View Source on GitHub">
+                <a href="https://github.com/babzin/leather-research-timetable-alarm" target="_blank" rel="noopener noreferrer" class="live-pill"  title="View Source on GitHub">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                   GitHub ↗
                 </a>
@@ -3380,13 +3353,13 @@
               <div class="badge-row">
                 <span class="cat-tag">E-Commerce · Storefront &amp; Order Pipeline</span>
                 <span class="highlight-pill">Direct WhatsApp Checkout</span>
-                <a href="https://arrmanfootware.netlify.app/" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="Open live storefront">
+                <a href="https://arrmanfootware.netlify.app/" target="_blank" rel="noopener noreferrer" class="live-pill"  title="Open live storefront">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
                   Live Store ↗
                 </a>
               </div>
               <h3>Arrman Footwears</h3>
-              <p class="summary-text">A high-performance artisanal footwear storefront featuring direct-to-WhatsApp order fulfillment.</p>
+              <p class="summary-text">A responsive artisanal footwear storefront with direct-to-WhatsApp order handling.</p>
               <div class="expand-action">
                 <span class="text"></span>
                 <span class="arrow">▾</span>
@@ -3404,7 +3377,7 @@
               </ul>
 
               <h4>Outcome</h4>
-              <p>Delivered a clean, high-speed storefront with zero platform subscription costs and high order conversion rates.</p>
+              <p>Built a lightweight storefront that presents products and prepares customer enquiries for WhatsApp. Conversion and performance metrics are not claimed.</p>
 
               <div class="project-card-actions">
                 <a href="https://arrmanfootware.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-live-btn" title="Open Arrman Footwears in new tab">
@@ -3429,7 +3402,7 @@
               <div class="badge-row">
                 <span class="cat-tag">Data Analysis · Python &amp; EDA</span>
                 <span class="highlight-pill">Statistical Modeling &amp; Insights</span>
-                <a href="https://github.com/babzin/retail-sale-analysis" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="View Source on GitHub">
+                <a href="https://github.com/babzin/retail-sale-analysis" target="_blank" rel="noopener noreferrer" class="live-pill"  title="View Source on GitHub">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                   GitHub ↗
                 </a>
@@ -3476,224 +3449,12 @@
             </div>
           </details>
 
-          <!-- SOLANA SNIPER & TERMINAL BOT -->
-          <details class="project-card" data-category="trading" data-cat="trading">
-            <summary>
-              <div class="badge-row">
-                <span class="cat-tag">Algorithmic Trading · Solana Web3</span>
-                <span class="highlight-pill">Sub-Second Radar &amp; Execution</span>
-                <a href="https://github.com/babzin/solanabot" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="View Source on GitHub">
-                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                  GitHub ↗
-                </a>
-              </div>
-              <h3>Solana Breakout Sniper &amp; Copy-Trading Engine</h3>
-              <p class="summary-text">Autonomous 24/7 Solana breakout radar, security audit gate, copy-trading engine, and Fastify SSE web terminal optimized for ultra-low VPS bandwidth.</p>
-              <div class="expand-action">
-                <span class="text"></span>
-                <span class="arrow">▾</span>
-              </div>
-            </summary>
-            <div class="card-body">
-              <h4>The Problem</h4>
-              <p>High-volatility Solana token launches require sub-second discovery and instant risk filtering, while traditional cloud bots require expensive RPC infrastructure and heavy bandwidth that exceed budget constraints.</p>
-
-              <h4>My Contribution</h4>
-              <ul>
-                <li><strong>Automated Radar Ingestion:</strong> Built a 24/7 channel ingestion engine scraping trending token alerts every 25s with incremental post-state tracking, consuming &lt; 2.6 GB/month bandwidth.</li>
-                <li><strong>Automated Rug Audit Gate:</strong> Programmed multi-point security verification checking revoked mint/freeze authorities, 100% LP burn/lock status, top-20 holder concentration, and dev allocations (&lt;3%).</li>
-                <li><strong>Cryptographic Multi-User Execution:</strong> Designed dedicated user burner wallets encrypted via AES-256-GCM with custom trade sizing ($10–$50) and instant non-custodial sweeps.</li>
-                <li><strong>Infinite Trend Rider Logic:</strong> Formulated an automated de-risking trade simulator that recovers 100% initial capital at 2X (+100%) and lets remaining tokens ride 5X–50X+ expansion.</li>
-                <li><strong>Fastify Terminal &amp; Dual-Layer Resilience:</strong> Built a Fastify REST API with Server-Sent Events (SSE) live push stream, paired with a dual-layer store (PostgreSQL + atomic local disk JSON fallback) guaranteeing 100% uptime.</li>
-              </ul>
-
-              <h4>Outcome</h4>
-              <p>Successfully processed 1,290+ tokens with autonomous 24/7 zero-downtime execution on a free-tier VPS, achieving verified sub-second alert dispatch.</p>
-
-              <div class="project-card-actions">
-                <a href="https://github.com/babzin/solanabot" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-github-btn" title="View Source on GitHub">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                  <span>GitHub Repository</span>
-                </a>
-                <a href="https://github.com/babzin/solanabot" target="_blank" rel="noopener noreferrer" class="project-url-link">https://github.com/babzin/solanabot</a>
-              </div>
-
-              <div class="tech-badges">
-                <span>TypeScript</span>
-                <span>Node.js</span>
-                <span>Solana Web3.js</span>
-                <span>Fastify</span>
-                <span>Prisma / PostgreSQL</span>
-                <span>AES-256-GCM</span>
-                <span>Server-Sent Events</span>
-                <span>Telegram Bot API</span>
-              </div>
-            </div>
-          </details>
-
+          <!-- Removed from public portfolio selection -->
           <!-- SMC EA -->
-          <details class="project-card" data-category="trading" data-cat="trading">
-            <summary>
-              <div class="badge-row">
-                <span class="cat-tag">Algorithmic Trading · MQL5</span>
-                <span class="highlight-pill">Market Structure Models</span>
-                <a href="https://github.com/babzin/EA-BOT" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="View Source on GitHub">
-                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                  GitHub ↗
-                </a>
-              </div>
-              <h3>SMC: Institutional Order Block EA</h3>
-              <p class="summary-text">An automated MetaTrader 5 expert advisor implementing market structure shifts,
-                liquidity sweeps, and fair value gaps.</p>
-              <div class="expand-action">
-                <span class="text"></span>
-                <span class="arrow">▾</span>
-              </div>
-            </summary>
-            <div class="card-body">
-              <h4>The Problem</h4>
-              <p>Traditional indicator-based algorithms often underperform in shifting volatility regimes. Implementing price
-                action market structure rules requires deterministic logic and disciplined execution parameters.</p>
-
-              <h4>My Contribution</h4>
-              <ul>
-                <li>Implemented swing high/low detection, market structure shift verification, and imbalance tracking.</li>
-                <li>Integrated session-based time filters, daily drawdown limits, and position size management.</li>
-                <li>Built multi-symbol execution logic with independent trade identifiers and structured logging.</li>
-              </ul>
-
-              <h4>Outcome</h4>
-              <p>Successfully compiled with zero errors or warnings on MQL5, running in live backtesting and forward-testing environments.</p>
-
-              <div class="project-card-actions">
-                <a href="https://github.com/babzin/EA-BOT" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-github-btn" title="View Source on GitHub">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                  <span>GitHub Repository</span>
-                </a>
-                <a href="https://github.com/babzin/EA-BOT" target="_blank" rel="noopener noreferrer" class="project-url-link">https://github.com/babzin/EA-BOT</a>
-              </div>
-
-              <div class="tech-badges">
-                <span>MQL5</span>
-                <span>MetaTrader 5</span>
-                <span>Price Action</span>
-                <span>Risk Management</span>
-              </div>
-            </div>
-          </details>
-
           <!-- VWAP HFT SCALPER -->
-          <details class="project-card" data-category="trading" data-cat="trading">
-            <summary>
-              <div class="badge-row">
-                <span class="cat-tag">Algorithmic Trading · MQL5</span>
-                <span class="highlight-pill">Intraday Tick Execution</span>
-              </div>
-              <h3>Intraday VWAP Scalper EA</h3>
-              <p class="summary-text">A tick-based mean-reversion trading algorithm built on volume-weighted average price
-                standard deviation bands.</p>
-              <div class="expand-action">
-                <span class="text"></span>
-                <span class="arrow">▾</span>
-              </div>
-            </summary>
-            <div class="card-body">
-              <h4>The Problem</h4>
-              <p>Standard ATR-based stops can be too broad during rapid range scalping, increasing slippage risk around macroeconomic news events.</p>
-
-              <h4>My Contribution</h4>
-              <ul>
-                <li>Implemented tick-level price tracking with strict stop loss limits and spread-filtering gates.</li>
-                <li>Configured VWAP standard deviation bands paired with momentum confirmation indicators.</li>
-                <li>Added execution throttles to enforce minimum time thresholds between trades and prevent overtrading.</li>
-              </ul>
-
-              <h4>Outcome</h4>
-              <p>Zero-error compilation; delivers controlled, disciplined execution during range-bound market sessions.</p>
-
-              <div class="tech-badges">
-                <span>MQL5</span>
-                <span>VWAP Bands</span>
-                <span>CCI Oscillator</span>
-                <span>HFT Scalping</span>
-              </div>
-            </div>
-          </details>
-
           <!-- FINAL CONSOLIDATED EA -->
-          <details class="project-card" data-category="trading" data-cat="trading">
-            <summary>
-              <div class="badge-row">
-                <span class="cat-tag">Algorithmic Trading · MQL5</span>
-                <span class="highlight-pill">Multi-Strategy Architecture</span>
-              </div>
-              <h3>Final Consolidated EA</h3>
-              <p class="summary-text">A modular MQL5 framework combining key-level price action, volume confirmation,
-                and higher-timeframe trend filters into a single codebase.</p>
-              <div class="expand-action">
-                <span class="text"></span>
-                <span class="arrow">▾</span>
-              </div>
-            </summary>
-            <div class="card-body">
-              <h4>The Problem</h4>
-              <p>Managing multiple standalone trading scripts increases maintenance complexity and risks conflicting position exposures.</p>
-
-              <h4>My Contribution</h4>
-              <ul>
-                <li>Consolidated multiple trading strategies into an object-oriented, modular architecture in MQL5.</li>
-                <li>Implemented dynamic support/resistance detection, candlestick confirmation, news event filters, and automated breakeven triggers.</li>
-              </ul>
-
-              <h4>Outcome</h4>
-              <p>Delivered as a unified, production-ready system with configurable strategy toggles and risk parameters.</p>
-
-              <div class="tech-badges">
-                <span>MQL5</span>
-                <span>OOP Architecture</span>
-                <span>Volume Analysis</span>
-                <span>Risk Management</span>
-              </div>
-            </div>
-          </details>
-
           <!-- FULL ICHIMOKU EA -->
-          <details class="project-card" data-category="trading" data-cat="trading">
-            <summary>
-              <div class="badge-row">
-                <span class="cat-tag">Algorithmic Trading · MQL5</span>
-                <span class="highlight-pill">Multi-Timeframe Trend Confirmation</span>
-              </div>
-              <h3>Full Ichimoku Cloud EA</h3>
-              <p class="summary-text">A complete Ichimoku Kinko Hyo implementation analyzing cloud positioning,
-                Tenkan-Kijun crosses, and Chikou Span confirmation.</p>
-              <div class="expand-action">
-                <span class="text"></span>
-                <span class="arrow">▾</span>
-              </div>
-            </summary>
-            <div class="card-body">
-              <h4>The Problem</h4>
-              <p>Simplified indicator implementations frequently omit cloud thickness and Chikou lag analysis, leading to false breakout entries during sideways consolidation.</p>
-
-              <h4>My Contribution</h4>
-              <ul>
-                <li>Implemented full 5-line mathematical indicator buffers with configurable cloud filtering gates.</li>
-                <li>Developed an on-chart visual dashboard displaying real-time indicator values and trade status directly on MetaTrader.</li>
-              </ul>
-
-              <h4>Outcome</h4>
-              <p>Demonstrated consistent, verified backtest performance across major trending currency pairs.</p>
-
-              <div class="tech-badges">
-                <span>MQL5</span>
-                <span>Ichimoku Kinko Hyo</span>
-                <span>Chart Dashboards</span>
-              </div>
-            </div>
-          </details>
-
-        </div>
+          </div>
       </div>
     </section>
 
@@ -3982,16 +3743,16 @@
           </div>
 
           <div class="step-detail-sandbox">
-            <!-- Tab Bar: Specification, Deterministic Artifact, Production Telemetry -->
+            <!-- Tab Bar: Example specification, code sample, and engineering considerations -->
             <div class="step-tab-bar" id="stepTabBar">
               <button type="button" class="step-tab-btn active" data-tab="prompt">System Specification</button>
               <button type="button" class="step-tab-btn" data-tab="output">Implementation Code</button>
-              <button type="button" class="step-tab-btn" data-tab="impact">Verified Benchmarks</button>
+              <button type="button" class="step-tab-btn" data-tab="impact">Engineering Considerations</button>
             </div>
 
             <!-- Tab 1: Architectural Spec View -->
             <div class="prompt-box" id="tabPromptView">
-              <strong id="stepCaseLabel">Production Case &middot; Zenca Emergency Geospatial Mesh</strong>
+              <strong id="stepCaseLabel">Illustrative workflow &middot; Geospatial query design</strong>
               <span id="stepDetailPrompt">
                 "Analyze PostGIS spatial index performance on Supabase under 500m radius queries. What are the latency
                 trade-offs between ST_DWithin vs ST_PointInsideCircle under 5,000 concurrent updates?"
@@ -4010,32 +3771,27 @@
               </div>
             </div>
 
-            <!-- Tab 3: Production Impact View -->
+            <!-- Tab 3: Engineering considerations -->
             <div id="tabImpactView"
               style="display: none; padding: 20px; background: var(--bg-alt); border-radius: var(--radius-sm); border: 1px solid var(--line);">
               <h4 id="stepImpactTitle"
                 style="font-family: 'Fraunces', serif; font-size: 1.15rem; color: var(--accent); margin-bottom: 8px;">
-                Zero False Alarms and 14ms Median Query Latency
+                Illustrative engineering considerations
               </h4>
               <p id="stepImpactDesc"
                 style="font-size: 0.88rem; color: var(--ink); line-height: 1.5; margin-bottom: 14px;">
-                Identified that unindexed ST_DWithin with geography type casting caused excessive CPU contention.
-                Replaced with 2D GIST bounding box pre-filter, dropping peak latency by 78%.
+                This is a conceptual example. Validate behaviour with project-specific tests and publish measured results only with reproducible evidence.
               </p>
               <div id="stepImpactStats"
                 style="display: flex; flex-wrap: wrap; gap: 10px; font-family: 'Space Mono', monospace; font-size: 0.74rem;">
                 <span
-                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Speedup:
-                  4.8x</span>
+                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Status: Illustrative</span>
                 <span
-                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Index:
-                  GIST 2D Spatial</span>
+                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Validation: Project-specific</span>
                 <span
-                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Concurrency:
-                  5,000 rps</span>
+                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Evidence: Test reports</span>
                 <span
-                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Median
-                  Latency: 14ms</span>
+                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Environment: Documented</span>
               </div>
             </div>
           </div>
@@ -4046,11 +3802,11 @@
           <div class="workbench-header">
             <div class="workbench-meta">
               <span class="workbench-tag">ENGINEERING TOOLCHAIN</span>
-              <span class="workbench-sub">Continuous verification workflow from architecture to production deployment</span>
+              <span class="workbench-sub">Example workflow from architecture through testing and deployment</span>
             </div>
             <div class="workbench-telemetry">
               <span class="telemetry-pill">Type-Safe Architecture</span>
-              <span class="telemetry-pill">Zero Overhead</span>
+              <span class="telemetry-pill">Maintainable Design</span>
             </div>
           </div>
 
@@ -4112,7 +3868,7 @@
         <div class="section-head">
           <div class="eyebrow">Capabilities</div>
           <h2>Skills &amp; Methodologies</h2>
-          <p>Core technical capabilities, frameworks, and engineering practices applied across production systems.</p>
+          <p>Core technical capabilities, frameworks, and engineering practices applied across software projects.</p>
         </div>
 
         <div class="skills-grid">
@@ -4139,14 +3895,8 @@
                   <td>Python, Pandas &amp; Seaborn</td>
                   <td class="tag-cell">Retail Sales &amp; Statistical EDA</td>
                 </tr>
-                <tr>
-                  <td>Solana Web3 &amp; Fastify</td>
-                  <td class="tag-cell">Breakout Sniper &amp; SSE Terminal</td>
-                </tr>
-                <tr>
-                  <td>MQL5 Algorithmic Dev</td>
-                  <td class="tag-cell">10+ EAs &amp; Indicators</td>
-                </tr>
+                <tr><td>Node.js &amp; Fastify</td><td class="tag-cell">Backend services &amp; APIs</td></tr>
+                
                 <tr>
                   <td>React Native / Expo</td>
                   <td class="tag-cell">Zenca &amp; NojoAgora</td>
@@ -4414,22 +4164,6 @@
             </div>
           </div>
 
-          <!-- Cert 3: Corporate Finance Institute / MQL5 -->
-          <div class="cert-card">
-            <div>
-              <div class="cert-card-badge">Quantitative Finance</div>
-              <h4 class="cert-card-title">Quantitative Modeling &amp; Algorithmic Systems</h4>
-              <div class="cert-card-issuer">Associated Project: MetaTrader 5 Institutional EAs</div>
-              <p class="cert-card-skills">
-                Order block structure shift recognition, VWAP mean-reversion modeling, multi-buffer indicator caching,
-                and drawdown risk caps.
-              </p>
-            </div>
-            <div class="cert-card-app">
-              Applied in: Corporate Finance Institute (Online School)
-            </div>
-          </div>
-
           <!-- Cert 4: freeCodeCamp -->
           <div class="cert-card">
             <div>
@@ -4513,12 +4247,12 @@
               <img src="profile.jpg" alt="Ahmed Baba Ahmed" class="contact-avatar" width="48" height="48">
               <div>
                 <div class="contact-profile-name">Ahmed Baba Ahmed <span style="color: var(--clay);">(Babs)</span></div>
-                <div class="contact-profile-status"><span class="status-dot"></span> Available for engineering contracts &amp; roles</div>
+                <div class="contact-profile-status">Software development and technical writing</div>
               </div>
             </div>
             <div class="eyebrow">Contact &middot; Lagos, Nigeria (Remote)</div>
             <h2>Let's work together.</h2>
-            <p>Whether you need a full-stack engineer to build a production system, an algorithmic trading solution, or a Web3 storyteller, designer, and community strategist, feel free to reach out.</p>
+            <p>If you want to discuss a software project, technical writing, or a Web3 content collaboration, feel free to get in touch.</p>
           </div>
 
           <!-- Interactive Contact Card -->
@@ -4529,9 +4263,6 @@
             <div class="topic-selector" id="topicSelector" role="tablist" aria-label="Message Topic Selector">
               <button type="button" class="topic-btn selected" data-topic="co-founding" role="tab" aria-selected="true">
                 Technical Co-Founding
-              </button>
-              <button type="button" class="topic-btn" data-topic="mql5" role="tab" aria-selected="false">
-                MQL5 Trading Systems
               </button>
               <button type="button" class="topic-btn" data-topic="fullstack" role="tab" aria-selected="false">
                 Full-Stack System Build
@@ -4638,10 +4369,6 @@
           <span>Ahmed Baba Ahmed (Babs) &mdash; Curriculum Vitae</span>
         </div>
         <div class="cv-modal-actions">
-          <a href="Ahmed_Baba_Ahmed_CV.pdf" download="Ahmed_Baba_Ahmed_CV.pdf" class="btn-sm primary" id="modalDownloadPdfBtn" title="Download official PDF version">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Download PDF
-          </a>
           <button type="button" class="btn-sm secondary" id="modalPrintCvBtn" title="Print or save as PDF">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
             Print
@@ -4658,829 +4385,7 @@
   </div>
 
   <!-- ─── SCRIPT ─── -->
-  <script>
-    (function () {
-      'use strict';
-
-      const htmlEl = document.documentElement;
-
-      // ─── Toast System ───
-      const toast = document.getElementById('toast');
-      const toastMsg = document.getElementById('toastMsg');
-      let toastTimer = null;
-
-      function showToast(text) {
-        if (!toast || !toastMsg) return;
-        toastMsg.textContent = text;
-        toast.classList.add('show');
-        if (toastTimer) clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => {
-          toast.classList.remove('show');
-        }, 3200);
-      }
-
-      // ─── Theme Toggle System (Reliable & Restrained) ───
-      const themeToggle = document.getElementById('themeToggle');
-      const mobileThemeToggle = document.getElementById('mobileThemeToggle');
-      const themeToggleText = document.getElementById('themeToggleText');
-      const mobileThemeToggleText = document.getElementById('mobileThemeToggleText');
-
-      const savedTheme = localStorage.getItem('babs_theme') ||
-        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-
-      function applyTheme(theme, isUserToggle = false) {
-        if (isUserToggle) {
-          document.body.classList.add('theme-transition');
-        }
-        htmlEl.setAttribute('data-theme', theme);
-        const targetLabel = theme === 'dark' ? 'Light' : 'Dark';
-        if (themeToggleText) themeToggleText.textContent = targetLabel;
-        if (mobileThemeToggleText) mobileThemeToggleText.textContent = targetLabel;
-
-        if (themeToggle) {
-          themeToggle.title = theme === 'dark' ? 'Switch to Warm Editorial Light' : 'Switch to Midnight Obsidian Dark';
-          themeToggle.setAttribute('aria-label', `Current theme: ${theme}. Click to switch.`);
-        }
-
-        localStorage.setItem('babs_theme', theme);
-
-        if (isUserToggle) {
-          showToast(`Theme: ${theme === 'dark' ? 'Midnight Obsidian' : 'Warm Editorial'}`);
-          setTimeout(() => {
-            document.body.classList.remove('theme-transition');
-          }, 350);
-        }
-      }
-
-      function toggleThemeAction() {
-        const currentTheme = htmlEl.getAttribute('data-theme') || 'light';
-        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-        applyTheme(newTheme, true);
-      }
-
-      if (themeToggle) {
-        themeToggle.addEventListener('click', toggleThemeAction);
-      }
-      if (mobileThemeToggle) {
-        mobileThemeToggle.addEventListener('click', toggleThemeAction);
-      }
-
-      // Initialize theme immediately
-      applyTheme(savedTheme, false);
-
-      // ─── Top Scroll Progress Bar (Pure CSS width update) ───
-      const scrollProgress = document.getElementById('scroll-progress');
-      if (scrollProgress) {
-        window.addEventListener('scroll', () => {
-          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-          const progress = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
-          scrollProgress.style.width = `${progress}%`;
-        }, { passive: true });
-      }
-
-      // ─── Project Filter System (Multi-Category Matching) ───
-      const filterBtns = document.querySelectorAll('.filter-btn');
-      const projectCards = document.querySelectorAll('.project-card');
-
-      filterBtns.forEach(btn => {
-        btn.addEventListener('click', (e) => {
-          const currentBtn = e.currentTarget;
-          filterBtns.forEach(b => b.classList.remove('active'));
-          currentBtn.classList.add('active');
-          const filter = (currentBtn.getAttribute('data-filter') || 'all').toLowerCase();
-
-          projectCards.forEach(card => {
-            const cat = (card.getAttribute('data-category') || card.getAttribute('data-cat') || '').toLowerCase();
-            if (filter === 'all' || cat === filter || cat.includes(filter)) {
-              card.style.display = '';
-              card.style.opacity = '1';
-              card.style.pointerEvents = 'auto';
-            } else {
-              card.style.display = 'none';
-              card.style.opacity = '0';
-              card.style.pointerEvents = 'none';
-            }
-          });
-        });
-      });
-
-      // ─── Systems Architecture Pipeline Data (Authoritative Engineering Records) ───
-      const aiSteps = [
-        {
-          stepNum: "01",
-          name: "Discovery",
-          title: "Discovery & System Requirements",
-          desc: "Decomposing problem requirements, analyzing latency budgets, and defining data schemas before interface implementation.",
-          tags: ["Requirements Analysis", "Latency Budgeting", "PostGIS Indexing"],
-          primaryTool: "Claude 3.7 Sonnet",
-          subsystem: "Spatial Query Engine",
-          discipline: "Geospatial Optimization",
-          caseLabel: "Production Case · Zenca Proximity Dispatch Engine",
-          prompt: "Analyze PostGIS spatial index performance on Supabase under 500m radius queries. What are the latency trade-offs between ST_DWithin vs ST_PointInsideCircle under 5,000 concurrent updates?",
-          outputLang: "SQL / PostGIS",
-          outputCode: "CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_responders_gist_location\nON responders USING GIST (location);\n\n-- High-concurrency 500m bounding-box filter\nSELECT id, name, ST_Distance(location, ST_SetSRID(ST_MakePoint(3.3792, 6.5244), 4326)::geography) AS dist_meters\nFROM responders\nWHERE location && ST_Expand(ST_SetSRID(ST_MakePoint(3.3792, 6.5244), 4326), 0.0045)\n  AND status = 'AVAILABLE'\nORDER BY dist_meters ASC\nLIMIT 5;",
-          impactTitle: "14ms Median Query Latency with 2D GIST Spatial Indexing",
-          impactDesc: "Replaced unindexed spatial queries with 2D GIST bounding-box filters, reducing peak query latency by 78% under high concurrency.",
-          impactStats: [
-            { label: "Speedup", val: "4.8x" },
-            { label: "Index", val: "GIST 2D Spatial" },
-            { label: "Concurrency", val: "5,000 rps" },
-            { label: "Median Latency", val: "14ms" }
-          ]
-        },
-        {
-          stepNum: "02",
-          name: "Invariants",
-          title: "Data Architecture & State Invariants",
-          desc: "Designing state transitions, evaluating synchronization trade-offs, and establishing data consistency guarantees across network partitions.",
-          tags: ["Data Architecture", "Offline SQLite", "Replication", "Conflict Resolution"],
-          primaryTool: "Claude 3.7 Architectural Reasoning",
-          subsystem: "Distributed Sync Engine",
-          discipline: "Partition-Tolerant State",
-          caseLabel: "Production Case · NojoAgora Offline Conflict Resolution",
-          prompt: "Evaluate conflict-resolution tradeoffs between Last-Write-Wins (LWW) and Operation-based CRDTs for rural commodity price updates over intermittent 2G GSM cellular connections.",
-          outputLang: "TypeScript / Architecture Spec",
-          outputCode: "interface OfflineMutationRecord<T> {\n  readonly id: UUID;\n  readonly entityId: UUID;\n  readonly sequenceNum: number;\n  readonly localTimestamp: number;\n  readonly payload: T;\n  readonly hashSignature: string;\n}\n\n// Monotonic sequence resolution prevents LWW clock drift skew\nexport function resolveTradeConflict(\n  local: OfflineMutationRecord<TradeOffer>,\n  server: OfflineMutationRecord<TradeOffer>\n): ResolutionResult {\n  if (local.sequenceNum > server.sequenceNum) return { winner: 'LOCAL_APPLY', rebase: false };\n  return { winner: 'SERVER_AUTHORITY', rebase: true };\n}",
-          impactTitle: "Deterministic Conflict Resolution Across Intermittent Networks",
-          impactDesc: "Prevented transaction overwrites and data loss during offline reconnections in rural trading centers.",
-          impactStats: [
-            { label: "Sync Overhead", val: "< 1.2 KB" },
-            { label: "Conflict Rate", val: "0.00% Divergence" },
-            { label: "Recovery Time", val: "< 400ms" },
-            { label: "Storage Engine", val: "SQLite WAL" }
-          ]
-        },
-        {
-          stepNum: "03",
-          name: "Synthesis",
-          title: "Type-Safe Implementation & Integration",
-          desc: "Writing clean, type-safe API endpoints, robust cryptographic signature verification, and idempotent database transactions.",
-          tags: ["TypeScript", "Zod Validation", "Idempotent Handlers", "PostgreSQL"],
-          primaryTool: "Cursor IDE",
-          subsystem: "Payment Ingestion Gateway",
-          discipline: "Type-Safe Backend Engineering",
-          caseLabel: "Production Case · Idempotent Paystack Webhook Handler",
-          prompt: "Synthesize an idempotent Next.js edge route handler verifying Paystack HMAC SHA512 signatures with replay prevention and atomic balance credit.",
-          outputLang: "TypeScript / Edge API",
-          outputCode: "import crypto from 'crypto';\nimport { z } from 'zod';\n\nexport async function POST(req: Request) {\n  const signature = req.headers.get('x-paystack-signature');\n  const rawBody = await req.text();\n  const secret = process.env.PAYSTACK_SECRET_KEY!;\n  \n  const hash = crypto.createHmac('sha512', secret).update(rawBody).digest('hex');\n  if (hash !== signature) {\n    return new Response(JSON.stringify({ error: 'INVALID_SIGNATURE' }), { status: 401 });\n  }\n\n  const event = JSON.parse(rawBody);\n  // Atomically lock and process transaction idempotently\n  const { data, error } = await supabase.rpc('process_idempotent_payment', {\n    p_reference: event.data.reference,\n    p_amount: event.data.amount\n  });\n  \n  return new Response(JSON.stringify({ success: true, status: data }), { status: 200 });\n}",
-          impactTitle: "Zero Duplicate Transactions Across High-Volume Retries",
-          impactDesc: "Implemented HMAC SHA512 signature validation with atomic idempotency tokens, eliminating duplicate processing during network retry bursts.",
-          impactStats: [
-            { label: "Replay Protection", val: "Strict 100%" },
-            { label: "Handler Latency", val: "22ms" },
-            { label: "Payload Safety", val: "Zod Strict" },
-            { label: "Duplicate Rejection", val: "Deterministic" }
-          ]
-        },
-        {
-          stepNum: "04",
-          name: "Interface",
-          title: "Interface Design & Accessibility",
-          desc: "Developing responsive, accessible interfaces (WCAG AAA contrast) optimized for high readability and zero layout shifts.",
-          tags: ["Design System", "WCAG AAA", "Responsive UI", "High Contrast"],
-          primaryTool: "Figma WCAG AAA Tokens",
-          subsystem: "Incident Dispatch Console",
-          discipline: "Interface Design",
-          caseLabel: "Production Case · High-Contrast Sunlight Emergency HUD",
-          prompt: "Design a high-contrast emergency HUD component with WCAG AAA sunlight visibility (> 12:1 ratio) and zero layout shift under variable network latency.",
-          outputLang: "HTML / CSS Tokens",
-          outputCode: "<div class=\"emergency-hud-card\" role=\"alert\" aria-live=\"assertive\">\n  <div class=\"hud-status-strip priority-critical\">\n    <span class=\"hud-badge\">DISPATCH PRIORITY 1</span>\n    <span class=\"hud-timer\">T-00:42</span>\n  </div>\n  <h2 class=\"hud-title\">Severe Vehicle Collision &middot; Third Mainland Bridge</h2>\n  <div class=\"hud-coords\">6.4952&deg; N, 3.3891&deg; E &middot; ETA: 4.2 mins</div>\n  <div class=\"hud-actions\">\n    <button class=\"btn-ack\" aria-label=\"Acknowledge dispatch\">Acknowledge</button>\n  </div>\n</div>",
-          impactTitle: "12.4:1 High-Contrast Visibility Exceeding WCAG AAA",
-          impactDesc: "Ensured clear readability and zero layout shift for field responders operating in bright outdoor environments.",
-          impactStats: [
-            { label: "Contrast Ratio", val: "12.4:1 (AAA)" },
-            { label: "CLS Metric", val: "0.000" },
-            { label: "Render Time", val: "< 8ms" },
-            { label: "Tap Target", val: "54px Minimal" }
-          ]
-        },
-        {
-          stepNum: "05",
-          name: "Testing",
-          title: "Concurrency & Stress Testing",
-          desc: "Executing automated property-based tests, concurrency checks, and stress simulations to prevent race conditions and balance discrepancies.",
-          tags: ["Automated Testing", "Concurrency Testing", "MQL5 Backtesting", "Stress Profiling"],
-          primaryTool: "Vitest & Property-Based Fuzzing",
-          subsystem: "Escrow State Machine",
-          discipline: "Concurrency Verification",
-          caseLabel: "Production Case · Concurrent Escrow Transaction Invariants",
-          prompt: "Generate a deterministic concurrency test spinning up 100 parallel workers attempting to debit a single balance of $500 simultaneously.",
-          outputLang: "TypeScript / Vitest",
-          outputCode: "import { describe, it, expect } from 'vitest';\n\ndescribe('Escrow Account Invariant Tests', () => {\n  it('must prevent balance overdraft under 100 simultaneous concurrent debits', async () => {\n    const accountId = await createTestAccount(500);\n    const promises = Array.from({ length: 100 }, () =>\n      attemptDebit(accountId, 100)\n    );\n    \n    const results = await Promise.allSettled(promises);\n    const successfulDebits = results.filter(r => r.status === 'fulfilled');\n    \n    expect(successfulDebits.length).toBe(5); // 5 * 100 = 500\n    const finalBalance = await getAccountBalance(accountId);\n    expect(finalBalance).toBe(0);\n  });\n});",
-          impactTitle: "Verified Balance Integrity Under Extreme Concurrency",
-          impactDesc: "Validated that PostgreSQL row-level locks prevent balance discrepancies even under high simultaneous request spikes.",
-          impactStats: [
-            { label: "Concurrency Workers", val: "100 Parallel" },
-            { label: "Total Invocations", val: "500,000" },
-            { label: "Race Conditions", val: "0 Detected" },
-            { label: "Balance Leakage", val: "$0.00" }
-          ]
-        },
-        {
-          stepNum: "06",
-          name: "CI / CD",
-          title: "CI/CD & Deployment Automation",
-          desc: "Automating continuous integration pipelines, database migration checks, and branch protection to ensure smooth production rollouts.",
-          tags: ["GitHub Actions", "PostgreSQL Migrations", "Automated CI/CD", "Monitoring"],
-          primaryTool: "GitHub Actions & Automated Workflows",
-          subsystem: "Deployment Automation & Migration Checks",
-          discipline: "Reliability Engineering",
-          caseLabel: "Production Case · Database Migration Verification & Zero Downtime",
-          prompt: "Create an automated GitHub Actions workflow that executes declarative database migrations against an ephemeral Supabase test branch, audits schema locks, and automatically fails PRs introducing table-lock DDL.",
-          outputLang: "YAML / GitHub Actions",
-          outputCode: "name: CI Database Migration Sentinel\non:\n  pull_request:\n    paths:\n      - 'supabase/migrations/**'\n\njobs:\n  audit-migrations:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - name: Spin up ephemeral Postgres instance\n        run: docker run --name test-db -e POSTGRES_PASSWORD=postgres -p 5432:5432 -d postgis/postgis:15-3.3\n      - name: Audit for exclusive table locks\n        run: |\n          python scripts/audit_ddl_locks.py --migrations-dir supabase/migrations/\n      - name: Run forward and backward migration smoke test\n        run: |\n          npx supabase db push --dry-run\n          npx supabase test db",
-          impactTitle: "Zero-Downtime Database Migrations in Production",
-          impactDesc: "Automated checks for table locks and non-concurrent indexes prevent database connection bottlenecks during production releases.",
-          impactStats: [
-            { label: "Audit Run Time", val: "18s" },
-            { label: "Outages Prevented", val: "100% Lock Preventions" },
-            { label: "Deployment Confidence", val: "P99.99" },
-            { label: "Automated PR Feedback", val: "< 45s" }
-          ]
-        }
-      ];
-
-      // Workbench Stations metadata (Engineering Precision)
-      const motionStationsData = {
-        github: {
-          title: "GitHub Actions CI/CD Workflows",
-          desc: "Automated continuous integration, test execution, database migration audits, and deployment verification.",
-          metric: "Toolchain: GitHub Actions & Webhooks",
-          stageIndex: 5
-        },
-        claude: {
-          title: "Claude 3.7 Architectural Planning",
-          desc: "System architecture analysis, distributed trade-off evaluations, database indexing strategy, and technical documentation.",
-          metric: "Role: Technical Architecture & Planning",
-          stageIndex: 0
-        },
-        cursor: {
-          title: "Cursor IDE Type-Safe Development",
-          desc: "Semantic codebase search, schema validation generation, idempotent route handlers, and strict TypeScript types.",
-          metric: "Environment: Modern Development Setup",
-          stageIndex: 2
-        },
-        figma: {
-          title: "Figma WCAG AAA Design System",
-          desc: "Design tokens, accessible typography palettes, high-contrast components, and responsive layout specifications.",
-          metric: "Standards: Design Tokens & WCAG AAA",
-          stageIndex: 3
-        },
-        supabase: {
-          title: "Supabase & PostGIS Spatial Database",
-          desc: "Serverless edge functions, 2D GIST spatial indexing, row-level security policies, and low-latency geospatial queries.",
-          metric: "Database: PostgreSQL & PostGIS Cluster",
-          stageIndex: 1
-        }
-      };
-
-      // UI Elements for Architecture Stepper
-      let currentStepIndex = 0;
-      let activeTab = 'prompt';
-
-      const stepPills = document.querySelectorAll('.step-pill');
-      const stepDetailTitle = document.getElementById('stepDetailTitle');
-      const stepDetailDesc = document.getElementById('stepDetailDesc');
-      const stepDetailTags = document.getElementById('stepDetailTags');
-      const stagePrimaryTool = document.getElementById('stagePrimaryTool');
-      const stageSubsystem = document.getElementById('stageSubsystem');
-      const stageDiscipline = document.getElementById('stageDiscipline');
-
-      const stepCaseLabel = document.getElementById('stepCaseLabel');
-      const stepDetailPrompt = document.getElementById('stepDetailPrompt');
-      const stepOutputLang = document.getElementById('stepOutputLang');
-      const stepOutputCode = document.getElementById('stepOutputCode');
-      const stepImpactTitle = document.getElementById('stepImpactTitle');
-      const stepImpactDesc = document.getElementById('stepImpactDesc');
-      const stepImpactStats = document.getElementById('stepImpactStats');
-      const aiCurrentStepNum = document.getElementById('aiCurrentStepNum');
-
-      const tabPromptView = document.getElementById('tabPromptView');
-      const tabOutputView = document.getElementById('tabOutputView');
-      const tabImpactView = document.getElementById('tabImpactView');
-      const stepTabBtns = document.querySelectorAll('.step-tab-btn');
-
-      const copyAiPromptBtn = document.getElementById('copyAiPromptBtn');
-      const copyOutputCodeBtn = document.getElementById('copyOutputCodeBtn');
-      const viewArtifactBtn = document.getElementById('viewArtifactBtn');
-
-      function escapeCodeHtml(s) {
-        return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-      }
-
-      function highlightCode(code, lang) {
-        if (!code) return '';
-        const escaped = escapeCodeHtml(code);
-
-        if (lang.includes('TypeScript') || lang.includes('Vitest')) {
-          const tokenRegex = /(\/\/[^\n]*)|('(?:\\['\\]|[^\'\n])*'|"(?:\\["\\]|[^"\n])*"|`(?:\[`\\]|[^`])*`)|(\b(?:import|export|from|async|await|function|interface|readonly|const|let|var|return|if|else|new|typeof|instanceof|describe|it|expect)\b)|(\b(?:UUID|TradeOffer|ResolutionResult|Request|Response|number|string|boolean|any|void|Promise|Record|Trade|Array)\b)|(\b(?:true|false|null|undefined|\d+)\b)/g;
-
-          return escaped.replace(tokenRegex, (match, comment, str, kw, type, lit) => {
-            if (comment) return `<span class="tok-comment">${comment}</span>`;
-            if (str) return `<span class="tok-str">${str}</span>`;
-            if (kw) return `<span class="tok-kw">${kw}</span>`;
-            if (type) return `<span class="tok-type">${type}</span>`;
-            if (lit) return `<span class="tok-num">${lit}</span>`;
-            return match;
-          });
-        }
-
-        if (lang.includes('SQL')) {
-          const tokenRegex = /(--[^\n]*)|('(?:\\['\\]|[^\'\n])*')|(\b(?:SELECT|FROM|WHERE|AND|OR|CREATE|INDEX|CONCURRENTLY|IF|NOT|EXISTS|ON|USING|AS|ORDER|BY|ASC|DESC|LIMIT)\b)|(\b(?:GIST|ST_Distance|ST_SetSRID|ST_MakePoint|ST_Expand|ST_DWithin)\b)|(\b\d+(?:\.\d+)?\b)/gi;
-
-          return escaped.replace(tokenRegex, (match, comment, str, kw, fn, num) => {
-            if (comment) return `<span class="tok-comment">${comment}</span>`;
-            if (str) return `<span class="tok-str">${str}</span>`;
-            if (kw) return `<span class="tok-kw">${kw.toUpperCase()}</span>`;
-            if (fn) return `<span class="tok-type">${fn}</span>`;
-            if (num) return `<span class="tok-num">${num}</span>`;
-            return match;
-          });
-        }
-
-        if (lang.includes('HTML')) {
-          const tokenRegex = /(&lt;\/?[a-zA-Z0-9\-]+)|([a-zA-Z0-9\-]+)(?==)|(&quot;[^&]*&quot;|&#39;[^&#]*&#39;)|(&gt;)/g;
-          return escaped.replace(tokenRegex, (match, tag, attr, val, gt) => {
-            if (tag) return `<span class="tok-kw">${tag}</span>`;
-            if (attr) return `<span class="tok-type">${attr}</span>`;
-            if (val) return `<span class="tok-str">${val}</span>`;
-            if (gt) return `<span class="tok-kw">${gt}</span>`;
-            return match;
-          });
-        }
-
-        if (lang.includes('YAML')) {
-          const tokenRegex = /(#[^\n]*)|('(?:\\['\\]|[^\'\n])*'|"(?:\\["\\]|[^"\n])*")|(^\s*[-a-zA-Z0-9_]+(?=:))/gm;
-          return escaped.replace(tokenRegex, (match, comment, str, key) => {
-            if (comment) return `<span class="tok-comment">${comment}</span>`;
-            if (str) return `<span class="tok-str">${str}</span>`;
-            if (key) return `<span class="tok-kw">${key}</span>`;
-            return match;
-          });
-        }
-
-        return escaped;
-      }
-
-      function renderStep(idx) {
-        currentStepIndex = idx;
-        const step = aiSteps[idx];
-        if (!step) return;
-
-        if (aiCurrentStepNum) aiCurrentStepNum.textContent = step.stepNum;
-
-        // Update Stepper Pills
-        stepPills.forEach((pill, i) => {
-          const active = (i === idx);
-          pill.classList.toggle('active', active);
-          pill.setAttribute('aria-selected', active ? 'true' : 'false');
-        });
-
-        // Update Stage Overview Info
-        if (stepDetailTitle) stepDetailTitle.textContent = step.title;
-        if (stepDetailDesc) stepDetailDesc.textContent = step.desc;
-
-        // Update Tags
-        if (stepDetailTags) {
-          if (stepDetailTags.replaceChildren) { stepDetailTags.replaceChildren(); } else { stepDetailTags.innerHTML = ''; }
-          step.tags.forEach(t => {
-            const span = document.createElement('span');
-            span.textContent = t;
-            stepDetailTags.appendChild(span);
-          });
-        }
-
-        // Update Architecture Meta Specs
-        if (stagePrimaryTool) stagePrimaryTool.textContent = step.primaryTool;
-        if (stageSubsystem) stageSubsystem.textContent = step.subsystem;
-        if (stageDiscipline) stageDiscipline.textContent = step.discipline;
-
-        // Prompt / Spec Tab
-        if (stepCaseLabel) stepCaseLabel.textContent = step.caseLabel;
-        if (stepDetailPrompt) stepDetailPrompt.textContent = `"${step.prompt}"`;
-
-        // Output Tab
-        if (stepOutputLang) stepOutputLang.textContent = step.outputLang;
-        if (stepOutputCode) { stepOutputCode.innerHTML = highlightCode(step.outputCode, step.outputLang); }
-
-        // Impact / Telemetry Tab
-        if (stepImpactTitle) stepImpactTitle.textContent = step.impactTitle;
-        if (stepImpactDesc) stepImpactDesc.textContent = step.impactDesc;
-        if (stepImpactStats) {
-          if (stepImpactStats.replaceChildren) { stepImpactStats.replaceChildren(); } else { stepImpactStats.innerHTML = ''; }
-          step.impactStats.forEach(stat => {
-            const span = document.createElement('span');
-            span.style.background = 'var(--card-bg)';
-            span.style.padding = '5px 12px';
-            span.style.borderRadius = '4px';
-            span.style.border = '1px solid var(--line)';
-            span.textContent = `${stat.label}: ${stat.val}`;
-            stepImpactStats.appendChild(span);
-          });
-        }
-      }
-
-      // Stepper Click Listeners
-      stepPills.forEach(pill => {
-        pill.addEventListener('click', (e) => {
-          const stepIdx = parseInt(e.currentTarget.getAttribute('data-step'), 10);
-          if (!isNaN(stepIdx)) {
-            renderStep(stepIdx);
-          }
-        });
-      });
-
-      // Tab Switching in Sandbox
-      stepTabBtns.forEach(btn => {
-        btn.addEventListener('click', (e) => {
-          stepTabBtns.forEach(b => b.classList.remove('active'));
-          const currentBtn = e.currentTarget;
-          currentBtn.classList.add('active');
-          const tab = currentBtn.getAttribute('data-tab');
-          activeTab = tab;
-
-          if (tabPromptView) tabPromptView.style.display = (tab === 'prompt') ? 'block' : 'none';
-          if (tabOutputView) tabOutputView.style.display = (tab === 'output') ? 'block' : 'none';
-          if (tabImpactView) tabImpactView.style.display = (tab === 'impact') ? 'block' : 'none';
-        });
-      });
-
-      // Copy Spec / Code Actions
-      if (viewArtifactBtn) {
-        viewArtifactBtn.addEventListener('click', () => {
-          const artifactTabBtn = document.querySelector('.step-tab-btn[data-tab="output"]');
-          if (artifactTabBtn) artifactTabBtn.click();
-        });
-      }
-
-      if (copyAiPromptBtn) {
-        copyAiPromptBtn.addEventListener('click', () => {
-          const step = aiSteps[currentStepIndex];
-          if (!step) return;
-          navigator.clipboard.writeText(step.prompt).then(() => {
-            showToast(`Copied Phase ${step.stepNum} architectural spec`);
-            const orig = copyAiPromptBtn.textContent;
-            copyAiPromptBtn.textContent = 'Copied!';
-            setTimeout(() => { copyAiPromptBtn.textContent = orig; }, 2000);
-          }).catch(() => {
-            showToast('Spec copied to clipboard');
-          });
-        });
-      }
-
-      if (copyOutputCodeBtn) {
-        copyOutputCodeBtn.addEventListener('click', () => {
-          const step = aiSteps[currentStepIndex];
-          if (!step) return;
-          navigator.clipboard.writeText(step.outputCode).then(() => {
-            showToast(`Copied Phase ${step.stepNum} synthesized artifact`);
-            const orig = copyOutputCodeBtn.textContent;
-            copyOutputCodeBtn.textContent = 'Copied!';
-            setTimeout(() => { copyOutputCodeBtn.textContent = orig; }, 2000);
-          }).catch(() => {
-            showToast('Artifact snippet copied');
-          });
-        });
-      }
-
-      // ─── Motion Station Workbench Inspection Drawer ───
-      const motionStationBtns = document.querySelectorAll('.motion-station');
-      const stationDetailBox = document.getElementById('stationDetailBox');
-      const stationTitle = document.getElementById('stationTitle');
-      const stationDesc = document.getElementById('stationDesc');
-      const stationMetric = document.getElementById('stationMetric');
-      const stationJumpBtn = document.getElementById('stationJumpBtn');
-      const closeStationBtn = document.getElementById('closeStationBtn');
-
-      function openStation(stationKey) {
-        const data = motionStationsData[stationKey];
-        if (!data || !stationDetailBox) return;
-
-        motionStationBtns.forEach(btn => {
-          btn.classList.toggle('active', btn.getAttribute('data-station') === stationKey);
-        });
-
-        if (stationTitle) stationTitle.textContent = data.title;
-        if (stationDesc) stationDesc.textContent = data.desc;
-        if (stationMetric) stationMetric.textContent = data.metric;
-        if (stationJumpBtn) {
-          stationJumpBtn.textContent = `Jump to Phase 0${data.stageIndex + 1}`;
-          stationJumpBtn.setAttribute('data-target-stage', data.stageIndex);
-        }
-
-        stationDetailBox.style.display = 'block';
-      }
-
-      motionStationBtns.forEach(btn => {
-        btn.addEventListener('click', (e) => {
-          const station = e.currentTarget.getAttribute('data-station');
-          openStation(station);
-        });
-      });
-
-      if (stationJumpBtn) {
-        stationJumpBtn.addEventListener('click', () => {
-          const targetIdx = parseInt(stationJumpBtn.getAttribute('data-target-stage'), 10);
-          if (!isNaN(targetIdx)) {
-            renderStep(targetIdx);
-            const stepper = document.getElementById('aiStepper');
-            if (stepper) {
-              stepper.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            }
-            showToast(`Switched to Phase 0${targetIdx + 1}: ${aiSteps[targetIdx].name}`);
-          }
-        });
-      }
-
-      if (closeStationBtn && stationDetailBox) {
-        closeStationBtn.addEventListener('click', () => {
-          stationDetailBox.style.display = 'none';
-          motionStationBtns.forEach(b => b.classList.remove('active'));
-        });
-      }
-
-      // Initialize Architecture Stepper to Phase 01
-      renderStep(0);
-
-      // ─── Mobile Hamburger Menu ───
-      const menuToggle = document.getElementById('menuToggle');
-      const mobileMenu = document.getElementById('mobileMenu');
-      if (menuToggle && mobileMenu) {
-        menuToggle.addEventListener('click', () => {
-          const isOpen = mobileMenu.classList.toggle('open');
-          menuToggle.classList.toggle('active', isOpen);
-          menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        });
-
-        mobileMenu.querySelectorAll('a').forEach(link => {
-          link.addEventListener('click', (e) => {
-            const href = link.getAttribute('href') || '';
-            if (href.startsWith('#')) {
-              mobileMenu.classList.remove('open');
-              menuToggle.classList.remove('active');
-              menuToggle.setAttribute('aria-expanded', 'false');
-            } else {
-              // Delay menu close slightly for non-hash links to guarantee browser dispatch
-              setTimeout(() => {
-                mobileMenu.classList.remove('open');
-                menuToggle.classList.remove('active');
-                menuToggle.setAttribute('aria-expanded', 'false');
-              }, 200);
-            }
-          });
-        });
-      }
-
-      // ─── Contact Message Customizer & Live Sync ───
-      const topicBtns = document.querySelectorAll('.topic-btn');
-      const customMessageBadge = document.getElementById('customMessageBadge');
-      const customMessageText = document.getElementById('customMessageText');
-      const charCount = document.getElementById('charCount');
-      const copyMsgBtn = document.getElementById('copyMsgBtn');
-      const whatsappLink = document.getElementById('whatsappLink');
-      const emailMailtoLink = document.getElementById('emailMailtoLink');
-
-      const topicPresets = {
-        'co-founding': {
-          label: 'Technical Co-Founding',
-          subject: 'Technical Co-Founding Inquiry',
-          text: 'Hi Babs, I reviewed your portfolio and would love to discuss a Technical Co-Founding opportunity.'
-        },
-        'mql5': {
-          label: 'MQL5 Trading Systems',
-          subject: 'MQL5 Quantitative Trading System Inquiry',
-          text: "Hi Babs, I'm interested in building or optimizing an MQL5 quantitative trading system for MetaTrader 5."
-        },
-        'fullstack': {
-          label: 'Full-Stack System Build',
-          subject: 'Full-Stack Architecture & Development Project',
-          text: 'Hi Babs, I have a full-stack system project and would love to discuss architecture and implementation.'
-        },
-        'web3': {
-          label: 'Web3 Content & Community',
-          subject: 'Web3 Storytelling, Design & Community Collaboration',
-          text: 'Hi Babs (@unholy_bot), I reviewed your portfolio and would love to discuss a Web3 content, design, or community collaboration.'
-        }
-      };
-
-      let activeTopicKey = 'co-founding';
-
-      function syncContactLinks(text, subject) {
-        const encodedText = encodeURIComponent(text);
-        const encodedSubject = encodeURIComponent(subject || (topicPresets[activeTopicKey] ? topicPresets[activeTopicKey].subject : 'Portfolio Inquiry'));
-
-        if (whatsappLink) {
-          whatsappLink.href = `https://wa.me/2347066618110?text=${encodedText}`;
-        }
-        if (emailMailtoLink) {
-          emailMailtoLink.href = `mailto:hammedbaba963@gmail.com?subject=${encodedSubject}&body=${encodedText}`;
-        }
-        if (charCount) {
-          charCount.textContent = `${text.length} chars`;
-        }
-      }
-
-      function selectTopic(topicKey) {
-        const safeKey = topicPresets[topicKey] ? topicKey : 'co-founding';
-        activeTopicKey = safeKey;
-        const preset = topicPresets[safeKey];
-
-        // Update Topic Button States
-        topicBtns.forEach(b => {
-          const isSelected = (b.getAttribute('data-topic') === safeKey);
-          b.classList.toggle('selected', isSelected);
-          b.setAttribute('aria-selected', isSelected ? 'true' : 'false');
-        });
-
-        // Update Live Badge
-        if (customMessageBadge) {
-          customMessageBadge.innerHTML = `<span class="pulse-dot"></span> Topic: ${preset.label}`;
-        }
-
-        // Update Textarea with subtle flash
-        if (customMessageText) {
-          customMessageText.value = preset.text;
-          customMessageText.style.borderColor = 'var(--accent)';
-          setTimeout(() => {
-            customMessageText.style.borderColor = '';
-          }, 350);
-        }
-
-        // Sync Outgoing Links
-        syncContactLinks(preset.text, preset.subject);
-        showToast(`Topic set to: ${preset.label}`);
-      }
-
-      topicBtns.forEach(btn => {
-        btn.addEventListener('click', function () {
-          const topic = this.getAttribute('data-topic');
-          selectTopic(topic);
-        });
-      });
-
-      // Live typing listener: updates links in real time as the user edits the message!
-      if (customMessageText) {
-        customMessageText.addEventListener('input', function () {
-          const currentText = this.value;
-          const currentSubject = topicPresets[activeTopicKey] ? topicPresets[activeTopicKey].subject : 'Portfolio Inquiry';
-          syncContactLinks(currentText, currentSubject);
-        });
-      }
-
-      // Copy customized message to clipboard
-      if (copyMsgBtn && customMessageText) {
-        copyMsgBtn.addEventListener('click', function () {
-          const textToCopy = customMessageText.value || '';
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(textToCopy).then(() => {
-              showToast('Customized message copied to clipboard!');
-              const origText = copyMsgBtn.textContent;
-              copyMsgBtn.textContent = 'Copied!';
-              setTimeout(() => { copyMsgBtn.textContent = origText; }, 2000);
-            }).catch(() => {
-              showToast('Message ready to send');
-            });
-          } else {
-            showToast('Message ready to send');
-          }
-        });
-      }
-
-      // Initialize links with default preset
-      syncContactLinks(topicPresets['co-founding'].text, topicPresets['co-founding'].subject);
-
-      // ─── CV Modal & Navigation Handling ───
-      const cvModalOverlay = document.getElementById('cvModalOverlay');
-      const closeCvModalBtn = document.getElementById('closeCvModalBtn');
-      const cvModalIframe = document.getElementById('cvModalIframe');
-      const modalPrintCvBtn = document.getElementById('modalPrintCvBtn');
-      const cvTriggers = document.querySelectorAll('.cv-trigger-btn');
-      let previousActiveElement = null;
-
-      function openCvModal(e) {
-        if (e) e.preventDefault();
-        if (!cvModalOverlay) return;
-        previousActiveElement = document.activeElement;
-        
-        // Ensure iframe src is loaded
-        if (cvModalIframe && (!cvModalIframe.src || cvModalIframe.src === 'about:blank' || cvModalIframe.getAttribute('src') === 'about:blank')) {
-          cvModalIframe.src = 'cv.html';
-        }
-        
-        cvModalOverlay.classList.add('open');
-        cvModalOverlay.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-        
-        if (closeCvModalBtn) {
-          setTimeout(() => closeCvModalBtn.focus(), 50);
-        }
-      }
-
-      function closeCvModal() {
-        if (!cvModalOverlay) return;
-        cvModalOverlay.classList.remove('open');
-        cvModalOverlay.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
-        if (previousActiveElement && typeof previousActiveElement.focus === 'function') {
-          previousActiveElement.focus();
-        }
-      }
-
-      cvTriggers.forEach(btn => {
-        btn.addEventListener('click', openCvModal);
-      });
-
-      if (closeCvModalBtn) {
-        closeCvModalBtn.addEventListener('click', closeCvModal);
-      }
-
-      if (cvModalOverlay) {
-        cvModalOverlay.addEventListener('click', (e) => {
-          if (e.target === cvModalOverlay) {
-            closeCvModal();
-          }
-        });
-      }
-
-      if (modalPrintCvBtn && cvModalIframe) {
-        modalPrintCvBtn.addEventListener('click', () => {
-          try {
-            if (cvModalIframe.contentWindow) {
-              cvModalIframe.contentWindow.focus();
-              cvModalIframe.contentWindow.print();
-            }
-          } catch (err) {
-            window.open('cv.html', '_blank');
-          }
-        });
-      }
-
-      // Keyboard Esc to close CV modal
-      window.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && cvModalOverlay && cvModalOverlay.classList.contains('open')) {
-          closeCvModal();
-        }
-      });
-
-      // ─── Direct Email Copy Handlers ───
-      function setupEmailCopy(btnId, defaultText) {
-        const btn = document.getElementById(btnId);
-        if (!btn) return;
-        btn.addEventListener('click', () => {
-          const email = 'hammedbaba963@gmail.com';
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(email).then(() => {
-              showToast('Copied direct email: ' + email);
-              const orig = btn.textContent;
-              btn.textContent = 'Email Copied!';
-              setTimeout(() => { btn.textContent = defaultText || orig; }, 2200);
-            }).catch(() => {
-              showToast('Email: ' + email);
-            });
-          } else {
-            showToast('Email: ' + email);
-          }
-        });
-      }
-
-      setupEmailCopy('heroCopyEmail', 'Copy Direct Email');
-      setupEmailCopy('copyEmailBtn', 'Copy Direct Email: hammedbaba963@gmail.com');
-
-      // ─── Discord Handle Copy Handler ───
-      document.querySelectorAll('.copy-discord-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const handle = 'just_babs';
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(handle).then(() => {
-              showToast('Copied Discord handle: ' + handle);
-            }).catch(() => {
-              showToast('Discord: ' + handle);
-            });
-          } else {
-            showToast('Discord: ' + handle);
-          }
-        });
-      });
-
-      // ─── Back to Top Floating Button ───
-      const backToTopBtn = document.getElementById('back-to-top');
-      if (backToTopBtn) {
-        window.addEventListener('scroll', () => {
-          if (window.scrollY > 400) {
-            backToTopBtn.classList.add('visible');
-          } else {
-            backToTopBtn.classList.remove('visible');
-          }
-        }, { passive: true });
-
-        backToTopBtn.addEventListener('click', () => {
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-      }
-
-
-    })();
-  </script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 
 </html>

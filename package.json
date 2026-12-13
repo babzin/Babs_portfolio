@@ -1,13 +1,15 @@
 {
   "name": "babs-portfolio",
-  "version": "1.0.0",
-  "description": "Ahmed Baba Ahmed (Babs) - Systems Engineering & Algorithmic Portfolio",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Personal portfolio and curriculum vitae for a full-stack software developer and technology writer.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "node --watch server.js",
+    "test": "node --test"
   },
-  "keywords": ["portfolio", "systems-engineering", "mql5", "full-stack"],
-  "author": "Ahmed Baba Ahmed",
-  "license": "MIT"
+  "engines": {
+    "node": ">=20"
+  }
 }

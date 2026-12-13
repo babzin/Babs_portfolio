@@ -1,37 +1,45 @@
-# Ahmed Baba Ahmed (Babs) - Systems Engineering Portfolio
+# Babs Portfolio
 
-Official interactive portfolio and curriculum vitae for Ahmed Baba Ahmed (Babs), Product-Driven Full-Stack Systems Engineer and Quantitative Algorithmic Builder.
+A lightweight static portfolio and CV built with HTML, CSS, and vanilla JavaScript.
 
----
+## Local development
 
-## 🚀 Quick Start (Local Development)
+Requires Node.js 18 or newer.
 
-### Option 1: Double-Click Start (Windows)
-Double-click `start-server.bat` in File Explorer. It starts the local HTTP server and displays the local URL.
-
-### Option 2: Command Line (Node.js)
 ```bash
 npm start
-# or
-node server.js
 ```
-Then open your browser to:
-- **Main Portfolio**: [http://localhost:8080/](http://localhost:8080/)
-- **Curriculum Vitae (CV)**: [http://localhost:8080/cv.html](http://localhost:8080/cv.html)
-- **Official PDF CV**: [http://localhost:8080/Ahmed_Baba_Ahmed_CV.pdf](http://localhost:8080/Ahmed_Baba_Ahmed_CV.pdf)
 
-### Option 3: Direct File View (No Server Needed)
-You can also open `index.html` or `cv.html` directly in any web browser without running any server:
-- Double-click `index.html` in your file explorer.
+Open the local address printed by the server. The server binds to `127.0.0.1` by default. Set `HOST` or `PORT` explicitly if needed.
 
----
+For automatic restarts:
 
-## 📂 Key Assets & Structure
+```bash
+npm run dev
+```
 
-- `index.html`: Main interactive portfolio (case studies, interactive AI pipeline stepper, custom message drawer, in-page CV modal).
-- `cv.html`: Standalone Curriculum Vitae with print styling, direct PDF download, and plain-text export.
-- `Ahmed_Baba_Ahmed_CV.pdf`: High-fidelity, print-ready PDF resume.
-- `server.js`: Zero-dependency static server with clean security headers and friendly routing.
-- `vercel.json`: Production deployment configuration for Vercel.
-- `.htaccess`: Production Apache server directives and security headers.
-- `_headers`: Netlify / Cloudflare security headers.
+## Tests
+
+```bash
+npm test
+```
+
+The Node.js test suite covers path traversal, malformed URLs, static responses, security headers, HEAD requests, and unsupported methods.
+
+## Project structure
+
+- `index.html`: Main portfolio.
+- `cv.html`: Standalone CV with print styling and plain-text export.
+- `assets/js/main.js`: Portfolio interactions.
+- `assets/js/cv.js`: CV theme and text-export interactions.
+- `server.js`: Dependency-free local static server.
+- `test/server.test.js`: Server path and HTTP behaviour tests.
+- `_headers`, `vercel.json`, `.htaccess`: Hosting-specific security headers and routing.
+
+## Deployment
+
+The site can be deployed as a static site. Confirm the hosting provider's publish-directory settings and test the deployed routes and response headers.
+
+Inline JavaScript has been moved into same-origin files, so the script Content Security Policy does not need `unsafe-inline`. Inline CSS remains in the current HTML, so the style policy still permits inline styles.
+
+Project descriptions distinguish prototypes, evolving projects, and deployed applications. Do not publish performance, user-count, availability, conversion, or load-test claims without reproducible evidence and the environment details needed to interpret them.

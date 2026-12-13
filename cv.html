@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me;">
   <title>Curriculum Vitae | Ahmed Baba Ahmed - Systems Engineer &amp; Algorithmic Developer</title>
   <meta name="description"
     content="Curriculum Vitae of Ahmed Baba Ahmed: Full-Stack Software Engineer and Quantitative Systems Developer based in Lagos, Nigeria.">
@@ -798,16 +799,6 @@
       </a>
 
       <div class="action-cluster">
-        <a href="Ahmed_Baba_Ahmed_CV.pdf" download="Ahmed_Baba_Ahmed_CV.pdf" class="btn-action primary" id="downloadPdfLink" title="Direct Download Official PDF CV">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-            <polyline points="7 10 12 15 17 10"></polyline>
-            <line x1="12" y1="15" x2="12" y2="3"></line>
-          </svg>
-          Download CV (PDF)
-        </a>
-
         <button type="button" class="btn-action secondary" id="printPdfBtn" title="Print or Save as PDF via browser print dialog">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round">
@@ -838,7 +829,7 @@
         <div class="cv-header-flex">
           <div class="cv-header-main">
             <h1 class="cv-name">Ahmed Baba Ahmed</h1>
-            <div class="cv-role">Full-Stack Software Engineer &middot; Quantitative Developer &middot; Web3 Storyteller &amp; Designer</div>
+            <div class="cv-role">Full-Stack Software Developer &middot; Web3 Writer &amp; Designer</div>
 
             <div class="cv-contact-grid">
               <div class="cv-contact-item">
@@ -885,11 +876,7 @@
       <section class="cv-section">
         <h2 class="section-label">Executive Summary</h2>
         <p class="summary-text">
-          Full-stack software engineer and quantitative developer with 4+ years of experience designing and deploying
-          production software systems. Specializes in offline-first mobile architectures (SQLite data synchronization),
-          scalable serverless backends (Supabase Edge Functions and PostGIS geospatial indexing), and algorithmic trading
-          systems (MQL5). Experienced in taking systems from requirements analysis to production deployment with automated
-          testing, CI/CD pipelines, and regulatory data compliance (NDPR).
+          Full-stack software developer focused on web and mobile applications, backend APIs, database-backed features, and data-oriented tools. Portfolio projects demonstrate work with offline-first application flows, geospatial data, notification integrations, and responsive interfaces. Project maturity varies, and descriptions distinguish implemented functionality from planned or experimental work.
         </p>
         <p class="summary-text" style="margin-top: 10px;">
           Alongside engineering, operates across Web3 as <strong>Babs (@unholy_bot)</strong> — a thread writer,
@@ -904,10 +891,7 @@
         <h2 class="section-label">Core Technical Competencies</h2>
         <table class="skills-summary-table">
           <tbody>
-            <tr>
-              <td class="skills-category">Languages</td>
-              <td class="skills-items">TypeScript, JavaScript (ESNext), Python, MQL5 (MetaQuotes Language 5), SQL, HTML5, CSS3</td>
-            </tr>
+            
             <tr>
               <td class="skills-category">Frontend &amp; Mobile</td>
               <td class="skills-items">React 19, Next.js 15, Three.js (WebGL 3D), MapLibre GL JS, React Native, Expo, Progressive Web Apps (PWA), Chrome Extension (Manifest V3),
@@ -922,11 +906,7 @@
               <td class="skills-category">Data Science &amp; Analysis</td>
               <td class="skills-items">Python, Pandas, NumPy, Matplotlib, Seaborn, Exploratory Data Analysis (EDA), Statistical Modeling, Customer Segmentation, Discount Elasticity</td>
             </tr>
-            <tr>
-              <td class="skills-category">Quantitative Finance &amp; Web3</td>
-              <td class="skills-items">Solana Web3.js, MetaTrader 5 (MT5), Algorithmic Expert Advisors (EAs), Autonomous Breakout Snipers, On-Chain Rug Auditing, Order Flow Liquidity
-                Sweeps, VWAP Mean Reversion, Risk Modeling</td>
-            </tr>
+            
             <tr>
               <td class="skills-category">DevOps, Security &amp; Tools</td>
               <td class="skills-items">Git, GitHub Actions CI/CD, Docker, Caddy (TLS 1.3), Vitest (263 Tests), Modular Monolith Architecture, STRIDE Threat Modeling, AES-256-GCM Key Encryption, Non-Custodial Key Management, Content Security Policy (CSP), Row Level Security
@@ -946,7 +926,7 @@
 
       <!-- Featured Systems & Professional Experience -->
       <section class="cv-section">
-        <h2 class="section-label">Featured Production Systems &amp; Engineering Experience</h2>
+        <h2 class="section-label">Selected Software Projects</h2>
 
         <!-- Project 1: SENTRA -->
         <div class="entry-item">
@@ -968,12 +948,12 @@
             Enterprise geospatial intelligence platform delivering procedural 3D building digital twins, deterministic egress pathfinding, dynamic obstacle detouring, street-level illumination telemetry, and life-safety response coordination.
           </p>
           <ul class="entry-bullets">
-            <li>Architected a modular monolith using Next.js 15 (React 19), TypeScript (Strict), PostgreSQL 16 + PostGIS 3.4, and PgBouncer connection pooling supporting 500+ concurrent requests on a single lean VPS footprint.</li>
-            <li>Engineered a procedural Three.js WebGL 3D digital twin engine converting 2D floor plans into interactive volumetric models in &lt;15ms (&lt;150KB payload) with exploded vertical floor stacks and luminous 3D evacuation ribbons at 60 FPS.</li>
+            <li>Structured a web application using Next.js, TypeScript, PostgreSQL, and PostGIS, with separate concerns for interface, data access, and geospatial features.</li>
+            <li>Prototyped Three.js visualisations that represent floor-plan information as multi-floor models with route overlays.</li>
             <li>Constructed deterministic egress pathfinding routing occupants to muster zones with automated blocked-exit detouring and automatic fallback to 120-minute reinforced fire refuge bays.</li>
-            <li>Implemented geodesic k-NN spatial lookup (&lt;50ms) locating critical trauma centers, police hubs, and emergency resources, alongside multi-criteria pedestrian routing factoring illumination ratings and active hazards.</li>
-            <li>Built real-time crowd density telemetry ($p/m^2$) triggering automated critical surge alerts ($ge 4.0\text{ }p/m^2$), one-touch SOS distress activation with a 5-second abort window, and offline life-safety GSM SMS emergency fallback.</li>
-            <li>Passed 263/263 Vitest automated tests; verified for 10,000 DAU scale with empirical throughput of 18,328 req/s on bounding-box spatial queries (1.05ms p50) and zero memory leaks.</li>
+            <li>Explored geospatial discovery for emergency resources and route context using spatial database queries.</li>
+            <li>Explored incident reporting, crowd-density indicators, and offline notification fallbacks. This is a software prototype, not a deployed emergency-response service.</li>
+            <li>Performance and scale figures are not claimed here. They should only be published with repeatable benchmark scripts, environment details, and test reports.</li>
           </ul>
           <div class="entry-tags">
             <a href="https://github.com/babzin/SENTRA" target="_blank" rel="noopener noreferrer" class="entry-tag entry-tag-live" title="View Source on GitHub">
@@ -1009,12 +989,9 @@
             incident, backed by a real-time command portal for municipal security agencies.
           </p>
           <ul class="entry-bullets">
-            <li>Architected 10 serverless Supabase Edge Functions handling geofenced dispatching, automated guardian
-              matchmaking, and an automated false-alarm cancellation protocol.</li>
-            <li>Implemented 2D GIST bounding-box indexing in PostGIS, maintaining sub-15ms proximity query response
-              under simulated 5,000 requests/second load.</li>
-            <li>Built a 25+ screen cross-platform React Native application featuring background location telemetry and
-              Firebase Cloud Messaging (FCM) high-priority push dispatch.</li>
+            <li>Designed serverless Supabase functions for geofenced dispatch flows, guardian matching, and false-alarm cancellation workflows.</li>
+            <li>Designed PostGIS spatial queries using GIST indexing for location-based discovery.</li>
+            <li>Built a cross-platform React Native application with location-aware workflows and Firebase Cloud Messaging integration.</li>
             <li>Engineered an efficient serverless edge architecture maintaining minimal operating costs at scale, supported by a B2G licensing model that allows free public access for citizens.</li>
           </ul>
           <div class="entry-tags">
@@ -1050,9 +1027,9 @@
             15 seconds, countering context manipulation and synthetic disinformation through multi-source search triangulation.
           </p>
           <ul class="entry-bullets">
-            <li>Architected a proprietary 3-way search triangulation pipeline cross-referencing claim timeline origins, Tier-1 news coverage (Reuters, BBC), and authoritative fact-checker consensus (Snopes) to deliver transparent Verdict Cards in &lt;15 seconds.</li>
-            <li>Engineered an automated ingestion pipeline extracting metadata and auto-transcripts across YouTube, TikTok, Instagram, and Twitter/X to isolate single falsifiable claims without expensive video rendering.</li>
-            <li>Designed a deterministic SHA-256 digital fingerprint caching database ("Truth Index") mapping verified content hashes to minimize external API overhead and maintain ultra-lean operating costs (~$60/month).</li>
+            <li>Designed a source-comparison workflow that brings together claim context, reporting, and fact-checking references.</li>
+            <li>Designed an ingestion workflow for collecting public content metadata and available transcript text.</li>
+            <li>Designed a content-fingerprint cache to reduce repeated processing and keep source trails easier to inspect.</li>
             <li>Developed the client ecosystem comprising a responsive web application and a Manifest V3 Chrome Extension delivering calibrated Trust Scores (0–100) and auditable "Source Trail" evidence cards.</li>
           </ul>
           <div class="entry-tags">
@@ -1095,12 +1072,9 @@
             spoilage and eliminating exploitative middleman fees.
           </p>
           <ul class="entry-bullets">
-            <li>Designed an offline-first SQLite synchronization engine allowing farmers in rural belts with
-              intermittent 2G/3G connectivity to log crops, bids, and transactions seamlessly.</li>
-            <li>Created a conflict-free resolution queue reconciling offline orders upon network restoration without
-              transactional data loss.</li>
-            <li>Integrated automated SMS status fallbacks alongside Paystack escrow settlement to ensure verified
-              payment release upon physical delivery inspection.</li>
+            <li>Designed an offline-first SQLite workflow for recording marketplace activity when connectivity is intermittent.</li>
+            <li>Added a queued-sync approach for reconciling local changes after a connection returns.</li>
+            <li>Documented payment and notification integration points; live payment settlement and production operation are not claimed.</li>
             <li>Onboarded 150+ smallholder farmers across pilot agricultural clusters.</li>
           </ul>
           <div class="entry-tags">
@@ -1140,7 +1114,7 @@
             zero-latency client-side notifications.
           </p>
           <ul class="entry-bullets">
-            <li>Engineered a 100% client-side Progressive Web Application operating with zero backend hosting costs and zero server latency, supporting full offline execution via a cache-first Service Worker lifecycle.</li>
+            <li>Built a Progressive Web App with service-worker caching to support selected offline workflows.</li>
             <li>Architected a multi-tier alert engine integrating native OS push alerts (Web Notification API), algorithmic synthesized harmonic chime tones (Web Audio API), and visual in-app toast fallbacks.</li>
             <li>Built a continuous 1-second timetable evaluation scheduler that detects active lecture sessions, calculates real-time countdowns, and automatically dispatches advance alerts 15 minutes prior to class commencement.</li>
             <li>Constructed a live timetable administration and schedule simulation console with instant browser persistence via localStorage, enabling real-time venue relocations and session updates.</li>
@@ -1177,15 +1151,12 @@
             </a>
           </div>
           <p class="entry-desc">
-            High-performance digital commerce platform delivering editorial brand aesthetics, responsive catalog
-            browsing, and instant payment confirmation.
+            Responsive footwear storefront presenting products and a direct-to-WhatsApp enquiry flow.
           </p>
           <ul class="entry-bullets">
-            <li>Engineered a headless Next.js frontend with server-side rendering, achieving sub-1.2s Largest Contentful
-              Paint (LCP) and 99/100 Lighthouse performance score.</li>
-            <li>Implemented secure Paystack webhook handlers with HMAC SHA512 signature verification to prevent payment
-              spoofing and duplicate cart processing.</li>
-            <li>Constructed an administrative inventory management dashboard with live stock depletion alerts.</li>
+            <li>Built a lightweight Next.js storefront interface and a direct-to-WhatsApp order enquiry flow.</li>
+            <li>Documented a payment integration workflow; verify server-side signature checks and idempotency against the actual deployed implementation before describing it as production-ready.</li>
+            <li>Implemented product presentation and customer enquiry flows for the storefront.</li>
           </ul>
           <div class="entry-tags">
             <a href="https://arrmanfootware.netlify.app/" target="_blank" rel="noopener noreferrer" class="entry-tag entry-tag-live" title="Open Arrman Footwears in new tab">
@@ -1196,94 +1167,6 @@
             <span class="entry-tag">TypeScript</span>
             <span class="entry-tag">Paystack</span>
             <span class="entry-tag">Tailored CSS</span>
-          </div>
-        </div>
-
-        <!-- Project 7: Solana Autonomous Breakout Sniper & Copy-Trading Engine -->
-        <div class="entry-item">
-          <div class="entry-header">
-            <h3 class="entry-title">Solana Breakout Sniper &amp; Copy-Trading Engine</h3>
-            <span class="entry-role">Lead Systems Architect &amp; Quantitative Engineer</span>
-          </div>
-          <div class="entry-meta">
-            <span>Autonomous Web3 Trading Engine · Fastify, Prisma &amp; AES-256 Custody · 2024 to Present</span>
-            <span>·</span>
-            <a href="https://github.com/babzin/solanabot" target="_blank" rel="noopener noreferrer" class="entry-meta-link" title="Open SolanaBot GitHub Repository">
-              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              github.com/babzin/solanabot
-            </a>
-          </div>
-          <p class="entry-desc">
-            High-speed autonomous Solana breakout radar, security audit gate, and copy-trading execution engine replicating
-            real-time discovery channels with sub-second latency and ultra-low bandwidth VPS optimization (&lt; 2.6 GB/mo).
-          </p>
-          <ul class="entry-bullets">
-            <li>Engineered an automated 24/7 channel ingestion pipeline scraping trending token alerts every 25 seconds with
-              state-persisted incremental post tracking, keeping data transfer under free-tier VPS limits.</li>
-            <li>Implemented an automated rug &amp; security audit gate verifying revoked mint/freeze authorities, 100% LP
-              burn/lock status, top-20 holder concentration, and developer allocation caps (&lt;3%).</li>
-            <li>Constructed a multi-user non-custodial copy-trading engine with dedicated burner keypairs encrypted via
-              AES-256-GCM, configurable trade volumes ($10–$50), and non-custodial SOL withdrawals.</li>
-            <li>Formulated an autonomous paper-trading simulator featuring an "Infinite Trend Rider" exit model that
-              recovers 100% initial capital at 2X (+100%) and lets remaining tokens ride 5X–50X+ expansion.</li>
-            <li>Architected a Fastify REST API with Server-Sent Events (SSE) live push stream backed by a zero-downtime
-              dual-layer store (PostgreSQL/Prisma + atomic local disk JSON fallback) ensuring 100% uptime.</li>
-          </ul>
-          <div class="entry-tags">
-            <a href="https://github.com/babzin/solanabot" target="_blank" rel="noopener noreferrer" class="entry-tag entry-tag-live" title="View Source on GitHub">
-              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-              GitHub: babzin/solanabot
-            </a>
-            <span class="entry-tag">TypeScript</span>
-            <span class="entry-tag">Node.js</span>
-            <span class="entry-tag">Solana Web3.js</span>
-            <span class="entry-tag">Fastify</span>
-            <span class="entry-tag">Prisma / PostgreSQL</span>
-            <span class="entry-tag">AES-256-GCM</span>
-            <span class="entry-tag">Server-Sent Events</span>
-            <span class="entry-tag">Telegram Bot API</span>
-          </div>
-        </div>
-
-        <!-- Project 8: Quantitative Algorithmic EAs -->
-        <div class="entry-item">
-          <div class="entry-header">
-            <h3 class="entry-title">Quantitative Algorithmic Systems Suite (MQL5)</h3>
-            <span class="entry-role">Quantitative Systems Engineer</span>
-          </div>
-          <div class="entry-meta">
-            <span>MetaTrader 5 Algorithmic Bots · 10+ EAs &amp; Indicators · 2022 to Present</span>
-            <span>·</span>
-            <a href="https://github.com/babzin/EA-BOT" target="_blank" rel="noopener noreferrer" class="entry-meta-link" title="Open EA-BOT GitHub Repository">
-              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              github.com/babzin/EA-BOT
-            </a>
-          </div>
-          <p class="entry-desc">
-            Suite of production algorithmic trading engines developed for institutional FX and commodities markets,
-            driven by strict risk mathematics and automated order flow confluences.
-          </p>
-          <ul class="entry-bullets">
-            <li><strong>SMC Institutional Footprint EA:</strong> Automates order block detection, liquidity sweeps, and
-              Fair Value Gaps (FVG) with dynamic 1.5% maximum position risk caps and multi-lot partial take-profits.
-            </li>
-            <li><strong>Session VWAP Dynamic Scalper:</strong> Exploits intraday mean-reversion around Volume Weighted
-              Average Price (VWAP) across standard deviation bands (1σ, 2σ, 3σ) with ATR volatility stops.</li>
-            <li><strong>Consolidated Momentum Breakout EA:</strong> Captures structural expansion following protracted
-              range compression via ATR-normalized trailing stop management.</li>
-            <li><strong>Ichimoku Cloud Trend Rider:</strong> Multi-timeframe trend-following algorithm confirming
-              entries via Kumo twist dynamics and Chikou Span momentum filtering.</li>
-          </ul>
-          <div class="entry-tags">
-            <a href="https://github.com/babzin/EA-BOT" target="_blank" rel="noopener noreferrer" class="entry-tag entry-tag-live" title="View Source on GitHub">
-              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-              GitHub: babzin/EA-BOT
-            </a>
-            <span class="entry-tag">MQL5</span>
-            <span class="entry-tag">MetaTrader 5</span>
-            <span class="entry-tag">Quantitative Modeling</span>
-            <span class="entry-tag">Risk Management</span>
-            <span class="entry-tag">Backtesting</span>
           </div>
         </div>
 
@@ -1494,12 +1377,6 @@
             <p>Serverless Edge Functions, high-availability data replication, asynchronous queues, and efficient, low-overhead scaling architecture.</p>
           </div>
           <div class="spec-item">
-            <strong>Quantitative Modeling &amp; Algorithmic Systems</strong>
-            <span class="spec-school">Applied in: Corporate Finance Institute &amp; MQL5</span>
-            <p>Algorithmic order execution, liquidity sweeps, multi-buffer indicator caching, and drawdown risk caps.
-            </p>
-          </div>
-          <div class="spec-item">
             <strong>Relational Databases &amp; System Architecture</strong>
             <span class="spec-school">Applied in: freeCodeCamp (Online School)</span>
             <p>Database indexing, ACID transaction guarantees, spatial PostGIS queries, and clean full-stack
@@ -1520,7 +1397,7 @@
           <div class="spec-item">
             <strong>Availability &amp; Roles</strong>
             <span class="spec-school">Engineering &amp; Web3 Ecosystem</span>
-            <p>Available for Full-Stack/Quant Engineering Contracts, Ambassador Programs, Community &amp; Content Contributor Roles, Creative Collabs, Working Groups, and Web3 Launch Projects.</p>
+            <p>Open to mentorship, learning opportunities, and collaborative projects.</p>
           </div>
         </div>
       </section>
@@ -1534,245 +1411,7 @@
     </article>
   </main>
 
-  <script>
-    // ─── Theme Synchronization with Portfolio ───
-    (function () {
-      const htmlEl = document.documentElement;
-      const themeToggleBtn = document.getElementById('themeToggleBtn');
-      const themeLabel = document.getElementById('themeLabel');
-
-      function applyTheme(theme) {
-        htmlEl.setAttribute('data-theme', theme);
-        if (themeLabel) themeLabel.textContent = (theme === 'dark') ? 'Dark' : 'Light';
-        try { localStorage.setItem('babs_theme', theme); } catch (e) { }
-      }
-
-      const savedTheme = (function () {
-        try { return localStorage.getItem('babs_theme'); } catch (e) { return null; }
-      })() || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-
-      applyTheme(savedTheme);
-
-      if (themeToggleBtn) {
-        themeToggleBtn.addEventListener('click', function () {
-          const current = htmlEl.getAttribute('data-theme') || 'light';
-          applyTheme(current === 'dark' ? 'light' : 'dark');
-        });
-      }
-    })();
-
-    // ─── Direct PDF Download with Fallback ───
-    const downloadPdfLink = document.getElementById('downloadPdfLink');
-    if (downloadPdfLink) {
-      downloadPdfLink.addEventListener('click', function (e) {
-        // Let native link download occur; if failed, trigger print
-        setTimeout(() => {
-          // If window hasn't navigated/downloaded, keep ready
-        }, 300);
-      });
-    }
-
-    // ─── Print / Browser Save as PDF ───
-    const printPdfBtn = document.getElementById('printPdfBtn');
-    if (printPdfBtn) {
-      printPdfBtn.addEventListener('click', function () {
-        window.print();
-      });
-    }
-
-    // ─── Return to Portfolio Navigation Safe Guard ───
-    const returnLink = document.getElementById('returnPortfolioLink');
-    if (returnLink) {
-      // If running via file protocol or direct my portfolio.html, adapt gracefully
-      if (window.location.protocol === 'file:' && window.location.pathname.includes('portfolio')) {
-        returnLink.href = 'index.html';
-      }
-    }
-
-    // ─── Download Plain Text CV (.txt) ───
-    document.getElementById('downloadTxtBtn').addEventListener('click', function () {
-      const cvText = `AHMED BABA AHMED (BABS | @unholy_bot)
-Full-Stack Software Engineer | Quantitative Developer | Web3 Storyteller & Designer
-Lagos, Nigeria (Remote) | hammedbaba963@gmail.com | +234 706 661 8110
-GitHub: https://github.com/babzin | X: https://x.com/unholy_bot | Telegram: Just_Babs | Discord: just_babs
-Portfolio: Ahmed Baba Ahmed (Babs) Software Engineering
-
-================================================================================
-EXECUTIVE SUMMARY
-================================================================================
-Full-stack software engineer and quantitative developer with 4+ years of experience designing and deploying production software systems. Specializes in offline-first mobile architectures (SQLite data synchronization), scalable serverless backends (Supabase Edge Functions and PostGIS geospatial indexing), and algorithmic trading systems (MQL5). Experienced in taking systems from requirements analysis to production deployment with automated testing, CI/CD pipelines, and regulatory data compliance (NDPR).
-
-Alongside engineering, operates across Web3 as Babs (@unholy_bot) — a thread writer, community builder, and minimalist designer specializing in high-impact storytelling that bridges technical depth with cultural relevance across DeFi, social, AI, and ZK ecosystems, combining strategic thinking with visual clarity and consistent execution.
-
-================================================================================
-CORE TECHNICAL & CREATIVE COMPETENCIES
-================================================================================
-- Languages: TypeScript, JavaScript (ESNext), Python, MQL5, SQL, HTML5, CSS3
-- Frontend & Mobile: React 19, Next.js 15, Three.js (WebGL 3D), MapLibre GL JS, React Native, Expo, PWA, Service Workers
-- Backend & Cloud: Node.js, Express, Fastify, Prisma ORM, PostgreSQL 16, PostGIS 3.4 (Geodesic & 2D GIST), PgBouncer, Supabase, Edge Functions, Server-Sent Events (SSE), SQLite, Redis, REST & GeoJSON APIs
-- Data Science & Analysis: Python, Pandas, NumPy, Matplotlib, Seaborn, Exploratory Data Analysis (EDA), Statistical Modeling
-- Quantitative Finance & Web3: Solana Web3.js, MetaTrader 5 (MT5), Algorithmic EAs, Breakout Snipers, On-Chain Rug Auditing, Order Flow Liquidity Sweeps, VWAP Mean Reversion, Risk Modeling
-- DevOps & Security: Git, GitHub Actions CI/CD, Docker, Caddy (TLS 1.3), Vitest, Modular Monoliths, STRIDE Threat Modeling, AES-256-GCM, Non-Custodial Key Custody, CSP, RLS, NDPR Compliance
-- Web3 Content & Community: Thread & Long-Form Writing (Explainers, Threads, Yaps), Minimalist Clean Design (Graphics, Carousels, Brand Kits), Meme-Driven Community Yapping, Community Engagement & Onboarding, Brand Voice & Messaging Strategy, Cross-Narrative Campaigns & Seasonal Drops, ZK/DeFi/AI Native Messaging
-- Design & Ecosystem Tools: Figma, CorelDRAW, Photoshop, Google Docs, Twitter (X), Discord, Telegram
-
-================================================================================
-FEATURED PRODUCTION SYSTEMS & ENGINEERING EXPERIENCE
-================================================================================
-1. SENTRA: GEOSPATIAL SECURITY INTELLIGENCE & EMERGENCY PREPAREDNESS (Lead Systems Architect & Full-Stack Engineer)
-   GitHub: https://github.com/babzin/SENTRA
-   Enterprise Geospatial Modular Monolith | Next.js 15, Three.js WebGL & PostGIS | 2026
-   - Architected an enterprise modular monolith using Next.js 15 (React 19), TypeScript (Strict), PostgreSQL 16 + PostGIS 3.4, and PgBouncer connection pooling supporting 500+ concurrent requests on a single VPS footprint.
-   - Engineered a procedural Three.js WebGL 3D digital twin engine converting 2D floor plans into interactive volumetric models in <15ms (<150KB payload) with exploded vertical floor stacks and luminous 3D evacuation ribbons at 60 FPS.
-   - Constructed deterministic egress pathfinding routing occupants to muster zones with automated blocked-exit detouring and automatic fallback to 120-minute reinforced fire refuge bays.
-   - Implemented geodesic k-NN spatial lookup (<50ms) locating critical trauma centers, police hubs, and emergency resources, alongside multi-criteria pedestrian routing factoring illumination ratings and active hazards.
-   - Built real-time crowd density telemetry (p/m2) triggering automated critical surge alerts (>=4.0 p/m2), one-touch SOS distress activation with a 5-second abort window, and offline life-safety GSM SMS emergency fallback.
-   - Passed 263/263 Vitest automated tests; verified for 10,000 DAU scale with empirical throughput of 18,328 req/s on bounding-box spatial queries (1.05ms p50) and zero memory leaks.
-   - Tech: Next.js 15, React 19, TypeScript, Three.js (WebGL), MapLibre GL, PostgreSQL 16, PostGIS 3.4, PgBouncer, PWA, Vitest.
-
-2. ZENCA: PROXIMITY GUARDIAN NETWORK (Sole Architect & Technical Founder)
-   GitHub: https://github.com/babzin/zenca
-   Emergency SOS Network | Mobile App & Agency Portal | 2023 to Present
-   - Architected 10 serverless Supabase Edge Functions handling geofenced dispatching, automated guardian matchmaking, and an automated false-alarm cancellation protocol.
-   - Implemented 2D GIST bounding-box indexing in PostGIS, maintaining sub-15ms proximity query response under simulated 5,000 req/sec load.
-   - Built a 25+ screen cross-platform React Native application featuring background location telemetry and Firebase Cloud Messaging (FCM).
-   - Engineered an efficient serverless edge architecture maintaining minimal operating costs at scale, supported by a B2G licensing model that allows free public access for citizens.
-   - Tech: React Native, Supabase, PostGIS, TypeScript, FCM, Edge Functions.
-
-3. QUNDAR: AUTOMATED DIGITAL VERIFICATION & TRUTH INDEX (Technical Founder & Lead Systems Architect)
-   GitHub: https://github.com/babzin/qundar
-   Automated Fact-Checking Engine | Chrome Extension & Web Platform | 2026 to Present
-   - Architected a proprietary 3-way search triangulation pipeline cross-referencing claim timeline origins, Tier-1 news coverage (Reuters, BBC), and authoritative fact-checker consensus (Snopes) to deliver transparent Verdict Cards in <15 seconds.
-   - Engineered an automated ingestion pipeline extracting metadata and auto-transcripts across YouTube, TikTok, Instagram, and Twitter/X to isolate single falsifiable claims without expensive video rendering.
-   - Designed a deterministic SHA-256 digital fingerprint caching database ("Truth Index") mapping verified content hashes to minimize external API overhead and maintain ultra-lean operating costs (~$60/month).
-   - Developed the client ecosystem comprising a responsive web application and a Manifest V3 Chrome Extension delivering calibrated Trust Scores (0-100) and auditable "Source Trail" evidence cards.
-   - Tech: TypeScript, Node.js, Next.js, Chrome Extension (MV3), Search Triangulation, SHA-256 Hashing, Edge Architecture.
-
-4. NOJOAGORA: "FROM SOIL TO SALE" (Lead Systems Architect & Developer)
-   Live Platform: https://nojoagora.netlify.app/ | GitHub: https://github.com/babzin/NojoAgora
-   Agritech B2B Marketplace | Offline-First Architecture | 2024 to Present
-   - Designed an offline-first SQLite synchronization engine allowing farmers in rural belts with intermittent 2G/3G connectivity to log crops, bids, and transactions seamlessly.
-   - Created a conflict-free resolution queue reconciling offline orders upon network restoration without transactional data loss.
-   - Integrated automated SMS status fallbacks alongside Paystack escrow settlement to ensure verified payment release upon physical delivery inspection.
-   - Tech: React Native, Node.js, SQLite Sync, Paystack Escrow, SMS Gateway.
-
-5. NILEST: REAL-TIME LECTURE ALERT & TIMETABLE PWA (Lead Systems Architect & Front-End Engineer)
-   GitHub: https://github.com/babzin/leather-research-timetable-alarm
-   Institutional Progressive Web App | Web Audio & Web Notification APIs | 2024 to 2025
-   - Architected a 100% client-side Progressive Web Application (PWA) delivering real-time lecture notifications and schedule tracking for the Computer Science Department without external backend server costs.
-   - Engineered a multi-tier notification engine integrating native OS push alerts (Web Notification API), algorithmic synthesized harmonic chime tones (Web Audio API), and in-app toast fallbacks.
-   - Built a 1-second continuous timetable evaluation scheduler detecting active sessions, computing countdowns, and triggering automatic 15-minute advance alerts.
-   - Implemented a cache-first Service Worker lifecycle ensuring full offline functionality and home-screen installation on mobile and desktop devices.
-   - Constructed a live timetable modification and schedule simulation console with instant browser persistence via localStorage.
-   - Tech: JavaScript (ES6+), HTML5, CSS3 Custom Properties, Web Notification API, Web Audio API, Service Workers (PWA), LocalStorage.
-
-6. ARRMAN: LUXURY STREETWEAR PLATFORM (Lead Full-Stack Developer)
-   Live Storefront: https://arrmanfootware.netlify.app/
-   Headless E-Commerce | Next.js & Secure Checkout | 2024
-   - Engineered a headless Next.js frontend with server-side rendering, achieving sub-1.2s Largest Contentful Paint (LCP) and 99/100 Lighthouse performance score.
-   - Implemented secure Paystack webhook handlers with HMAC SHA512 signature verification to prevent payment spoofing and duplicate cart processing.
-   - Constructed an administrative inventory management dashboard with live stock depletion alerts.
-   - Tech: Next.js, TypeScript, Paystack, Tailored CSS.
-
-7. SOLANA AUTONOMOUS BREAKOUT SNIPER & COPY-TRADING ENGINE (Lead Systems Architect & Quantitative Engineer)
-   GitHub: https://github.com/babzin/solanabot
-   Autonomous Solana Web3 Engine | Fastify, Prisma & AES-256 Custody | 2024 to Present
-   - Engineered an automated 24/7 channel ingestion pipeline scraping trending token alerts every 25 seconds with state-persisted incremental post tracking (< 2.6 GB/month VPS bandwidth).
-   - Implemented an automated rug & security audit gate verifying revoked mint/freeze authorities, 100% LP burn/lock status, top-20 holder concentration, and dev allocation caps (<3%).
-   - Constructed a multi-user non-custodial copy-trading engine with dedicated burner keypairs encrypted via AES-256-GCM, configurable trade volumes ($10-$50), and instant non-custodial SOL withdrawals.
-   - Formulated an autonomous paper-trading simulator featuring an "Infinite Trend Rider" exit model that recovers 100% initial capital at 2X (+100%) and lets remaining tokens ride 5X-50X+ expansion.
-   - Architected a Fastify REST API with Server-Sent Events (SSE) live push stream backed by a zero-downtime dual-layer store (PostgreSQL/Prisma + atomic local disk JSON fallback) ensuring 100% uptime.
-   - Tech: TypeScript, Node.js, Solana Web3.js, Fastify, Prisma, PostgreSQL, AES-256-GCM, Server-Sent Events, Telegram Bot API.
-
-8. QUANTITATIVE ALGORITHMIC SYSTEMS SUITE (Quantitative Systems Engineer)
-   GitHub: https://github.com/babzin/EA-BOT
-   MetaTrader 5 Algorithmic Bots | 10+ EAs & Indicators | 2022 to Present
-   - SMC Institutional Footprint EA: Automates order block detection, liquidity sweeps, and Fair Value Gaps (FVG) with dynamic 1.5% maximum position risk caps and multi-lot partial take-profits.
-   - Session VWAP Dynamic Scalper: Exploits intraday mean-reversion around Volume Weighted Average Price (VWAP) across standard deviation bands (1s, 2s, 3s) with ATR volatility stops.
-   - Consolidated Momentum Breakout EA: Captures structural expansion following protracted range compression via ATR-normalized trailing stop management.
-   - Ichimoku Cloud Trend Rider: Multi-timeframe trend-following algorithm confirming entries via Kumo twist dynamics and Chikou Span momentum filtering.
-   - Tech: MQL5, MetaTrader 5, Quantitative Modeling, Risk Management, Backtesting.
-
-9. RETAIL SALES ANALYSIS & CUSTOMER INTELLIGENCE (Data Analyst & Developer)
-   GitHub: https://github.com/babzin/retail-sale-analysis
-   Exploratory Data Analysis & Statistical Modeling | Python, Pandas & Seaborn | 2026
-   - Constructed a multi-stage data wrangling pipeline using Pandas and NumPy, normalizing transactional and payment records across branch locations.
-   - Conducted exploratory analysis across customer cohorts, quantifying the statistical relationship between promotional discount depth and net profit margins.
-   - Developed diagnostic visual dashboards in Matplotlib and Seaborn communicating regional sales distributions, basket-size velocity, and payment gateway conversion rates.
-   - Published a reproducible analysis repository demonstrating applied methodology from the Codar Africa Data Analysis certification.
-   - Tech: Python, Pandas, NumPy, Matplotlib, Seaborn, Exploratory Data Analysis, Statistical Modeling.
-
-================================================================================
-WEB3 STORYTELLING, DESIGN & COMMUNITY EXPERIENCE (@unholy_bot)
-================================================================================
-1. ZEUS NETWORK (@ZeusNetworkHQ) — Content Strategist & Community Storyteller
-   - Turned complex network updates into clear, digestible threads.
-   - Designed campaigns around product launches.
-   - Educated the community on staking, validator roles, and product phases.
-
-2. DOUBLEZERO (@Doublezero) — Designer & Yap Specialist
-   - Created bold and clean yaps & visuals that matched the project's identity.
-   - Delivered consistent content on zkSocial and app usage.
-   - Supported product launch content with narratives that cut through noise.
-
-3. DIROL PROTOCOL (@DirolProtocol) — DeFi Content Writer & Community Voice
-   - Wrote explainers on long/short farming and liquid staking.
-   - Produced modular DeFi breakdowns with visual support.
-   - Helped shape voice during growth season on Monad.
-
-4. PERENA (@Perena__) — Creative Content Contributor
-   - Produced content targeted at freelancers and builders.
-   - Ran ghost yaps, weekend check-ins, and onboarding messaging.
-   - Maintained brand tone with warm, smart, and punchy style.
-
-5. ARCIUM (@ArciumHQ) — ZK Writer & Concept Collaborator
-   - Supported technical writing and educational narrative.
-   - Contributed to the early tone of privacy-based content.
-   - Wrote focused content around decentralized compute.
-
-6. SHOGUN (@gundotfun) — Content Contributor & Meme Style
-   - Drove narrative with comic-style and lore-based yaps.
-   - Created gamified threads and fun tone assets.
-   - Maintained visual rhythm for engagement boosts.
-
-================================================================================
-ACADEMIC FOUNDATION & VERIFIED CREDENTIALS
-================================================================================
-- B.Sc. in Computer Science | Ahmadu Bello University (ABU), Zaria, Kaduna State, Nigeria
-  Classification: Third Class Honours
-  Undergraduate academic foundation covering computational theory, programming paradigms, relational database normalization, operating systems, and network communication.
-
-- Certificate in Data Analysis | Codar (Codar Africa) Online Tech Academy
-  Certificate ID: 17720625981YQ | Issue Date: 18.06.2026
-  Awarded for outstanding performance in the Data Analysis Program. Mastered exploratory data analysis, statistical model validation, data pipeline processing, and reporting.
-
-- Specialized Online School Credentials:
-  * Backend Engineering & Distributed Systems: AltSchool Africa (Online School)
-  * Cloud Native & Serverless Infrastructure: Udacity (Online School)
-  * Quantitative Modeling & Algorithmic Systems: Corporate Finance Institute & MQL5 (Online School)
-  * Relational Databases & System Architecture: freeCodeCamp (Online School)
-
-================================================================================
-PERSONAL ATTRIBUTES & AVAILABILITY
-================================================================================
-- Attributes: Fast learner & reliable executor | Culturally in-tune with Web3 | Highly independent and creative | Loves shipping consistently & iterating on feedback
-- Available For: Engineering Contracts, Ambassador Programs, Community & Content Contributor Roles, Creative Collabs, Working Groups, and Web3 Launch Projects
-
-================================================================================
-Contact: hammedbaba963@gmail.com | +234 706 661 8110 | X: @unholy_bot | TG: Just_Babs | Discord: just_babs | Lagos, Nigeria (Remote)
-`;
-
-      const blob = new Blob([cvText], { type: 'text/plain;charset=utf-8' });
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement('a');
-      link.href = url;
-      link.download = 'Ahmed_Baba_Ahmed_CV.txt';
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      URL.revokeObjectURL(url);
-    });
-  </script>
+  <script src="assets/js/cv.js" defer></script>
 </body>
 
 </html>
