@@ -208,7 +208,7 @@
           subsystem: "Escrow State Machine",
           discipline: "Concurrency Verification",
           caseLabel: "Illustrative workflow · Concurrent Escrow Transaction Invariants",
-          prompt: "Generate a deterministic concurrency test spinning up 100 parallel workers attempting to debit a single balance of $500 simultaneously.",
+          prompt: "Design tests for concurrent updates to a shared record. Define expected invariants, retries, rollback behaviour, and duplicate-request handling.",
           outputLang: "TypeScript / Vitest",
           outputCode: "import { describe, it, expect } from 'vitest';\n\ndescribe('Escrow Account Invariant Tests', () => {\n  it('must prevent balance overdraft under 100 simultaneous concurrent debits', async () => {\n    const accountId = await createTestAccount(500);\n    const promises = Array.from({ length: 100 }, () =>\n      attemptDebit(accountId, 100)\n    );\n    \n    const results = await Promise.allSettled(promises);\n    const successfulDebits = results.filter(r => r.status === 'fulfilled');\n    \n    expect(successfulDebits.length).toBe(5); // 5 * 100 = 500\n    const finalBalance = await getAccountBalance(accountId);\n    expect(finalBalance).toBe(0);\n  });\n});",
           impactTitle: "Illustrative engineering considerations",
