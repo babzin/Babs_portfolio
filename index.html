@@ -2890,7 +2890,7 @@
       <!-- Controls Cluster -->
       <div class="nav-actions">
         <!-- Theme Toggle (Light / Dark) -->
-        <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Light and Dark Theme" title="Toggle theme">
+        <button type="button" id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Light and Dark Theme" title="Toggle theme">
           <svg class="theme-icon sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="5"></circle>
@@ -2911,7 +2911,7 @@
         </button>
 
         <!-- Mobile Hamburger Toggle -->
-        <button id="menuToggle" class="hamburger-btn" aria-label="Toggle Navigation Menu">
+        <button type="button" id="menuToggle" class="hamburger-btn" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobileMenu">
           <span class="bar"></span>
           <span class="bar"></span>
           <span class="bar"></span>
@@ -2934,7 +2934,7 @@
       </ul>
       <div class="mobile-theme-row">
         <span class="mobile-theme-text">Theme</span>
-        <button id="mobileThemeToggle" class="theme-toggle-btn" aria-label="Toggle theme">
+        <button type="button" id="mobileThemeToggle" class="theme-toggle-btn" aria-label="Toggle theme">
           <svg class="theme-icon sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="5"></circle>
@@ -2979,10 +2979,10 @@
                   <div class="hero-portrait-meta">
                     <span class="hero-portrait-loc">
                       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                      Lagos, Nigeria (Remote)
+                      Nigeria · Remote
                     </span>
                     <span class="hero-portrait-status">
-                      <span class="status-dot"></span> @unholy_bot
+                      <span class="status-dot"></span> @Saintbabz
                     </span>
                   </div>
                 </div>
@@ -2994,13 +2994,13 @@
         <div class="hero-grid">
           <div>
             <p class="hero-lede">
-              Full-stack software developer based in Nigeria, building web and mobile applications, backend APIs, and data-driven tools. Also writes about technical products and contributes to Web3 storytelling, design, and community work as <a href="https://x.com/unholy_bot" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline; text-underline-offset: 3px;">@unholy_bot</a>.
+              Full-stack software engineer based in Nigeria, building web and mobile applications, backend APIs, and data-driven tools. Also writes about technical products and contributes to Web3 storytelling, design, and community work as <a href="https://x.com/Saintbabz" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline; text-underline-offset: 3px;">@Saintbabz</a>.
             </p>
           </div>
           <div class="hero-actions">
             <a href="#work" class="btn btn-primary">Explore Case Studies</a>
             <a href="cv.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-trigger-btn" id="heroCvBtn">View &amp; Download CV &nearr;</a>
-            <button class="btn btn-secondary" id="heroCopyEmail">Copy Direct Email</button>
+            <button type="button" class="btn btn-secondary" id="heroCopyEmail">Copy Direct Email</button>
           </div>
         </div>
 
@@ -3055,9 +3055,9 @@
 
         <!-- Project Filter Bar -->
         <div class="filter-bar" id="projectFilterBar">
-          <button class="filter-btn active" data-filter="all">All Projects (7)</button>
-          <button class="filter-btn" data-filter="product">Mobile &amp; Product Work (3)</button>
-          <button class="filter-btn" data-filter="system">Systems &amp; Data (4)</button>
+          <button type="button" class="filter-btn active" data-filter="all">All Projects (7)</button>
+          <button type="button" class="filter-btn" data-filter="product">Mobile &amp; Product Work (3)</button>
+          <button type="button" class="filter-btn" data-filter="system">Systems &amp; Data (4)</button>
           </div>
 
         <!-- Projects Grid -->
@@ -3075,8 +3075,7 @@
                 </a>
               </div>
               <h3>Zenca: Proximity Guardian Network</h3>
-              <p class="summary-text">A community emergency response network dispatching verified nearby responders within 500 meters,
-                backed by a real-time agency dispatch portal.</p>
+              <p class="summary-text">A location-aware community emergency-response platform with a mobile application and an agency-facing incident management portal.</p>
               <div class="expand-action">
                 <span class="text"></span>
                 <span class="arrow">▾</span>
@@ -3098,8 +3097,7 @@
               </ul>
 
               <h4>Outcome &amp; Business Model</h4>
-              <p>Engineered an efficient serverless edge architecture maintaining minimal operating costs at scale, supported
-                by a B2G licensing model that allows free public access for citizens.</p>
+              <p>Designed a serverless architecture for location-aware incident workflows, with a potential business-to-government licensing model.</p>
 
               <div class="project-card-actions">
                 <a href="https://github.com/babzin/zenca" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-github-btn" title="View Source on GitHub">
@@ -3125,14 +3123,14 @@
             <summary>
               <div class="badge-row">
                 <span class="cat-tag">AI Verification · Truth Index Platform</span>
-                <span class="highlight-pill">&lt;15s Triangulation SLA</span>
+                <span class="highlight-pill">Multi-Source Claim Verification</span>
                 <a href="https://github.com/babzin/qundar" target="_blank" rel="noopener noreferrer" class="live-pill"  title="View Source on GitHub">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                   GitHub ↗
                 </a>
               </div>
               <h3>Qundar: Automated Digital Verification &amp; Truth Index</h3>
-              <p class="summary-text">An AI-powered verification engine and Chrome extension that validates social media claims in under 15 seconds via 3-way search triangulation and digital fingerprint caching.</p>
+              <p class="summary-text">A claim-verification platform combining multi-source research, content fingerprinting, and a browser extension to make evidence easier to inspect.</p>
               <div class="expand-action">
                 <span class="text"></span>
                 <span class="arrow">▾</span>
@@ -3145,14 +3143,14 @@
               <h4>My Contribution</h4>
               <ul>
                 <li>Technical Founder &amp; Architect: Formulated technical specifications, architecture designs, and core data schemas.</li>
-                <li>Engineered a proprietary 3-way search triangulation pipeline cross-referencing claim origin timelines, Tier-1 news coverage (Reuters, BBC), and authoritative fact-checking databases (Snopes, PolitiFact) to generate verifiable verdicts in &lt;15 seconds.</li>
-                <li>Built automated scraper and transcript extraction routines for social platforms (YouTube, TikTok, Instagram, Twitter/X) that isolate single falsifiable claims without heavy video frame compute.</li>
-                <li>Designed a deterministic SHA-256 digital fingerprint caching database ("Truth Index") mapping verified claim hashes to minimize external API roundtrips and enable sub-$60/month operational costs.</li>
-                <li>Developed a Manifest V3 Chrome Extension and responsive web interface presenting users with actionable "Verdict Cards", calibrated Trust Scores (0–100), and auditable "Source Trail" evidence cards.</li>
+                <li>Designed a multi-source verification workflow that compares claim context with reporting and fact-checking references.</li>
+                <li>Designed ingestion workflows for publicly available content metadata and transcript text where available.</li>
+                <li>Designed a SHA-256 fingerprint-based cache to identify repeated claims and reduce redundant processing.</li>
+                <li>Developed a Manifest V3 Chrome Extension and responsive web interface presenting users with actionable "Verdict Cards", Trust Scores (0–100), and auditable "Source Trail" evidence cards.</li>
               </ul>
 
               <h4>Outcome &amp; Architecture</h4>
-              <p>Delivered a sub-15 second verification pipeline with transparent evidence trails, engineered on an ultra-lean serverless edge stack designed to scale to 500,000+ cached truth records with minimal operating overhead.</p>
+              <p>Designed an end-to-end verification workflow with transparent source trails, supported by a responsive web interface and a Manifest V3 browser extension.</p>
 
               <div class="project-card-actions">
                 <a href="https://github.com/babzin/qundar" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-github-btn" title="View Source on GitHub">
@@ -3179,7 +3177,7 @@
             <summary>
               <div class="badge-row">
                 <span class="cat-tag">Agritech · Offline-First Marketplace</span>
-                <span class="highlight-pill">150+ Farmers Onboarded</span>
+                <span class="highlight-pill">Offline-First Agritech Marketplace</span>
                 <a href="https://nojoagora.netlify.app/" target="_blank" rel="noopener noreferrer" class="live-pill"  title="Open live platform">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
                   Live Platform ↗
@@ -3190,8 +3188,7 @@
                 </a>
               </div>
               <h3>NojoAgora: "From Soil to Sale"</h3>
-              <p class="summary-text">An offline-first agricultural marketplace connecting smallholder farmers directly with
-                wholesale buyers, reducing post-harvest losses and intermediary costs.</p>
+              <p class="summary-text">An offline-first agricultural marketplace designed to connect smallholder farmers with produce wholesalers through listing and enquiry workflows.</p>
               <div class="expand-action">
                 <span class="text"></span>
                 <span class="arrow">▾</span>
@@ -3208,12 +3205,12 @@
                 <li>Lead Architect &amp; Strategist: Formulated technical specifications, economic model, and product roadmap.</li>
                 <li>Engineered an offline-first data sync engine using local SQLite storage and deterministic conflict resolution to
                   queue bids and transactions during network outages.</li>
-                <li>Integrated Paystack escrow payment workflows to guarantee secure settlements between buyers and sellers.</li>
+                <li>Designed the proposed Paystack payment workflow for future buyer-seller transactions; live escrow settlement is not claimed.</li>
                 <li>Implemented data handling and privacy policies adhering to NDPR guidelines.</li>
               </ul>
 
               <h4>Outcome</h4>
-              <p>Onboarded 150+ farmers and secured 30 wholesale buyer letters of intent across three agricultural pilot regions.</p>
+              <p>Designed the marketplace to help smallholder farmers present produce listings and connect with wholesale buyers, with offline-first workflows for areas with unreliable connectivity.</p>
 
               <div class="project-card-actions">
                 <a href="https://nojoagora.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-live-btn" title="Open NojoAgora in new tab">
@@ -3242,7 +3239,7 @@
           <details class="project-card" data-category="system" data-cat="system">
             <summary>
               <div class="badge-row">
-                <span class="cat-tag">Enterprise Geospatial · Digital Twin Platform</span>
+                <span class="cat-tag">Geospatial Safety Prototype · Digital Twin Platform</span>
                 <span class="highlight-pill">Geospatial safety &amp; digital twin prototype</span>
                 <a href="https://github.com/babzin/SENTRA" target="_blank" rel="noopener noreferrer" class="live-pill"  title="View Source on GitHub">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
@@ -3250,7 +3247,7 @@
                 </a>
               </div>
               <h3>SENTRA: Geospatial Security Intelligence &amp; Emergency Preparedness</h3>
-              <p class="summary-text">An enterprise modular monolith integrating Next.js 15, MapLibre GL, procedural Three.js WebGL digital twins, and PostGIS for real-time facility egress, crowd surge telemetry, and emergency response.</p>
+              <p class="summary-text">A geospatial safety-planning prototype built with Next.js, MapLibre GL, Three.js, PostgreSQL, and PostGIS. It explores 3D facility views, route visualisation, and incident-planning workflows.</p>
               <div class="expand-action">
                 <span class="text"></span>
                 <span class="arrow">▾</span>
@@ -3271,7 +3268,7 @@
               </ul>
 
               <h4>Validation Status</h4>
-              <p>Performance and scale figures are not claimed here. They should only be added when repeatable benchmark scripts, environment details, and test reports can be published alongside the repository.</p>
+              <p>Prototype status: This project is for technical exploration and is not validated for operational emergency response or life-safety decisions.</p>
 
               <div class="project-card-actions">
                 <a href="https://github.com/babzin/SENTRA" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-github-btn" title="View Source on GitHub">
@@ -3299,14 +3296,14 @@
             <summary>
               <div class="badge-row">
                 <span class="cat-tag">Institutional PWA · Client-Side System</span>
-                <span class="highlight-pill">100% Offline &amp; Zero-Hosting Cost</span>
+                <span class="highlight-pill">Offline-First PWA</span>
                 <a href="https://github.com/babzin/leather-research-timetable-alarm" target="_blank" rel="noopener noreferrer" class="live-pill"  title="View Source on GitHub">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                   GitHub ↗
                 </a>
               </div>
               <h3>NILEST: Real-Time Lecture Alert &amp; Timetable PWA</h3>
-              <p class="summary-text">A high-performance Progressive Web Application providing real-time timetable tracking, synthesized audio chimes, and native OS notifications for institutional academic departments.</p>
+              <p class="summary-text">An offline-first Progressive Web Application for timetable tracking, synthesized audio alerts, and browser notifications.</p>
               <div class="expand-action">
                 <span class="text"></span>
                 <span class="arrow">▾</span>
@@ -3326,7 +3323,7 @@
               </ul>
 
               <h4>Outcome &amp; Institutional Value</h4>
-              <p>Eliminated server hosting overhead completely while providing zero-latency lecture tracking, dependable offline accessibility, and sub-second schedule reconciliation across departmental devices.</p>
+              <p>Built a client-side timetable and alerting experience with service-worker caching and local persistence, reducing reliance on a continuously available backend.</p>
 
               <div class="project-card-actions">
                 <a href="https://github.com/babzin/leather-research-timetable-alarm" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-github-btn" title="View Source on GitHub">
@@ -3462,16 +3459,15 @@
     <section id="web3">
       <div class="wrap">
         <div class="section-head">
-          <div class="eyebrow">Web3 Ecosystem &middot; @unholy_bot</div>
+          <div class="eyebrow">Web3 Ecosystem &middot; @Saintbabz</div>
           <h2>Storytelling, Community &amp; Design</h2>
-          <p>Creative powerhouse in Web3 storytelling, community building, and minimalist design — bridging technical depth
-            with cultural relevance across DeFi, social, AI, and ZK ecosystems.</p>
+          <p>Writes about Web3 products and communities, turning technical concepts into clear threads, campaign content, and minimalist visual design.</p>
         </div>
 
         <div class="web3-overview-card">
           <div class="web3-identity-block">
             <div class="web3-handle-row">
-              <span class="web3-handle-badge">Babs | @unholy_bot</span>
+              <span class="web3-handle-badge">Babs | @Saintbabz</span>
               <span class="web3-role-tags">Thread Writer &bull; Community Builder &bull; Designer &bull; Web3 Storyteller</span>
             </div>
             <p>
@@ -3480,8 +3476,8 @@
             </p>
           </div>
           <div class="web3-socials-cluster">
-            <a href="https://x.com/unholy_bot" target="_blank" rel="noopener noreferrer" class="web3-social-chip" title="Open X / Twitter profile">
-              X: @unholy_bot &nearr;
+            <a href="https://x.com/Saintbabz" target="_blank" rel="noopener noreferrer" class="web3-social-chip" title="Open X / Twitter profile">
+              X: @Saintbabz &nearr;
             </a>
             <a href="https://t.me/Just_Babs" target="_blank" rel="noopener noreferrer" class="web3-social-chip" title="Open Telegram">
               Telegram: Just_Babs &nearr;
@@ -3722,7 +3718,7 @@
               <div>
                 <span style="display: block; color: var(--muted); font-size: 0.65rem; text-transform: uppercase;">Primary
                   Harness</span>
-                <span id="stagePrimaryTool" style="color: var(--ink); font-weight: 700;">Claude 3.7 Sonnet</span>
+                <span id="stagePrimaryTool" style="color: var(--ink); font-weight: 700;">Architecture Review</span>
               </div>
               <div>
                 <span style="display: block; color: var(--muted); font-size: 0.65rem; text-transform: uppercase;">Subsystem
@@ -3818,12 +3814,12 @@
             </button>
             <button type="button" class="motion-station active" data-station="claude" role="tab">
               <span class="station-node-id">02 / REASONING</span>
-              <span class="station-name">Claude 3.7</span>
+              <span class="station-name">Architecture Review</span>
               <span class="station-role">Architecture &amp; Planning</span>
             </button>
             <button type="button" class="motion-station" data-station="cursor" role="tab">
               <span class="station-node-id">03 / SYNTHESIS</span>
-              <span class="station-name">Cursor IDE</span>
+              <span class="station-name">Implementation Workflow</span>
               <span class="station-role">Type-Safe Implementation</span>
             </button>
             <button type="button" class="motion-station" data-station="figma" role="tab">
@@ -3843,7 +3839,7 @@
         <div class="station-detail-box" id="stationDetailBox">
           <div class="station-detail-header">
             <div>
-              <strong id="stationTitle">Claude 3.7 Architectural Planning</strong>
+              <strong id="stationTitle">System Architecture Planning</strong>
             </div>
             <button type="button" class="btn-ai-action" id="closeStationBtn"
               style="padding: 4px 10px; font-size: 0.7rem; font-family: 'Space Mono', monospace;">Dismiss</button>
@@ -3854,7 +3850,7 @@
             style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; border-top: 1px solid var(--line); padding-top: 12px;">
             <span id="stationMetric"
               style="font-family: 'Space Mono', monospace; font-size: 0.74rem; color: var(--accent); font-weight: 700;">Engine:
-              Anthropic Claude 3.7 Sonnet</span>
+              Architecture & Planning</span>
             <button type="button" class="station-jump-btn" id="stationJumpBtn">Jump to Phase 01</button>
           </div>
         </div>
@@ -3923,7 +3919,7 @@
                 </tr>
                 <tr>
                   <td>Payment Gateways</td>
-                  <td class="tag-cell">Paystack Escrow</td>
+                  <td class="tag-cell">Payment workflow design</td>
                 </tr>
               </tbody>
             </table>
@@ -3946,7 +3942,7 @@
                 </tr>
                 <tr>
                   <td>Business Model Design</td>
-                  <td class="tag-cell">B2G &amp; Marketplace Escrow</td>
+                  <td class="tag-cell">B2G &amp; Marketplace Models</td>
                 </tr>
                 <tr>
                   <td>Database Schema Design</td>
@@ -4019,7 +4015,7 @@
                     <td class="tag-cell">Editorial &amp; Technical Narratives</td>
                   </tr>
                   <tr>
-                    <td>X (@unholy_bot), Discord &amp; Telegram</td>
+                    <td>X (@Saintbabz), Discord &amp; Telegram</td>
                     <td class="tag-cell">Community Growth &amp; Campaigns</td>
                   </tr>
                   <tr>
@@ -4128,8 +4124,8 @@
 
         </div>
 
-        <!-- Row 2: Specialized Online School Credentials -->
-        <h3 class="cert-grid-title">Specialized Online School Credentials</h3>
+        <!-- Row 2: Additional Learning & Applied Study -->
+        <h3 class="cert-grid-title">Additional Learning &amp; Applied Study</h3>
         <div class="cert-grid">
 
           <!-- Cert 1: AltSchool Africa -->
@@ -4144,7 +4140,7 @@
               </p>
             </div>
             <div class="cert-card-app">
-              Applied in: AltSchool Africa (Online School)
+              Learning focus: Backend engineering &amp; distributed systems
             </div>
           </div>
 
@@ -4160,7 +4156,7 @@
               </p>
             </div>
             <div class="cert-card-app">
-              Applied in: Udacity (Online School)
+              Learning focus: Cloud-native &amp; serverless infrastructure
             </div>
           </div>
 
@@ -4172,11 +4168,11 @@
               <div class="cert-card-issuer">Associated Project: NojoAgora &amp; Arrman Stores</div>
               <p class="cert-card-skills">
                 Offline queue persistence, deterministic Last-Write-Wins conflict resolution, monotonic sequencing, and
-                Paystack cryptographic escrow.
+                Planned Paystack payment integration workflows.
               </p>
             </div>
             <div class="cert-card-app">
-              Applied in: freeCodeCamp (Online School)
+              Learning focus: Relational databases &amp; system architecture
             </div>
           </div>
 
@@ -4250,7 +4246,7 @@
                 <div class="contact-profile-status">Software development and technical writing</div>
               </div>
             </div>
-            <div class="eyebrow">Contact &middot; Lagos, Nigeria (Remote)</div>
+            <div class="eyebrow">Contact &middot; Nigeria · Remote</div>
             <h2>Let's work together.</h2>
             <p>If you want to discuss a software project, technical writing, or a Web3 content collaboration, feel free to get in touch.</p>
           </div>
@@ -4310,8 +4306,8 @@
             </div>
 
             <div class="contact-social-row" aria-label="Web3 and Community Channels">
-              <a href="https://x.com/unholy_bot" target="_blank" rel="noopener noreferrer" class="contact-social-btn" title="Open X / Twitter (@unholy_bot)">
-                X: @unholy_bot &nearr;
+              <a href="https://x.com/Saintbabz" target="_blank" rel="noopener noreferrer" class="contact-social-btn" title="Open X / Twitter (@Saintbabz)">
+                X: @Saintbabz &nearr;
               </a>
               <a href="https://t.me/Just_Babs" target="_blank" rel="noopener noreferrer" class="contact-social-btn" title="Message on Telegram (Just_Babs)">
                 TG: Just_Babs &nearr;
@@ -4347,7 +4343,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="brand">Ahmed Baba Ahmed <span class="dot">&middot;</span> Babs</div>
-          <p class="footer-tagline">Full-Stack Software Engineer &amp; Systems Developer &middot; Lagos, Nigeria</p>
+          <p class="footer-tagline">Full-Stack Software Engineer &amp; Systems Developer &middot; Nigeria · Remote</p>
         </div>
         <div class="footer-colophon">
           <div class="colophon-title">SITE COLOPHON</div>
