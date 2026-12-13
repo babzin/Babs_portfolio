@@ -948,11 +948,11 @@
             Enterprise geospatial intelligence platform delivering procedural 3D building digital twins, deterministic egress pathfinding, dynamic obstacle detouring, street-level illumination telemetry, and life-safety response coordination.
           </p>
           <ul class="entry-bullets">
-            <li>Architected a modular monolith using Next.js 15 (React 19), TypeScript (Strict), PostgreSQL 16 + PostGIS 3.4, and PgBouncer connection pooling supporting 500+ concurrent requests on a single lean VPS footprint.</li>
-            <li>Engineered a procedural Three.js WebGL 3D digital twin engine converting 2D floor plans into interactive volumetric models in &lt;15ms (&lt;150KB payload) with exploded vertical floor stacks and luminous 3D evacuation ribbons at 60 FPS.</li>
+            <li>Structured a web application using Next.js, TypeScript, PostgreSQL, and PostGIS, with separate concerns for interface, data access, and geospatial features.</li>
+            <li>Prototyped Three.js visualisations that represent floor-plan information as multi-floor models with route overlays.</li>
             <li>Constructed deterministic egress pathfinding routing occupants to muster zones with automated blocked-exit detouring and automatic fallback to 120-minute reinforced fire refuge bays.</li>
-            <li>Implemented geodesic k-NN spatial lookup (&lt;50ms) locating critical trauma centers, police hubs, and emergency resources, alongside multi-criteria pedestrian routing factoring illumination ratings and active hazards.</li>
-            <li>Built real-time crowd density telemetry ($p/m^2$) triggering automated critical surge alerts ($ge 4.0\text{ }p/m^2$), one-touch SOS distress activation with a 5-second abort window, and offline life-safety GSM SMS emergency fallback.</li>
+            <li>Explored geospatial discovery for emergency resources and route context using spatial database queries.</li>
+            <li>Explored incident reporting, crowd-density indicators, and offline notification fallbacks. This is a software prototype, not a deployed emergency-response service.</li>
             <li>Performance and scale figures are not claimed here. They should only be published with repeatable benchmark scripts, environment details, and test reports.</li>
           </ul>
           <div class="entry-tags">
@@ -991,10 +991,8 @@
           <ul class="entry-bullets">
             <li>Architected 10 serverless Supabase Edge Functions handling geofenced dispatching, automated guardian
               matchmaking, and an automated false-alarm cancellation protocol.</li>
-            <li>Implemented 2D GIST bounding-box indexing in PostGIS, maintaining sub-15ms proximity query response
-              under simulated 5,000 requests/second load.</li>
-            <li>Built a 25+ screen cross-platform React Native application featuring background location telemetry and
-              Firebase Cloud Messaging (FCM) high-priority push dispatch.</li>
+            <li>Designed PostGIS spatial queries using GIST indexing for location-based discovery.</li>
+            <li>Built a cross-platform React Native application with location-aware workflows and Firebase Cloud Messaging integration.</li>
             <li>Engineered an efficient serverless edge architecture maintaining minimal operating costs at scale, supported by a B2G licensing model that allows free public access for citizens.</li>
           </ul>
           <div class="entry-tags">
@@ -1030,9 +1028,9 @@
             15 seconds, countering context manipulation and synthetic disinformation through multi-source search triangulation.
           </p>
           <ul class="entry-bullets">
-            <li>Architected a proprietary 3-way search triangulation pipeline cross-referencing claim timeline origins, Tier-1 news coverage (Reuters, BBC), and authoritative fact-checker consensus (Snopes) to present evidence and source references in a structured result.</li>
+            <li>Designed a source-comparison workflow that brings together claim context, reporting, and fact-checking references.</li>
             <li>Engineered an automated ingestion pipeline extracting metadata and auto-transcripts across YouTube, TikTok, Instagram, and Twitter/X to isolate single falsifiable claims without expensive video rendering.</li>
-            <li>Designed a deterministic SHA-256 digital fingerprint caching database ("Truth Index") mapping verified content hashes to minimize external API overhead and maintain ultra-lean operating costs (~$60/month).</li>
+            <li>Designed a content-fingerprint cache to reduce repeated processing and keep source trails easier to inspect.</li>
             <li>Developed the client ecosystem comprising a responsive web application and a Manifest V3 Chrome Extension delivering calibrated Trust Scores (0–100) and auditable "Source Trail" evidence cards.</li>
           </ul>
           <div class="entry-tags">
@@ -1120,7 +1118,7 @@
             zero-latency client-side notifications.
           </p>
           <ul class="entry-bullets">
-            <li>Engineered a 100% client-side Progressive Web Application operating with zero backend hosting costs and zero server latency, supporting full offline execution via a cache-first Service Worker lifecycle.</li>
+            <li>Built a Progressive Web App with service-worker caching to support selected offline workflows.</li>
             <li>Architected a multi-tier alert engine integrating native OS push alerts (Web Notification API), algorithmic synthesized harmonic chime tones (Web Audio API), and visual in-app toast fallbacks.</li>
             <li>Built a continuous 1-second timetable evaluation scheduler that detects active lecture sessions, calculates real-time countdowns, and automatically dispatches advance alerts 15 minutes prior to class commencement.</li>
             <li>Constructed a live timetable administration and schedule simulation console with instant browser persistence via localStorage, enabling real-time venue relocations and session updates.</li>
