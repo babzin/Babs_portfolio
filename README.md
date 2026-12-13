@@ -4,7 +4,7 @@ A lightweight static portfolio and CV built with HTML, CSS, and vanilla JavaScri
 
 ## Local development
 
-Requires Node.js 18 or newer.
+Requires Node.js 20 or newer.
 
 ```bash
 npm start
