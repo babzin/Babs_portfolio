@@ -2846,6 +2846,16 @@
       }
     }
 
+    .mvp-disclaimer {
+      margin: 18px auto 0;
+      max-width: var(--maxw);
+      padding: 12px 16px;
+      border-left: 3px solid var(--clay);
+      background: var(--clay-soft);
+      color: var(--ink);
+      font-size: 0.88rem;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
@@ -2958,6 +2968,9 @@
   </header>
 
   <main id="top" tabindex="-1">
+    <div class="wrap">
+      <p class="mvp-disclaimer" role="note"><strong>Project status:</strong> Product projects in this portfolio are MVPs or prototypes. None is presented as a production-ready service.</p>
+    </div>
 
     <!-- ─── HERO SECTION ─── -->
     <section class="hero">
