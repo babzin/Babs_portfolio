@@ -2846,6 +2846,16 @@
       }
     }
 
+    .mvp-disclaimer {
+      margin: 18px auto 0;
+      max-width: var(--maxw);
+      padding: 12px 16px;
+      border-left: 3px solid var(--clay);
+      background: var(--clay-soft);
+      color: var(--ink);
+      font-size: 0.88rem;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
@@ -2958,6 +2968,9 @@
   </header>
 
   <main id="top" tabindex="-1">
+    <div class="wrap">
+      <p class="mvp-disclaimer" role="note"><strong>Project status:</strong> All product projects in this portfolio are MVPs. None is presented as a production-ready service.</p>
+    </div>
 
     <!-- ─── HERO SECTION ─── -->
     <section class="hero">
@@ -3067,53 +3080,52 @@
           <details class="project-card" data-category="product" data-cat="product">
             <summary>
               <div class="badge-row">
-                <span class="cat-tag">Emergency Response · Mobile + Agency</span>
-                <span class="highlight-pill">Serverless Edge Architecture</span>
-                <a href="https://github.com/babzin/zenca" target="_blank" rel="noopener noreferrer" class="live-pill"  title="View Source on GitHub">
+                <span class="cat-tag">Community Alerts · React PWA</span>
+                <span class="highlight-pill">Location-Aware Workflows</span>
+                <a href="https://github.com/babzin/zenca" target="_blank" rel="noopener noreferrer" class="live-pill" title="View source on GitHub">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
                   GitHub ↗
                 </a>
               </div>
               <h3>Zenca: Proximity Guardian Network</h3>
-              <p class="summary-text">A location-aware community emergency-response platform with a mobile application and an agency-facing incident management portal.</p>
+              <p class="summary-text">A location-aware community alert prototype exploring how device identity, geospatial selection and push-notification delivery can work together.</p>
               <div class="expand-action">
                 <span class="text"></span>
                 <span class="arrow">▾</span>
               </div>
             </summary>
             <div class="card-body">
-              <h4>The Problem</h4>
-              <p>Emergency response services in densely populated metropolitan areas often face prolonged dispatch delays
-                due to congested infrastructure and lack of local coordination. Existing emergency apps often suffer from
-                complex sign-up flows and lack integration with responder dispatch consoles.</p>
+              <h4>The Product Challenge</h4>
+              <p>Design an alert workflow that can use a device's reported location to identify relevant nearby devices, then connect the alert to a community guardian workflow.</p>
 
               <h4>My Contribution</h4>
               <ul>
-                <li>Lead Architect &amp; Developer: Designed and implemented the complete platform architecture from concept to deployment.</li>
-                <li>Built 10 serverless Supabase Edge Functions handling geofenced responder dispatch and an automated false-alarm cancellation protocol.</li>
-                <li>Developed a cross-platform React Native application with location-aware workflows and Firebase Cloud Messaging integration.</li>
-                <li>Built a dedicated incident management agency portal with role-based access control and live incident telemetry.</li>
-                <li>Established data privacy standards aligned with the Nigeria Data Protection Regulation (NDPR).</li>
+                <li>Built a React-based progressive web app with citizen, guardian and administrator interfaces.</li>
+                <li>Implemented browser geolocation handling and frontend service calls for alert creation and nearby-alert retrieval.</li>
+                <li>Added Supabase Edge Function code for device registration and geospatial device selection, with Firebase Cloud Messaging integration for push delivery.</li>
+                <li>Developed guardian application and status interfaces, plus administrative analytics and CSV export workflows.</li>
               </ul>
 
-              <h4>Outcome &amp; Business Model</h4>
-              <p>Designed a serverless architecture for location-aware incident workflows, with a potential business-to-government licensing model.</p>
+              <h4>Current Status</h4>
+              <p>MVP under development. The committed database schema is incomplete, some referenced backend functions are not included in the repository, and end-to-end alert delivery has not been verified.</p>
 
               <div class="project-card-actions">
-                <a href="https://github.com/babzin/zenca" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-github-btn" title="View Source on GitHub">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <a href="zenca-case-study.html" class="btn btn-primary" title="Read the Zenca case study">
+                  <span>Read Case Study</span>
+                </a>
+                <a href="https://github.com/babzin/zenca" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-github-btn" title="View source on GitHub">
                   <span>GitHub Repository</span>
                 </a>
-                <a href="https://github.com/babzin/zenca" target="_blank" rel="noopener noreferrer" class="project-url-link">https://github.com/babzin/zenca</a>
               </div>
 
               <div class="tech-badges">
-                <span>React Native</span>
+                <span>React</span>
+                <span>Vite</span>
                 <span>Supabase</span>
-                <span>PostGIS</span>
-                <span>Edge Functions</span>
-                <span>TypeScript</span>
-                <span>FCM</span>
+                <span>Deno Edge Functions</span>
+                <span>Firebase Cloud Messaging</span>
+                <span>Leaflet</span>
+                <span>Service Workers</span>
               </div>
             </div>
           </details>
