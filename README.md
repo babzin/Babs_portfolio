@@ -42,4 +42,4 @@ The site can be deployed as a static site. Confirm the hosting provider's publis
 
 Inline JavaScript has been moved into same-origin files, so the script Content Security Policy does not need `unsafe-inline`. Inline CSS remains in the current HTML, so the style policy still permits inline styles.
 
-Project descriptions distinguish prototypes, evolving projects, and deployed applications. Do not publish performance, user-count, availability, conversion, or load-test claims without reproducible evidence and the environment details needed to interpret them.
+All product projects in this portfolio are MVPs. A live preview or demo does not mean a product is production-ready. Descriptions should distinguish implemented code from planned or incomplete work. Do not publish performance, user-count, availability, conversion, or load-test claims without reproducible evidence and the environment details needed to interpret them.
