@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A source-grounded case study of Zenca, a location-aware community alert and guardian-network prototype.">
+  <meta name="theme-color" content="#fbf9f5">
+  <title>Zenca Case Study | Ahmed Baba Ahmed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:light;--bg:#fbf9f5;--surface:#fff;--ink:#1b1e1b;--muted:#595d56;--line:#e4dfd3;--green:#2d4c39;--green-soft:#e5ece7;--clay:#9e5832;--code:#151715;--max:1060px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif}
+    a{color:inherit}a:focus-visible{outline:3px solid var(--clay);outline-offset:4px}
+    .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{border-bottom:1px solid var(--line);background:rgba(251,249,245,.94)}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font:700 1rem 'Space Mono',monospace;text-decoration:none}.nav a:last-child{font:700 .75rem 'Space Mono',monospace;text-transform:uppercase;text-decoration:none;color:var(--green)}
+    main{padding:64px 0 88px}.eyebrow,.tag{font:700 .72rem 'Space Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+    h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12;letter-spacing:-.025em}
+    h1{font-size:clamp(2.8rem,7vw,5.4rem);max-width:850px;margin:16px 0 22px}
+    h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 18px}
+    h3{font-size:1.35rem;margin:0 0 10px}
+    p{color:var(--muted);margin:0 0 16px}
+    .lede{font-size:1.2rem;max-width:760px;color:var(--ink)}
+    .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 34px}
+    .pill{border:1px solid var(--line);background:var(--surface);border-radius:4px;padding:7px 11px;font:700 .68rem 'Space Mono',monospace;color:var(--muted)}
+    .notice{border-left:3px solid var(--clay);background:#f6ece5;padding:18px 20px;margin:30px 0 54px;color:#563a2a}
+    .notice strong{display:block;margin-bottom:4px}
+    section{padding:44px 0;border-top:1px solid var(--line)}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px}
+    .panel p:last-child,.panel ul:last-child{margin-bottom:0}
+    ul{padding-left:20px;color:var(--muted);margin:12px 0 0}
+    li{margin:0 0 9px}
+    .flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:24px 0}
+    .flow-step{background:var(--code);color:#f3f1e9;padding:18px 14px;border-radius:6px;min-height:130px}
+    .flow-step b{display:block;color:#a9d0b2;font:700 .68rem 'Space Mono',monospace;margin-bottom:12px}
+    .flow-step span{font-size:.9rem;line-height:1.45;display:block}
+    .stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+    .stack span{background:var(--green-soft);color:var(--green);padding:7px 10px;border-radius:4px;font:700 .7rem 'Space Mono',monospace}
+    .evidence{font-size:.92rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .button{display:inline-flex;align-items:center;justify-content:center;padding:12px 17px;border-radius:5px;background:var(--green);color:#fff;text-decoration:none;font:700 .75rem 'Space Mono',monospace}
+    .button.secondary{background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.82rem}
+    @media(max-width:720px){main{padding-top:42px}.grid{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.lede{font-size:1.05rem}}
+    @media(max-width:420px){.flow{grid-template-columns:1fr}.wrap{width:min(var(--max),calc(100% - 28px))}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">BABS / SELECTED WORK</a>
+      <a href="index.html#work">← Back to portfolio</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="eyebrow">Project case study · Community safety technology</div>
+    <h1>Zenca: connecting local alerts to nearby devices.</h1>
+    <p class="lede">Zenca explores how a community alert workflow can connect a device's identity, its reported location, nearby-device selection and push-notification delivery through a web-based guardian network.</p>
+    <div class="hero-meta">
+      <span class="pill">Role: Full-stack development</span>
+      <span class="pill">Product: React PWA prototype</span>
+      <span class="pill">Backend: Supabase Edge Functions</span>
+      <span class="pill">Status: Evolving prototype</span>
+    </div>
+    <div class="notice">
+      <strong>Scope and status</strong>
+      This case study describes what is present in the reviewed repositories. It does not claim a validated emergency-response service, production deployment, real-world adoption, guaranteed notification delivery or measured response-time improvements.
+    </div>
+
+    <section>
+      <div class="eyebrow">01 / The problem space</div>
+      <h2>Make a local alert relevant to the people closest to it.</h2>
+      <p>The product idea is to reduce the distance between reporting an incident and informing a nearby community. Rather than treating every notification as a global broadcast, Zenca's design centres on location-aware targeting and a network of registered devices and guardians.</p>
+      <div class="grid">
+        <article class="panel">
+          <h3>The product question</h3>
+          <p>How can an application associate a device with a current location, identify devices inside a defined area, and pass a useful alert to those devices?</p>
+        </article>
+        <article class="panel">
+          <h3>The engineering constraint</h3>
+          <p>Location, device tokens and alert records must move through several systems. Each hand-off needs validation, access control, observability and a clear failure path.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">02 / Product workflows in the codebase</div>
+      <h2>Several roles, one alert lifecycle.</h2>
+      <div class="grid">
+        <article class="panel">
+          <h3>Citizen experience</h3>
+          <ul>
+            <li>A React dashboard requests browser geolocation and displays a location-dependent experience.</li>
+            <li>The alert form captures a category and optional text, with photo and audio inputs present in the interface.</li>
+            <li>Nearby-alert retrieval is wired to a Supabase RPC call.</li>
+            <li>Alert details include a map link and a call-to-emergency action.</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>Guardian and agency workflows</h3>
+          <ul>
+            <li>Guardian application, dashboard and availability interfaces are present.</li>
+            <li>The interface models alert states such as pending, accepted, en route, arrived and completed.</li>
+            <li>An admin dashboard includes guardian/application views, analytics and CSV export functions.</li>
+            <li>Role-aware routes and Supabase authentication are represented in the frontend.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">03 / System design</div>
+      <h2>From browser location to notification provider.</h2>
+      <p>The repository shows the following intended path. The database functions and some service endpoints are referenced by the application but their definitions are not included in the reviewed source.</p>
+      <div class="flow" aria-label="Zenca system flow">
+        <div class="flow-step"><b>01 / CLIENT</b><span>React PWA requests location and captures an alert.</span></div>
+        <div class="flow-step"><b>02 / DATA</b><span>Supabase client reads and writes alert and device records.</span></div>
+        <div class="flow-step"><b>03 / EDGE</b><span>Supabase Edge Functions handle device registration and alert processing.</span></div>
+        <div class="flow-step"><b>04 / DELIVERY</b><span>Firebase Cloud Messaging is used by server-side code to send device notifications.</span></div>
+      </div>
+      <p class="evidence">The broadcast function calls a geospatial RPC named <code>devices_within_radius</code> with a 5,000-metre radius, then submits messages through the FCM HTTP v1 API. The frontend also references a <code>nearby_alerts</code> RPC. The SQL definitions for these routines are not present in the repository snapshot.</p>
+      <div class="stack" aria-label="Technologies visible in the repository">
+        <span>React</span><span>Vite</span><span>React Router</span><span>Supabase</span><span>Deno Edge Functions</span><span>Firebase Cloud Messaging</span><span>Leaflet</span><span>Service Worker</span><span>Web App Manifest</span>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">04 / Engineering decisions</div>
+      <h2>What the implementation explores.</h2>
+      <div class="grid">
+        <article class="panel">
+          <h3>Device identity</h3>
+          <p>A persistent browser-generated UUID is used as a device identifier in several service workflows. A separate Edge Function upserts a device identifier, FCM token and optional location into a device-token record.</p>
+        </article>
+        <article class="panel">
+          <h3>Location-aware queries</h3>
+          <p>The location hook uses the browser Geolocation API and tracks coordinates, accuracy and timestamp. Alert services pass coordinates into database RPC calls for nearby results.</p>
+        </article>
+        <article class="panel">
+          <h3>Notification delivery</h3>
+          <p>Server-side code obtains an FCM access token using a service-account credential and calls the FCM HTTP v1 endpoint. Token caching is included to avoid requesting a new access token for every message.</p>
+        </article>
+        <article class="panel">
+          <h3>Installable web experience</h3>
+          <p>The frontend includes a web app manifest and a service worker that registers on page load and caches a small set of static assets.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">05 / Validation boundaries</div>
+      <h2>What still needs to be proven.</h2>
+      <p>A safety-related product needs a higher standard than a convincing interface. The source review surfaced several gaps that should be addressed before the project is described as operational.</p>
+      <div class="panel">
+        <ul>
+          <li><strong>Database reproducibility:</strong> the committed SQL schema file is empty, so the tables, access policies and geospatial RPC definitions cannot be recreated or reviewed from this repository alone.</li>
+          <li><strong>End-to-end workflow:</strong> the frontend references functions such as guardian matching and notification handling that are not present in the reviewed repository tree.</li>
+          <li><strong>Data protection:</strong> the browser-storage helper's encryption path needs correction and independent review before encrypted local storage can be claimed.</li>
+          <li><strong>Authorization and reliability:</strong> notification endpoints need explicit caller authorization, input validation, delivery-result handling, retry strategy and audit logging.</li>
+          <li><strong>Testing:</strong> the frontend package currently has a placeholder test script rather than an application test suite. No production or load-test evidence is included.</li>
+        </ul>
+      </div>
+      <p class="evidence">These are repository-level findings. A separately configured Supabase project or deployed service may contain additional work, but that configuration was not available as verifiable source in this review.</p>
+    </section>
+
+    <section>
+      <div class="eyebrow">06 / What comes next</div>
+      <h2>Turn the prototype into a verifiable system.</h2>
+      <div class="grid">
+        <article class="panel">
+          <h3>Make the backend reproducible</h3>
+          <p>Commit reviewed migrations, schema definitions, geospatial routines and row-level security policies. Document how each Edge Function is authenticated and deployed.</p>
+        </article>
+        <article class="panel">
+          <h3>Prove the critical path</h3>
+          <p>Add automated tests for device registration, alert creation, radius selection, guardian assignment, notification failure and alert-state transitions. Then run controlled end-to-end tests.</p>
+        </article>
+      </div>
+      <div class="actions">
+        <a class="button" href="https://github.com/babzin/zenca" target="_blank" rel="noopener noreferrer">View source on GitHub ↗</a>
+        <a class="button secondary" href="index.html#work">Return to featured work</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">Ahmed Baba Ahmed · Software development · Nigeria</div></footer>
+</body>
+</html>
