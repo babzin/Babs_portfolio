@@ -159,9 +159,9 @@
         <ul>
           <li><strong>Database reproducibility:</strong> the committed SQL schema file is empty, so the tables, access policies and geospatial RPC definitions cannot be recreated or reviewed from this repository alone.</li>
           <li><strong>End-to-end workflow:</strong> the frontend references functions such as guardian matching and notification handling that are not present in the reviewed repository tree.</li>
-          <li><strong>Data protection:</strong> the browser-storage helper's encryption path needs correction and independent review before encrypted local storage can be claimed.</li>
-          <li><strong>Authorization and reliability:</strong> notification endpoints need explicit caller authorization, input validation, delivery-result handling, retry strategy and audit logging.</li>
-          <li><strong>Testing:</strong> the frontend package currently has a placeholder test script rather than an application test suite. No production or load-test evidence is included.</li>
+          <li><strong>Data protection:</strong> the storage helper now fails closed instead of silently falling back to plaintext, but its key material is embedded in client-side code. It is not a security boundary and must not be used to protect secrets.</li>
+          <li><strong>Authorization and reliability:</strong> the broadcast function now validates its payload and surfaces FCM provider errors. Caller authorization, alert ownership checks, retry strategy and audit logging still need to be implemented and verified.</li>
+          <li><strong>Testing:</strong> the frontend now has a CI production-build check, but no unit or end-to-end test suite is included. No load-test evidence is available.</li>
         </ul>
       </div>
       <p class="evidence">These are repository-level findings. A separately configured Supabase project or deployed service may contain additional work, but that configuration was not available as verifiable source in this review.</p>
