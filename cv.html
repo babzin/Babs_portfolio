@@ -611,12 +611,35 @@
         margin: 10mm 14mm 10mm 14mm;
       }
 
+      html,
       body {
         background: #FFFFFF !important;
         color: #111111 !important;
-        padding-bottom: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
         font-size: 9.5pt !important;
-        line-height: 1.4 !important;
+        line-height: 1.42 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      h1, h2, h3, h4 {
+        break-after: avoid-page;
+        page-break-after: avoid;
+      }
+
+      p, li {
+        orphans: 3;
+        widows: 3;
+      }
+
+      img {
+        max-width: 100% !important;
       }
 
       .top-bar,
@@ -678,8 +701,28 @@
       }
 
       .cv-section {
-        margin-bottom: 20px !important;
+        margin-bottom: 18px !important;
         page-break-inside: auto;
+        break-inside: auto;
+      }
+
+      .section-label {
+        break-after: avoid-page;
+        page-break-after: avoid;
+      }
+
+      .entry-item,
+      .edu-entry,
+      .edu-card-cv,
+      .spec-item {
+        break-inside: avoid-page;
+        page-break-inside: avoid;
+      }
+
+      .cv-header,
+      .cv-footer {
+        break-inside: avoid-page;
+        page-break-inside: avoid;
       }
 
       .section-label {
@@ -799,6 +842,9 @@
       </a>
 
       <div class="action-cluster">
+        <a class="btn-action primary" id="downloadPdfBtn" href="Ahmed_Baba_Ahmed_CV.pdf" download="Ahmed_Baba_Ahmed_CV.pdf" title="Download the professionally formatted PDF CV">
+          Download PDF
+        </a>
         <button type="button" class="btn-action secondary" id="printPdfBtn" title="Print or Save as PDF via browser print dialog">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round">
