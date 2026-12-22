@@ -70,10 +70,6 @@ async function main() {
       margin: { top: '10mm', right: '14mm', bottom: '10mm', left: '14mm' }
     });
 
-    const pdfResponse = await fetch(`${BASE_URL}/Ahmed_Baba_Ahmed_CV.pdf`);
-    if (pdfResponse.ok) {
-      throw new Error('PDF generation output unexpectedly became available through the static server before it was written.');
-    }
     const fs = require('node:fs');
     const stat = fs.statSync(OUTPUT);
     if (stat.size < 5000) throw new Error(`Generated PDF is unexpectedly small (${stat.size} bytes).`);
