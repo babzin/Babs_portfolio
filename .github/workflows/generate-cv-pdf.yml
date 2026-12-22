@@ -1,0 +1,56 @@
+name: Generate CV PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cv.html'
+      - 'profile.jpg'
+      - 'assets/**'
+      - 'generate-cv-pdf.js'
+      - '.github/workflows/generate-cv-pdf.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-cv-pdf
+  cancel-in-progress: false
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Chrome
+        id: chrome
+        uses: browser-actions/setup-chrome@v1
+
+      - name: Install PDF renderer
+        run: npm install --no-save --package-lock=false puppeteer-core
+
+      - name: Generate and validate PDF
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+          PORT: 4173
+        run: node generate-cv-pdf.js
+
+      - name: Commit updated PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Ahmed_Baba_Ahmed_CV.pdf
+          if git diff --cached --quiet; then
+            echo "The CV PDF is already up to date."
+          else
+            git commit -m "Build updated CV PDF"
+            git push
+          fi
