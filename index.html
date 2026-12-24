@@ -2889,7 +2889,6 @@
         <li><a href="#focus">Focus</a></li>
         <li><a href="#work">Work</a></li>
         <li><a href="#web3">Web3</a></li>
-        <li><a href="#ai">Methodology</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#hobbies">Interests</a></li>
@@ -2935,7 +2934,6 @@
         <li><a href="#focus" class="mobile-link">Focus</a></li>
         <li><a href="#work" class="mobile-link">Featured Work</a></li>
         <li><a href="#web3" class="mobile-link">Web3 &amp; Community</a></li>
-        <li><a href="#ai" class="mobile-link">Methodology</a></li>
         <li><a href="#skills" class="mobile-link">Skills</a></li>
         <li><a href="#education" class="mobile-link">Education</a></li>
         <li><a href="#hobbies" class="mobile-link">Interests</a></li>
@@ -3692,219 +3690,11 @@
     </section>
 
     <!-- ─── AI BUILD PIPELINE SECTION ─── -->
-    <section id="ai">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="eyebrow">Engineering Methodology</div>
-          <h2>Development Methodology &amp; Engineering Workflow</h2>
-          <p>Combining rigorous systems design with modern development workflows. From domain modeling and edge-case
-            planning to type-safe implementation, automated testing, and CI/CD verification.</p>
-        </div>
-
-        <!-- Engineering Pipeline Overview Bar -->
-        <div class="ai-controls-bar"
-          style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 14px;">
-          <div style="display: flex; align-items: center; gap: 10px;">
-            <span class="status-token">● ENGINEERING WORKFLOW</span>
-            <span class="ai-status-hint" id="aiStatusHint" style="font-size: 0.78rem; color: var(--muted);">Select an
-              engineering phase to inspect technical specifications, implementation code, and verified benchmarks</span>
-          </div>
-          <div style="font-family: 'Space Mono', monospace; font-size: 0.78rem; color: var(--muted); font-weight: 700;">
-            Phase <span id="aiCurrentStepNum" style="color: var(--accent); font-size: 0.95rem;">01</span> / 06
-          </div>
-        </div>
-
-        <!-- Interactive Architecture Stepper (6 Disciplines) -->
-        <div class="ai-stepper" id="aiStepper" role="tablist" aria-label="Engineering Lifecycle Phases">
-          <button type="button" class="step-pill active" data-step="0" role="tab" aria-selected="true">
-            <span class="step-num">01</span>
-            <span class="step-name">Discovery</span>
-          </button>
-          <button type="button" class="step-pill" data-step="1" role="tab" aria-selected="false">
-            <span class="step-num">02</span>
-            <span class="step-name">Invariants</span>
-          </button>
-          <button type="button" class="step-pill" data-step="2" role="tab" aria-selected="false">
-            <span class="step-num">03</span>
-            <span class="step-name">Synthesis</span>
-          </button>
-          <button type="button" class="step-pill" data-step="3" role="tab" aria-selected="false">
-            <span class="step-num">04</span>
-            <span class="step-name">Interface</span>
-          </button>
-          <button type="button" class="step-pill" data-step="4" role="tab" aria-selected="false">
-            <span class="step-num">05</span>
-            <span class="step-name">Testing</span>
-          </button>
-          <button type="button" class="step-pill" data-step="5" role="tab" aria-selected="false">
-            <span class="step-num">06</span>
-            <span class="step-name">CI / CD</span>
-          </button>
-        </div>
-
-        <!-- Dynamic Architectural Specification Card -->
-        <div class="step-detail-card" id="stepDetailCard">
-          <div class="step-detail-info">
-            <h3 id="stepDetailTitle">Discovery &amp; System Requirements</h3>
-            <p id="stepDetailDesc">
-              Decomposing problem requirements, analyzing latency budgets, and defining data schemas before interface implementation.
-            </p>
-            <div class="tech-badges" id="stepDetailTags" style="margin-top: 18px;">
-              <span>Requirements Analysis</span><span>Latency Budgeting</span><span>PostGIS Indexing</span>
-            </div>
-
-            <!-- Architecture Subsystem Specifications -->
-            <div class="step-arch-meta"
-              style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 20px; padding: 12px; background: var(--bg-alt); border-radius: var(--radius-sm); border: 1px solid var(--line); font-family: 'Space Mono', monospace; font-size: 0.72rem;">
-              <div>
-                <span style="display: block; color: var(--muted); font-size: 0.65rem; text-transform: uppercase;">Primary
-                  Harness</span>
-                <span id="stagePrimaryTool" style="color: var(--ink); font-weight: 700;">Architecture Review</span>
-              </div>
-              <div>
-                <span style="display: block; color: var(--muted); font-size: 0.65rem; text-transform: uppercase;">Subsystem
-                  Target</span>
-                <span id="stageSubsystem" style="color: var(--accent); font-weight: 700;">Spatial Query Engine</span>
-              </div>
-              <div>
-                <span
-                  style="display: block; color: var(--muted); font-size: 0.65rem; text-transform: uppercase;">Discipline</span>
-                <span id="stageDiscipline" style="color: var(--ink); font-weight: 700;">Geospatial Optimization</span>
-              </div>
-            </div>
-
-            <div class="step-action-row" style="margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap;">
-              <button type="button" class="btn-ai-action primary" id="copyAiPromptBtn">Copy Specification</button>
-              <button type="button" class="btn-ai-action" id="viewArtifactBtn">View Implementation Code</button>
-            </div>
-          </div>
-
-          <div class="step-detail-sandbox">
-            <!-- Tab Bar: Example specification, code sample, and engineering considerations -->
-            <div class="step-tab-bar" id="stepTabBar">
-              <button type="button" class="step-tab-btn active" data-tab="prompt">System Specification</button>
-              <button type="button" class="step-tab-btn" data-tab="output">Implementation Code</button>
-              <button type="button" class="step-tab-btn" data-tab="impact">Engineering Considerations</button>
-            </div>
-
-            <!-- Tab 1: Architectural Spec View -->
-            <div class="prompt-box" id="tabPromptView">
-              <strong id="stepCaseLabel">Illustrative workflow &middot; Geospatial query design</strong>
-              <span id="stepDetailPrompt">
-                "Analyze PostGIS spatial index performance on Supabase under 500m radius queries. What are the latency
-                trade-offs between ST_DWithin vs ST_PointInsideCircle under 5,000 concurrent updates?"
-              </span>
-            </div>
-
-            <!-- Tab 2: Generated Output View -->
-            <div id="tabOutputView" style="display: none;">
-              <div class="code-view-container">
-                <div class="code-view-header">
-                  <span class="code-view-lang" id="stepOutputLang">SQL / PostGIS</span>
-                  <button type="button" class="code-copy-btn" id="copyOutputCodeBtn">Copy Code</button>
-                </div>
-                <pre class="code-block" id="stepOutputCode"
-                  style="margin: 0; max-height: 320px; overflow-y: auto; font-size: 0.78rem; line-height: 1.65; padding: 18px 20px; background: var(--code-bg); color: var(--code-text); border: none; border-radius: 0;"></pre>
-              </div>
-            </div>
-
-            <!-- Tab 3: Engineering considerations -->
-            <div id="tabImpactView"
-              style="display: none; padding: 20px; background: var(--bg-alt); border-radius: var(--radius-sm); border: 1px solid var(--line);">
-              <h4 id="stepImpactTitle"
-                style="font-family: 'Fraunces', serif; font-size: 1.15rem; color: var(--accent); margin-bottom: 8px;">
-                Illustrative engineering considerations
-              </h4>
-              <p id="stepImpactDesc"
-                style="font-size: 0.88rem; color: var(--ink); line-height: 1.5; margin-bottom: 14px;">
-                This is a conceptual example. Validate behaviour with project-specific tests and publish measured results only with reproducible evidence.
-              </p>
-              <div id="stepImpactStats"
-                style="display: flex; flex-wrap: wrap; gap: 10px; font-family: 'Space Mono', monospace; font-size: 0.74rem;">
-                <span
-                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Status: Illustrative</span>
-                <span
-                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Validation: Project-specific</span>
-                <span
-                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Evidence: Test reports</span>
-                <span
-                  style="background: var(--card-bg); padding: 5px 12px; border-radius: 4px; border: 1px solid var(--line);">Environment: Documented</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Systems Engineering Toolchain Workbench -->
-        <div class="systems-workbench" aria-label="Systems Engineering Toolchain">
-          <div class="workbench-header">
-            <div class="workbench-meta">
-              <span class="workbench-tag">ENGINEERING TOOLCHAIN</span>
-              <span class="workbench-sub">Example workflow from architecture through testing and deployment</span>
-            </div>
-            <div class="workbench-telemetry">
-              <span class="telemetry-pill">Type-Safe Architecture</span>
-              <span class="telemetry-pill">Maintainable Design</span>
-            </div>
-          </div>
-
-          <div class="motion-stations" id="motionStations" role="tablist">
-            <button type="button" class="motion-station" data-station="github" role="tab">
-              <span class="station-node-id">01 / CI-CD</span>
-              <span class="station-name">GitHub Actions</span>
-              <span class="station-role">CI/CD &amp; Testing</span>
-            </button>
-            <button type="button" class="motion-station active" data-station="claude" role="tab">
-              <span class="station-node-id">02 / REASONING</span>
-              <span class="station-name">Architecture Review</span>
-              <span class="station-role">Architecture &amp; Planning</span>
-            </button>
-            <button type="button" class="motion-station" data-station="cursor" role="tab">
-              <span class="station-node-id">03 / SYNTHESIS</span>
-              <span class="station-name">Implementation Workflow</span>
-              <span class="station-role">Type-Safe Implementation</span>
-            </button>
-            <button type="button" class="motion-station" data-station="figma" role="tab">
-              <span class="station-node-id">04 / DESIGN</span>
-              <span class="station-name">Figma Tokens</span>
-              <span class="station-role">WCAG AAA Specs</span>
-            </button>
-            <button type="button" class="motion-station" data-station="supabase" role="tab">
-              <span class="station-node-id">05 / DATA</span>
-              <span class="station-name">Supabase PostGIS</span>
-              <span class="station-role">Spatial Cluster</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Station Detail Inspection Drawer -->
-        <div class="station-detail-box" id="stationDetailBox">
-          <div class="station-detail-header">
-            <div>
-              <strong id="stationTitle">System Architecture Planning</strong>
-            </div>
-            <button type="button" class="btn-ai-action" id="closeStationBtn"
-              style="padding: 4px 10px; font-size: 0.7rem; font-family: 'Space Mono', monospace;">Dismiss</button>
-          </div>
-          <p id="stationDesc" style="margin: 12px 0 16px; font-size: 0.92rem; line-height: 1.55; color: var(--ink);">
-            System architecture analysis, distributed trade-off evaluations, database indexing strategy, and technical documentation.</p>
-          <div class="station-detail-footer"
-            style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; border-top: 1px solid var(--line); padding-top: 12px;">
-            <span id="stationMetric"
-              style="font-family: 'Space Mono', monospace; font-size: 0.74rem; color: var(--accent); font-weight: 700;">Engine:
-              Architecture & Planning</span>
-            <button type="button" class="station-jump-btn" id="stationJumpBtn">Jump to Phase 01</button>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ─── SKILLS MATRIX ─── -->
     <section id="skills">
       <div class="wrap">
         <div class="section-head">
           <div class="eyebrow">Capabilities</div>
-          <h2>Skills &amp; Methodologies</h2>
+          <h2>Skills &amp; Tools</h2>
           <p>Core technical capabilities, frameworks, and engineering practices applied across software projects.</p>
         </div>
 
