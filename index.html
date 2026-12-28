@@ -3068,9 +3068,9 @@
 
         <!-- Project Filter Bar -->
         <div class="filter-bar" id="projectFilterBar">
-          <button type="button" class="filter-btn active" data-filter="all">All Projects (8)</button>
-          <button type="button" class="filter-btn" data-filter="product">Mobile &amp; Product Work (4)</button>
-          <button type="button" class="filter-btn" data-filter="system">Systems &amp; Data (4)</button>
+          <button type="button" class="filter-btn active" data-filter="all">All Projects (14)</button>
+          <button type="button" class="filter-btn" data-filter="product">Mobile &amp; Product Work (7)</button>
+          <button type="button" class="filter-btn" data-filter="system">Systems &amp; Data (7)</button>
           </div>
 
         <!-- Projects Grid -->
@@ -3485,11 +3485,53 @@
             </div>
           </details>
 
-<!-- Removed from public portfolio selection -->
-          <!-- SMC EA -->
-          <!-- VWAP HFT SCALPER -->
-          <!-- FINAL CONSOLIDATED EA -->
-          <!-- FULL ICHIMOKU EA -->
+          <!-- EA-BOT: QUANTITATIVE SYSTEMS -->
+          <details class="project-card" data-category="system" data-cat="system">
+            <summary><div class="badge-row"><span class="cat-tag">Quantitative Development · MQL5</span><span class="highlight-pill">MetaTrader 5 Expert Advisors</span><a href="https://github.com/babzin/EA-BOT" target="_blank" rel="noopener noreferrer" class="live-pill" onclick="event.stopPropagation()" title="View EA-BOT source on GitHub">GitHub ↗</a></div>
+              <h3>EA-BOT: MetaTrader 5 Algorithmic Systems</h3>
+              <p class="summary-text">A collection of MQL5 Expert Advisors and indicators exploring price action, market structure, session behaviour, and rule-based trading automation.</p>
+              <div class="expand-action"><span class="text"></span><span class="arrow">▾</span></div>
+            </summary>
+            <div class="card-body">
+              <h4>Project Overview</h4>
+              <p>Ongoing quantitative-development work focused on building and experimenting with automated trading tools for MetaTrader 5. The repository includes source files for Blueprint, ICT Silver Bullet, LFT, session indicators, Price Action, and SMC systems.</p>
+              <h4>Development Focus</h4>
+              <ul><li>Translate price-action and market-structure ideas into explicit, testable MQL5 rules.</li><li>Explore liquidity and session-based setups, indicator behaviour, and automated trade-management logic.</li><li>Use MetaTrader 5 strategy testing and parameter evaluation to inspect system behaviour.</li></ul>
+              <h4>Validation &amp; Risk Note</h4>
+              <p>These are research and development systems, not a claim of profitability or institutional deployment. Strategy results can vary with instruments, brokers, spreads, execution conditions, and market regimes; repository inclusion does not imply verified live performance.</p>
+              <div class="project-card-actions"><a href="https://github.com/babzin/EA-BOT" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-github-btn"><span>GitHub Repository</span></a></div>
+              <div class="tech-badges"><span>MQL5</span><span>MetaTrader 5</span><span>Expert Advisors</span><span>Technical Indicators</span><span>Strategy Testing</span><span>Risk Evaluation</span></div>
+            </div>
+          </details>
+<!-- FITRA: VIRTUAL TRY-ON -->
+          <details class="project-card" data-category="product" data-cat="product">
+            <summary><div class="badge-row"><span class="cat-tag">AI Fashion Technology</span><span class="highlight-pill">In Development</span></div><h3>Fitra: AI Virtual Clothing Try-On</h3><p class="summary-text">A virtual try-on product designed to let shoppers preview clothing using a person photo and a clothing image or product link.</p><div class="expand-action"><span class="text"></span><span class="arrow">▾</span></div></summary>
+            <div class="card-body"><h4>Product Direction</h4><p>Exploring an AI-assisted workflow that combines a user-provided photo with a garment image or accessible product reference to generate a realistic clothing preview.</p><h4>Planned Features</h4><ul><li>Image-based garment input and product-link workflows.</li><li>A limited free monthly allowance, with optional credit packs for additional try-ons.</li><li>Payment, usage, and administrative views planned for a later product stage.</li></ul><p><strong>Status:</strong> In development. Image quality and service integrations remain under active development; this is not presented as a launched service.</p><div class="tech-badges"><span>AI Image Workflows</span><span>Computer Vision</span><span>Web Application</span><span>Payments Planned</span></div></div>
+          </details>
+
+          <!-- BEAM AR -->
+          <details class="project-card" data-category="product" data-cat="product">
+            <summary><div class="badge-row"><span class="cat-tag">Browser-Based AR Game</span><span class="highlight-pill">Architecture &amp; Prototype</span></div><h3>Beam AR: Camera-Based Multiplayer Game</h3><p class="summary-text">A mobile-browser game concept that overlays virtual player states and game interactions onto a live camera view.</p><div class="expand-action"><span class="text"></span><span class="arrow">▾</span></div></summary>
+            <div class="card-body"><h4>Game Concept</h4><p>Designed around phone-camera play, with optional accessory support and layouts for both portrait and landscape screens.</p><h4>Systems Being Explored</h4><ul><li>Temporary player identification with local tracking and manual confirmation when recognition is uncertain.</li><li>Host-defined play boundaries, out-of-bounds handling, and a dynamically shrinking safe zone.</li><li>Privacy-conscious session design that avoids maintaining a persistent player-location map.</li></ul><p><strong>Status:</strong> Early-stage architecture and prototyping. Multiplayer detection, camera tracking, and gameplay reliability have not yet been validated for release.</p><div class="tech-badges"><span>Web APIs</span><span>Camera Interaction</span><span>Computer Vision Exploration</span><span>Multiplayer Systems</span></div></div>
+          </details>
+
+          <!-- CIVICLENS -->
+          <details class="project-card" data-category="system" data-cat="system">
+            <summary><div class="badge-row"><span class="cat-tag">Civic Technology · Public Records</span><span class="highlight-pill">Product Planning</span></div><h3>CivicLens: Nigerian Public Records Search</h3><p class="summary-text">A planned search platform for making Nigerian federal and state public records easier to discover, compare, and download.</p><div class="expand-action"><span class="text"></span><span class="arrow">▾</span></div></summary>
+            <div class="card-body"><h4>Product Direction</h4><p>Designed to cover federal records and all 36 states, with historical material included where available.</p><h4>Research &amp; Transparency Principles</h4><ul><li>Clearly distinguish official records from independent research.</li><li>When an official record is not located, show relevant independent research with a clear disclosure rather than presenting it as an official source.</li><li>Generate downloadable PDFs from viewed information instead of maintaining a duplicate PDF archive.</li><li>No public user-submission system or paywall is planned; an AI-assisted feature is marked as a future capability.</li></ul><p><strong>Status:</strong> Product planning and design. Coverage, source integrations, and search completeness will need validation as implementation progresses.</p><div class="tech-badges"><span>Civic Technology</span><span>Search &amp; Retrieval</span><span>Public Data</span><span>Document Generation</span></div></div>
+          </details>
+
+          <!-- SYNCGUARD -->
+          <details class="project-card" data-category="system" data-cat="system">
+            <summary><div class="badge-row"><span class="cat-tag">Developer Tools · Code Quality</span><span class="highlight-pill">Concept Development</span></div><h3>SyncGuard: Repository Quality &amp; Repair Assistant</h3><p class="summary-text">A planned development tool for inspecting codebases, identifying engineering issues, and helping developers validate targeted fixes.</p><div class="expand-action"><span class="text"></span><span class="arrow">▾</span></div></summary>
+            <div class="card-body"><h4>Product Direction</h4><p>Designed around GitHub-connected repository analysis, with full-project or selected-scope scans and an integrated editing workflow.</p><h4>Planned Capabilities</h4><ul><li>Review security, bugs, runtime errors, performance, synchronization, and architecture quality.</li><li>Present findings with explanations and suggested code patches.</li><li>Support an integrated editor and direct code views.</li><li>Run verification and regression checks before a proposed fix is considered complete.</li><li>Track manual and automated GitHub commits.</li></ul><p><strong>Status:</strong> Product concept and requirements definition. Repository analysis, patch generation, and verification workflows are not yet represented as shipped features.</p><div class="tech-badges"><span>Developer Tooling</span><span>Static Analysis</span><span>Patch Review</span><span>Regression Testing</span><span>GitHub Integration Planned</span></div></div>
+          </details>
+
+          <!-- FUZON -->
+          <details class="project-card" data-category="product" data-cat="product">
+            <summary><div class="badge-row"><span class="cat-tag">AI · Nature &amp; Biodiversity</span><span class="highlight-pill">Product Concept</span></div><h3>Fuzon: Animal Identification</h3><p class="summary-text">A planned web app for identifying animals and exploring information about species across different ecosystems.</p><div class="expand-action"><span class="text"></span><span class="arrow">▾</span></div></summary>
+            <div class="card-body"><h4>Product Direction</h4><p>Focused on broad animal coverage across ecosystems, with identification and useful species information as the central experience.</p><p><strong>Status:</strong> Early product concept. Identification coverage and accuracy will require testing against reliable species references before public release.</p><div class="tech-badges"><span>Progressive Web App</span><span>AI-Assisted Identification</span><span>Biodiversity Data</span></div></div>
+          </details>
           </div>
       </div>
     </section>
