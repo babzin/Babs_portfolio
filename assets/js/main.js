@@ -488,33 +488,64 @@
       // Initialize Architecture Stepper to Phase 01
       renderStep(0);
 
-      // ─── Mobile Hamburger Menu ───
+      // ─── Responsive Navigation & Accurate Anchor Offsets ───
+      const siteHeader = document.querySelector('header.site-nav');
       const menuToggle = document.getElementById('menuToggle');
       const mobileMenu = document.getElementById('mobileMenu');
+
+      function updateHeaderHeight() {
+        if (!siteHeader) return;
+        const height = Math.ceil(siteHeader.getBoundingClientRect().height);
+        if (height > 0) {
+          document.documentElement.style.setProperty('--site-header-height', `${height}px`);
+        }
+      }
+
+      updateHeaderHeight();
+      if (siteHeader && 'ResizeObserver' in window) {
+        const headerObserver = new ResizeObserver(updateHeaderHeight);
+        headerObserver.observe(siteHeader);
+      } else {
+        window.addEventListener('resize', updateHeaderHeight, { passive: true });
+      }
+
       if (menuToggle && mobileMenu) {
-        menuToggle.addEventListener('click', () => {
-          const isOpen = mobileMenu.classList.toggle('open');
+        function setMenuOpen(isOpen) {
+          mobileMenu.classList.toggle('open', isOpen);
           menuToggle.classList.toggle('active', isOpen);
           menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          mobileMenu.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+        }
+
+        setMenuOpen(false);
+
+        menuToggle.addEventListener('click', () => {
+          setMenuOpen(!mobileMenu.classList.contains('open'));
         });
 
         mobileMenu.querySelectorAll('a').forEach(link => {
-          link.addEventListener('click', (e) => {
-            const href = link.getAttribute('href') || '';
-            if (href.startsWith('#')) {
-              mobileMenu.classList.remove('open');
-              menuToggle.classList.remove('active');
-              menuToggle.setAttribute('aria-expanded', 'false');
-            } else {
-              // Delay menu close slightly for non-hash links to guarantee browser dispatch
-              setTimeout(() => {
-                mobileMenu.classList.remove('open');
-                menuToggle.classList.remove('active');
-                menuToggle.setAttribute('aria-expanded', 'false');
-              }, 200);
-            }
-          });
+          link.addEventListener('click', () => setMenuOpen(false));
         });
+
+        document.addEventListener('click', event => {
+          if (!mobileMenu.classList.contains('open')) return;
+          if (!mobileMenu.contains(event.target) && !menuToggle.contains(event.target)) {
+            setMenuOpen(false);
+          }
+        });
+
+        window.addEventListener('keydown', event => {
+          if (event.key === 'Escape' && mobileMenu.classList.contains('open')) {
+            setMenuOpen(false);
+            menuToggle.focus();
+          }
+        });
+
+        window.addEventListener('resize', () => {
+          if (window.innerWidth > 720 && mobileMenu.classList.contains('open')) {
+            setMenuOpen(false);
+          }
+        }, { passive: true });
       }
 
       // ─── Contact Message Customizer & Live Sync ───
