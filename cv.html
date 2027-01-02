@@ -829,6 +829,191 @@
         width: 35%;
       }
     }
+    /* Small-screen CV layout and action controls */
+    .action-cluster {
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      min-width: 0;
+    }
+
+    .top-bar-inner,
+    .cv-sheet,
+    .cv-header-main,
+    .cv-contact-item {
+      min-width: 0;
+    }
+
+    .cv-contact-item,
+    .cv-contact-item a,
+    .entry-meta-link,
+    .entry-title,
+    .entry-desc,
+    .entry-bullets li,
+    .skills-items {
+      overflow-wrap: anywhere;
+      word-break: normal;
+    }
+
+    .cv-photo {
+      max-width: 100%;
+    }
+
+    @media (max-width: 768px) {
+      .top-bar {
+        padding: 12px 16px;
+      }
+
+      .top-bar-inner {
+        align-items: flex-start;
+      }
+
+      .action-cluster {
+        justify-content: flex-start;
+        width: 100%;
+      }
+
+      .btn-action,
+      .action-cluster .theme-toggle-btn {
+        min-height: 38px;
+      }
+
+      .cv-wrap {
+        margin-top: 20px;
+        padding-inline: 16px;
+      }
+
+      .cv-sheet {
+        padding: 30px 24px;
+      }
+
+      .cv-contact-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+      }
+
+      .cv-contact-item {
+        align-items: flex-start;
+        flex-wrap: wrap;
+      }
+
+      .edu-entry,
+      .specialized-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .top-bar-inner {
+        gap: 10px;
+      }
+
+      .nav-back-link {
+        font-size: 0.72rem;
+      }
+
+      .action-cluster {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+      }
+
+      .action-cluster > * {
+        width: 100%;
+        min-width: 0;
+        min-height: 42px;
+        padding: 8px 10px;
+        text-align: center;
+        white-space: normal;
+        font-size: 0.68rem;
+      }
+
+      .cv-wrap {
+        padding-inline: 10px;
+      }
+
+      .cv-sheet {
+        padding: 24px 16px;
+        border-radius: 8px;
+      }
+
+      .cv-name {
+        font-size: clamp(1.8rem, 9vw, 2.2rem);
+        overflow-wrap: anywhere;
+      }
+
+      .cv-role {
+        font-size: 0.9rem;
+      }
+
+      .cv-contact-grid {
+        font-size: 0.72rem;
+      }
+
+      .skills-summary-table,
+      .skills-summary-table tbody {
+        display: block;
+        width: 100%;
+      }
+
+      .skills-summary-table tr {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 4px;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .skills-summary-table td {
+        display: block;
+        width: 100%;
+        padding: 0;
+        border: 0;
+      }
+
+      .skills-category {
+        width: 100%;
+        padding-right: 0;
+        font-size: 0.7rem;
+      }
+
+      .skills-items {
+        font-size: 0.82rem;
+      }
+
+      .entry-header {
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .entry-item {
+        min-width: 0;
+      }
+
+      .entry-tags {
+        gap: 5px;
+      }
+
+      .entry-tag {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+      }
+
+      .cv-footer {
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .action-cluster {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .cv-sheet {
+        padding-inline: 13px;
+      }
+    }
+
   </style>
 </head>
 
